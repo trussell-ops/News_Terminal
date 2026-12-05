@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-04T21:44:07.894Z",
+  "updated": "2026-12-05T03:12:57.066Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "published": "2026-12-05T02:34:15.000Z"
+        },
+        {
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+          "published": "2026-12-05T02:08:26.000Z"
+        },
+        {
+          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+          "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+          "published": "2026-12-05T01:32:28.000Z"
+        },
         {
           "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
           "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
@@ -157,14 +181,6 @@
           "published": "2026-12-03T23:08:47.000Z"
         },
         {
-          "title": "The biggest revelations of Jensen Huang's week in Washington",
-          "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-          "published": "2026-12-03T22:51:27.000Z"
-        },
-        {
           "title": "Licence fee decision will be made with cost of living in mind, PM says",
           "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
@@ -173,28 +189,12 @@
           "published": "2026-12-03T21:29:18.000Z"
         },
         {
-          "title": "Scottish Budget 2027-28: What could you be paying in tax?",
-          "link": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "A guide to how your tax bill will affected by the latest Scottish government budget.",
-          "published": "2026-12-03T19:07:34.000Z"
-        },
-        {
           "title": "China seeks to regulate relationships between humans and robots",
           "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
           "category": "markets",
           "snippet": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
           "published": "2026-12-03T18:53:03.000Z"
-        },
-        {
-          "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-          "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-          "published": "2026-12-03T17:49:22.000Z"
         }
       ]
     },
@@ -202,7 +202,111 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T01:56:13.000Z"
+        },
+        {
+          "title": "Tinybrowser: A browser running directly in the browser",
+          "link": "https://tinybrowser.ericc.ch/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T01:48:41.000Z"
+        },
+        {
+          "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+          "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T01:08:51.000Z"
+        },
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "link": "https://echo.ls/dots-cwc/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T00:32:42.000Z"
+        },
+        {
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes…",
+          "published": "2026-12-04T23:32:35.000Z"
+        },
+        {
+          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+          "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim…",
+          "published": "2026-12-04T22:57:28.000Z"
+        },
+        {
+          "title": "Drugs aren’t good for everyone",
+          "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will…",
+          "published": "2026-12-04T22:57:14.000Z"
+        },
+        {
+          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Large companies must offer a real person within 15 minutes or schedule a call.",
+          "published": "2026-12-04T22:52:03.000Z"
+        },
+        {
+          "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+          "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-04T22:28:51.000Z"
+        },
+        {
+          "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+          "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "LA used 100+ people and 2 helicopters in search for man.",
+          "published": "2026-12-04T22:14:15.000Z"
+        },
+        {
+          "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+          "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-04T22:12:40.000Z"
+        },
+        {
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-04T22:01:24.000Z"
+        },
+        {
+          "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+          "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel…",
+          "published": "2026-12-04T21:42:36.000Z"
+        },
+        {
+          "title": "I just heard from a reliable source that ECC P-256 was broken",
           "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
           "source": "Hacker News",
           "category": "tech",
@@ -218,20 +322,20 @@
           "published": "2026-12-04T21:12:07.000Z"
         },
         {
-          "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-          "link": "https://offlaneai.com/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T20:58:12.000Z"
-        },
-        {
           "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
           "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
           "source": "Ars Technica",
           "category": "tech",
           "snippet": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
           "published": "2026-12-04T20:37:49.000Z"
+        },
+        {
+          "title": "Minimax M4 Benchmarks on Artificial Analysis",
+          "link": "https://artificialanalysis.ai/models/minimax-m4",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-04T20:35:27.000Z"
         },
         {
           "title": "Chrome will stop trusting popular HTTPS certificates in March",
@@ -282,122 +386,74 @@
           "published": "2026-12-04T19:27:07.000Z"
         },
         {
-          "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-          "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+          "title": "Rust (game) is being rewritten in C#",
+          "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-04T19:23:31.000Z"
-        },
-        {
-          "title": "Who Is Accountable for the Acts of AI Systems?",
-          "link": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T19:20:57.000Z"
-        },
-        {
-          "title": "Show HN: Plastic disk force chain simulator",
-          "link": "https://forcechains.jkool.dev/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T19:15:57.000Z"
-        },
-        {
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there…",
-          "published": "2026-12-04T18:45:03.000Z"
-        },
-        {
-          "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-          "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T18:28:08.000Z"
-        },
-        {
-          "title": "The European Space Agency is seeking its own human spaceflight program",
-          "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-          "published": "2026-12-04T18:27:06.000Z"
-        },
-        {
-          "title": "Our next chapter: Thunderbird Technologies Corporation",
-          "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T18:12:51.000Z"
-        },
-        {
-          "title": "Claude still falls for old jailbreak exploits",
-          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T18:03:19.000Z"
-        },
-        {
-          "title": "Open Source Volumetric Capture",
-          "link": "https://ritmps.github.io/chumps/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T18:01:59.000Z"
-        },
-        {
-          "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-          "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T17:56:12.000Z"
-        },
-        {
-          "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-          "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on…",
-          "published": "2026-12-04T17:53:03.000Z"
-        },
-        {
-          "title": "Into which trinitarian heresy hath ye fallen?",
-          "link": "https://blesswrong.com",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T17:48:54.000Z"
-        },
-        {
-          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-          "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "How a university team mixed people and tech to decide who needs treatment fast.",
-          "published": "2026-12-04T17:37:42.000Z"
-        },
-        {
-          "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-          "link": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-04T17:31:39.000Z"
+          "published": "2026-12-04T18:57:46.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Someone At This Major Law Firm Took Over The Firm s Instagram And Chose Violence See Also",
+          "link": "https://abovethelaw.com/2026/12/someone-at-this-major-law-firm-took-over-the-firms-instagram-and-chose-violence-see-also/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "'Forget You Have A Family And Work 20 Hours A Day' -- Law Firm's Most Honest Recruiting Post Gets Deleted: Someone with an axe to grind got a hold of the Insta account. Cahill Gordon Is Shopping Around: DLA Piper isn't the only firm at…",
+          "published": "2026-12-05T00:32:00.000Z"
+        },
+        {
+          "title": "Stat(s) Of The Week: In The Line Of Fire",
+          "link": "https://abovethelaw.com/2026/12/stats-of-the-week-in-the-line-of-fire/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Second Amendment case pits popularity against dangerousness. The post Stat(s) Of The Week: In The Line Of Fire appeared first on Above the Law .",
+          "published": "2026-12-05T00:02:00.000Z"
+        },
+        {
+          "title": "Should Witnesses Be Permitted To Drive During Virtual Depositions?",
+          "link": "https://abovethelaw.com/2026/12/should-witnesses-be-permitted-to-drive-during-virtual-depositions/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "As with many things, a measured approach works best in these situations. The post Should Witnesses Be Permitted To Drive During Virtual Depositions? appeared first on Above the Law .",
+          "published": "2026-12-04T23:31:00.000Z"
+        },
+        {
+          "title": "Judge Lays Out The Actual Malice Standard Perfectly, Then Rewrites It To Keep Trump’s NYT Suit Alive",
+          "link": "https://abovethelaw.com/2026/12/judge-lays-out-the-actual-malice-standard-perfectly-then-rewrites-it-to-keep-trumps-nyt-suit-alive/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "From the shouldn't-judges-get-this-right? dept The post Judge Lays Out The Actual Malice Standard Perfectly, Then Rewrites It To Keep Trump’s NYT Suit Alive appeared first on Above the Law .",
+          "published": "2026-12-04T23:02:00.000Z"
+        },
+        {
+          "title": "The 10th Circuit’s New AI Rules: Rules For Rules’ Sake?",
+          "link": "https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Most rules directed toward AI are designed to help the courts more than the litigants. The post The 10th Circuit’s New AI Rules: Rules For Rules’ Sake? appeared first on Above the Law .",
+          "published": "2026-12-04T22:34:00.000Z"
+        },
+        {
+          "title": "California Attorney General Pulls The Plug On Death Penalty Defense",
+          "link": "https://abovethelaw.com/2026/12/california-attorney-general-pulls-the-plug-on-death-penalty-defense/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "This position could mean prosecutors can no longer seek the death penalty if the state Supreme Court agrees. The post California Attorney General Pulls The Plug On Death Penalty Defense appeared first on Above the Law .",
+          "published": "2026-12-04T22:00:00.000Z"
+        },
+        {
+          "title": "Sidley Opens The Checkbook, As Long As You Hit 2,000+ Hours",
+          "link": "https://abovethelaw.com/2026/12/sidley-opens-the-checkbook-as-long-as-you-hit-2000-hours/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Extra cash for extra high billers. The post Sidley Opens The Checkbook, As Long As You Hit 2,000+ Hours appeared first on Above the Law .",
+          "published": "2026-12-04T21:47:13.000Z"
+        },
         {
           "title": "Jared Kushner Joins Another Trump Family Business: Defamation Trollsuits",
           "link": "https://abovethelaw.com/2026/12/jared-kushner-joins-another-trump-family-business-defamation-trollsuits/",
@@ -533,62 +589,6 @@
           "category": "legal",
           "snippet": "* Trial lawyers identify AI companies as \"gold mine.\" At least the tobacco industry had the good sense not to admit they thought their product would kill everyone. [ Politico ] * Top lawyer for the State Department resigns after only a…",
           "published": "2026-12-04T13:58:00.000Z"
-        },
-        {
-          "title": "Big-Time Bonus Cash And A Potential Merger On The Rocks — See Also",
-          "link": "https://abovethelaw.com/2026/12/big-time-bonus-cash-and-a-potential-merger-on-the-rocks-see-also/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Will Cahill Merge With DLA Piper? It’s complicated. Cahill Could Be Going Out With A Bang : The firm is beating Cravath on special bonuses and offering up $200K super bonuses. 'I'm Sure The FBI Doesn't Need To Know About YOUR Spy' :…",
-          "published": "2026-12-04T00:32:00.000Z"
-        },
-        {
-          "title": "Tech’s Messiest Client Just Called A Century-Old Biglaw Firm",
-          "link": "https://abovethelaw.com/2026/12/techs-messiest-client-just-called-a-century-old-biglaw-firm/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Guess which firm drew the chipmaker’s spy-and-smuggling crisis. The post Tech’s Messiest Client Just Called A Century-Old Biglaw Firm appeared first on Above the Law .",
-          "published": "2026-12-04T00:00:00.000Z"
-        },
-        {
-          "title": "Court declines to block enforcement of school vaccine requirement",
-          "link": "https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "The Supreme Court on Thursday afternoon turned down a request to allow a Maine eighth grader whose father objects to vaccinations on religious grounds to attend school without having to comply with the state’s vaccination requirement. In…",
-          "published": "2026-12-03T23:23:58.000Z"
-        },
-        {
-          "title": "On LawNext: Ed Walters On Clio’s AI Bet — ‘Across Every Dimension, It Worked’",
-          "link": "https://www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Eleven months after Clio and vLex combined, Ed Walters says the strategy behind the deal has paid off beyond what he expected. The post On LawNext: Ed Walters On Clio’s AI Bet — ‘Across Every Dimension, It Worked’ appeared first on Above…",
-          "published": "2026-12-03T23:16:00.000Z"
-        },
-        {
-          "title": "Young Lawyers, Stop Trying To Look Like Lawyers",
-          "link": "https://abovethelaw.com/2026/12/young-lawyers-stop-trying-to-look-like-lawyers/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Having a microphone isn't very useful if you're afraid to say anything interesting into it. The post Young Lawyers, Stop Trying To Look Like Lawyers appeared first on Above the Law .",
-          "published": "2026-12-03T22:32:00.000Z"
-        },
-        {
-          "title": "Simpson Thacher’s AI Plan Comes With A Million-Hour Commitment",
-          "link": "https://abovethelaw.com/2026/12/simpson-thachers-ai-plan-comes-with-a-million-hour-commitment/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The firm says clients still need lawyers’ judgment, even as AI reshapes how legal work gets done. The post Simpson Thacher’s AI Plan Comes With A Million-Hour Commitment appeared first on Above the Law .",
-          "published": "2026-12-03T21:44:00.000Z"
-        },
-        {
-          "title": "Question: Are Nvidia s Lawyers The Dumbest People On The Planet?",
-          "link": "https://abovethelaw.com/2026/12/question-are-nvidias-lawyers-the-dumbest-people-on-the-planet/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Huang's testimony throws his in-house team under the bus. The post Question: Are Nvidia s Lawyers The Dumbest People On The Planet? appeared first on Above the Law .",
-          "published": "2026-12-03T21:04:00.000Z"
         }
       ]
     }
