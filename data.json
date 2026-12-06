@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-05T20:44:46.082Z",
+  "updated": "2026-12-06T01:58:02.903Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Do you need a back-up bank account? Why millions of people already have one",
+          "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+          "published": "2026-12-06T00:57:49.000Z"
+        },
+        {
+          "title": "People going without heating due to 'diabolical' price of oil",
+          "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+          "published": "2026-12-06T00:04:01.000Z"
+        },
         {
           "title": "Community cafe tackles food poverty and isolation",
           "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
@@ -133,14 +149,6 @@
           "published": "2026-12-04T12:17:21.000Z"
         },
         {
-          "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-          "link": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
-          "published": "2026-12-04T11:44:26.000Z"
-        },
-        {
           "title": "Bitcoin hits two-year low over AI encryption fears",
           "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
@@ -187,20 +195,148 @@
           "category": "markets",
           "snippet": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
           "published": "2026-12-04T00:09:49.000Z"
-        },
-        {
-          "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-          "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
-          "published": "2026-12-03T23:08:47.000Z"
         }
       ]
     },
     "tech": {
       "label": "Tech Developments",
       "items": [
+        {
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "link": "https://github.com/ActionRetro/nugget-linux",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T00:37:45.000Z"
+        },
+        {
+          "title": "Why did DoorDash Win (2025)?",
+          "link": "https://www.danhock.co/p/why-did-doordash-win",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T00:22:52.000Z"
+        },
+        {
+          "title": "The bitter lesson for agent memory",
+          "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T00:06:28.000Z"
+        },
+        {
+          "title": "Secret Elliptic Curveballs",
+          "link": "https://www.netmeister.org/blog/curveballs.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T23:29:00.000Z"
+        },
+        {
+          "title": "I gave Claude a $100 drone and some instructions",
+          "link": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T23:13:03.000Z"
+        },
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out…",
+          "published": "2026-12-05T22:46:47.000Z"
+        },
+        {
+          "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T22:28:18.000Z"
+        },
+        {
+          "title": "RSS Still Works",
+          "link": "https://toolbox.rss.here.now/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T21:37:19.000Z"
+        },
+        {
+          "title": "Royal Society Publishing Photography Competition Finalists 2026",
+          "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T21:37:08.000Z"
+        },
+        {
+          "title": "OpenBridge, a modern standard for industrial UIs",
+          "link": "https://www.openbridge.no",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T21:31:51.000Z"
+        },
+        {
+          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T21:20:56.000Z"
+        },
+        {
+          "title": "I'm Archiving the GTK Bindings",
+          "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T21:14:57.000Z"
+        },
+        {
+          "title": "Science fiction for people who hate science fiction",
+          "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T21:10:19.000Z"
+        },
+        {
+          "title": "Cryptography rumors are getting more specific",
+          "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T20:59:58.000Z"
+        },
+        {
+          "title": "Yo, one of the most pointless apps ever, is back",
+          "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It…",
+          "published": "2026-12-05T20:55:57.000Z"
+        },
+        {
+          "title": "All-Attention Transformer",
+          "link": "https://arxiv.org/abs/1907.01470",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T20:52:00.000Z"
+        },
+        {
+          "title": "Anthropic is not living up to its ideals",
+          "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T20:43:01.000Z"
+        },
         {
           "title": "Fortnite launches its ‘next era’ with a new way to play",
           "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
@@ -226,20 +362,20 @@
           "published": "2026-12-05T19:49:32.000Z"
         },
         {
+          "title": "The need for at least a third mobile OS option",
+          "link": "https://blog.ovalerio.net/archives/3359",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-05T19:30:07.000Z"
+        },
+        {
           "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
           "link": "https://dreamstation.systems/personal/dkimdebian.html",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-05T19:12:56.000Z"
-        },
-        {
-          "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-          "link": "https://ibexlang.org/polars.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T18:37:56.000Z"
         },
         {
           "title": "Yes, P-256 is probably cooked",
@@ -256,142 +392,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-05T17:22:31.000Z"
-        },
-        {
-          "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
-          "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T17:09:04.000Z"
-        },
-        {
-          "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-          "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which…",
-          "published": "2026-12-05T16:00:00.000Z"
-        },
-        {
-          "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-          "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of 95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if…",
-          "published": "2026-12-05T15:58:00.000Z"
-        },
-        {
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "link": "https://mistral.ai/products/vibe/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T15:38:36.000Z"
-        },
-        {
-          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical…",
-          "published": "2026-12-05T15:00:00.000Z"
-        },
-        {
-          "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-          "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T14:34:08.000Z"
-        },
-        {
-          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-          "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T14:23:49.000Z"
-        },
-        {
-          "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-          "link": "https://rlvrbook.com/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T14:18:04.000Z"
-        },
-        {
-          "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-          "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T14:00:02.000Z"
-        },
-        {
-          "title": "Website where an animated cat generates your password",
-          "link": "https://www.catpassword.com",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T13:49:49.000Z"
-        },
-        {
-          "title": "A growing number of heists target cargoes of kit for data centres",
-          "link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T13:46:02.000Z"
-        },
-        {
-          "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "link": "https://kidger.site/thoughts/just-know-stuff/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T13:36:57.000Z"
-        },
-        {
-          "title": "Why not rewrite ESLint in Rust?",
-          "link": "https://github.com/eslint/eslint/discussions/21626",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T13:19:55.000Z"
-        },
-        {
-          "title": "OpenAI mcpfs: MCP Filesystem Tools",
-          "link": "https://github.com/openai/mcpfs",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T13:06:08.000Z"
-        },
-        {
-          "title": "Solitaire is having a moment",
-          "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any…",
-          "published": "2026-12-05T13:00:00.000Z"
-        },
-        {
-          "title": "A great new app for saving almost anything",
-          "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've…",
-          "published": "2026-12-05T13:00:00.000Z"
-        },
-        {
-          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T12:51:07.000Z"
         }
       ]
     },
