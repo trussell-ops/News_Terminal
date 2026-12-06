@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-06T01:58:02.903Z",
+  "updated": "2026-12-06T09:54:10.954Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Two British men freed after 18 years in Dubai prison",
+          "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+          "published": "2026-12-06T07:34:17.000Z"
+        },
+        {
+          "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+          "link": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+          "published": "2026-12-06T07:30:21.000Z"
+        },
+        {
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+          "published": "2026-12-06T01:04:36.000Z"
+        },
         {
           "title": "Do you need a back-up bank account? Why millions of people already have one",
           "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
@@ -29,6 +53,14 @@
           "published": "2026-12-05T12:20:06.000Z"
         },
         {
+          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+          "published": "2026-12-05T10:59:40.000Z"
+        },
+        {
           "title": "Thousands of toys on offer from £1 at charity sale",
           "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
@@ -37,12 +69,12 @@
           "published": "2026-12-05T07:16:33.000Z"
         },
         {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
           "category": "markets",
-          "snippet": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "published": "2026-12-05T02:34:15.000Z"
+          "snippet": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+          "published": "2026-12-05T03:44:06.000Z"
         },
         {
           "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -163,38 +195,6 @@
           "category": "markets",
           "snippet": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
           "published": "2026-12-04T06:26:00.000Z"
-        },
-        {
-          "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-          "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-          "published": "2026-12-04T02:13:48.000Z"
-        },
-        {
-          "title": "Number of billionaires hits record high, banking giant says",
-          "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-          "published": "2026-12-04T01:51:56.000Z"
-        },
-        {
-          "title": "Why people see totally different social media comments",
-          "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-          "published": "2026-12-04T00:14:54.000Z"
-        },
-        {
-          "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
-          "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
-          "published": "2026-12-04T00:09:49.000Z"
         }
       ]
     },
@@ -202,20 +202,92 @@
       "label": "Tech Developments",
       "items": [
         {
+          "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+          "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T07:53:47.000Z"
+        },
+        {
+          "title": "Minisign 2 Is Here",
+          "link": "https://00f.net/2026/12/04/minisign2/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T06:49:14.000Z"
+        },
+        {
+          "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+          "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T06:12:48.000Z"
+        },
+        {
+          "title": "OpenSSH adds support for composite ML-DSA 87 &#x2F; ECDSA p384",
+          "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T05:37:18.000Z"
+        },
+        {
+          "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+          "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T05:32:56.000Z"
+        },
+        {
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T04:03:56.000Z"
+        },
+        {
+          "title": "Practical Quantum Safe Bitcoin",
+          "link": "https://github.com/EspressoSystems/PQSB",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T03:01:19.000Z"
+        },
+        {
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T02:30:00.000Z"
+        },
+        {
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T02:14:12.000Z"
+        },
+        {
+          "title": "Open Music Theory",
+          "link": "https://viva.pressbooks.pub/openmusictheory/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T02:03:12.000Z"
+        },
+        {
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
           "link": "https://github.com/ActionRetro/nugget-linux",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-06T00:37:45.000Z"
-        },
-        {
-          "title": "Why did DoorDash Win (2025)?",
-          "link": "https://www.danhock.co/p/why-did-doordash-win",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T00:22:52.000Z"
         },
         {
           "title": "The bitter lesson for agent memory",
@@ -226,12 +298,12 @@
           "published": "2026-12-06T00:06:28.000Z"
         },
         {
-          "title": "Secret Elliptic Curveballs",
-          "link": "https://www.netmeister.org/blog/curveballs.html",
+          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "link": "https://ghollbeck.github.io/claude-coke-blog/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-05T23:29:00.000Z"
+          "published": "2026-12-06T00:06:27.000Z"
         },
         {
           "title": "I gave Claude a $100 drone and some instructions",
@@ -250,52 +322,12 @@
           "published": "2026-12-05T22:46:47.000Z"
         },
         {
-          "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-          "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T22:28:18.000Z"
-        },
-        {
-          "title": "RSS Still Works",
-          "link": "https://toolbox.rss.here.now/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T21:37:19.000Z"
-        },
-        {
-          "title": "Royal Society Publishing Photography Competition Finalists 2026",
-          "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T21:37:08.000Z"
-        },
-        {
           "title": "OpenBridge, a modern standard for industrial UIs",
           "link": "https://www.openbridge.no",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-05T21:31:51.000Z"
-        },
-        {
-          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T21:20:56.000Z"
-        },
-        {
-          "title": "I'm Archiving the GTK Bindings",
-          "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T21:14:57.000Z"
         },
         {
           "title": "Science fiction for people who hate science fiction",
@@ -320,22 +352,6 @@
           "category": "tech",
           "snippet": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It…",
           "published": "2026-12-05T20:55:57.000Z"
-        },
-        {
-          "title": "All-Attention Transformer",
-          "link": "https://arxiv.org/abs/1907.01470",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T20:52:00.000Z"
-        },
-        {
-          "title": "Anthropic is not living up to its ideals",
-          "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T20:43:01.000Z"
         },
         {
           "title": "Fortnite launches its ‘next era’ with a new way to play",
@@ -376,22 +392,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-05T19:12:56.000Z"
-        },
-        {
-          "title": "Yes, P-256 is probably cooked",
-          "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T17:37:21.000Z"
-        },
-        {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T17:22:31.000Z"
         }
       ]
     },
