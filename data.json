@@ -1,16 +1,32 @@
 {
-  "updated": "2026-12-06T09:54:10.954Z",
+  "updated": "2026-12-06T18:23:30.415Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
         {
+          "title": "Business secretary warns against laws to slow AI development",
+          "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+          "published": "2026-12-06T14:43:37.000Z"
+        },
+        {
+          "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+          "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+          "published": "2026-12-06T12:58:27.000Z"
+        },
+        {
           "title": "Two British men freed after 18 years in Dubai prison",
           "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
           "category": "markets",
-          "snippet": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
-          "published": "2026-12-06T07:34:17.000Z"
+          "snippet": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+          "published": "2026-12-06T11:04:08.000Z"
         },
         {
           "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
@@ -179,22 +195,6 @@
           "category": "markets",
           "snippet": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
           "published": "2026-12-04T12:17:21.000Z"
-        },
-        {
-          "title": "Bitcoin hits two-year low over AI encryption fears",
-          "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-          "published": "2026-12-04T10:09:32.000Z"
-        },
-        {
-          "title": "Who are the winners and losers from the Scottish Budget?",
-          "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
-          "published": "2026-12-04T06:26:00.000Z"
         }
       ]
     },
@@ -202,7 +202,167 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+          "title": "How fast can *you* break an elliptic curve?",
+          "link": "https://ecdlp.live/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T17:44:04.000Z"
+        },
+        {
+          "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+          "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+          "published": "2026-12-06T17:29:12.000Z"
+        },
+        {
+          "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+          "link": "https://opsh.dev/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T17:20:26.000Z"
+        },
+        {
+          "title": "Mid-conversation system instructions in the Gemini API",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T17:08:35.000Z"
+        },
+        {
+          "title": "Artie (YC S23) Is Hiring Senior&#x2F;Staff Engineers and Enterprise AES",
+          "link": "https://artie.com/careers",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T17:04:06.000Z"
+        },
+        {
+          "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+          "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T16:38:31.000Z"
+        },
+        {
+          "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+          "link": "https://cactuscompute.com/blog/mirage",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T16:35:19.000Z"
+        },
+        {
+          "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+          "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T16:32:32.000Z"
+        },
+        {
+          "title": "YouTube is demonetizing AI music",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also…",
+          "published": "2026-12-06T16:21:15.000Z"
+        },
+        {
+          "title": "Cracking the cryptogram in a Zürich law firm's window",
+          "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T16:20:37.000Z"
+        },
+        {
+          "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T16:04:41.000Z"
+        },
+        {
+          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T14:46:23.000Z"
+        },
+        {
+          "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+          "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T14:28:54.000Z"
+        },
+        {
+          "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+          "link": "https://rootbar.app/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T14:23:59.000Z"
+        },
+        {
+          "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+          "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some…",
+          "published": "2026-12-06T14:00:00.000Z"
+        },
+        {
+          "title": "LLM UI Smells and How to Avoid Them",
+          "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T13:36:11.000Z"
+        },
+        {
+          "title": "There are too many yearly app recaps",
+          "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it…",
+          "published": "2026-12-06T13:00:00.000Z"
+        },
+        {
+          "title": "An Antikythera Field Trip",
+          "link": "https://analogue.press/p/an-antikythera-field-trip",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T12:57:20.000Z"
+        },
+        {
+          "title": "Local models are good enough now",
+          "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T12:32:50.000Z"
+        },
+        {
+          "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+          "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+          "published": "2026-12-06T12:15:42.000Z"
+        },
+        {
+          "title": "Intel confirms Hyper-Threading flaw in several CPUs",
           "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
           "source": "Hacker News",
           "category": "tech",
@@ -218,14 +378,6 @@
           "published": "2026-12-06T06:49:14.000Z"
         },
         {
-          "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-          "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T06:12:48.000Z"
-        },
-        {
           "title": "OpenSSH adds support for composite ML-DSA 87 &#x2F; ECDSA p384",
           "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
           "source": "Hacker News",
@@ -234,164 +386,12 @@
           "published": "2026-12-06T05:37:18.000Z"
         },
         {
-          "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-          "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T05:32:56.000Z"
-        },
-        {
           "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
           "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-06T04:03:56.000Z"
-        },
-        {
-          "title": "Practical Quantum Safe Bitcoin",
-          "link": "https://github.com/EspressoSystems/PQSB",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T03:01:19.000Z"
-        },
-        {
-          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T02:30:00.000Z"
-        },
-        {
-          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-          "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T02:14:12.000Z"
-        },
-        {
-          "title": "Open Music Theory",
-          "link": "https://viva.pressbooks.pub/openmusictheory/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T02:03:12.000Z"
-        },
-        {
-          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-          "link": "https://github.com/ActionRetro/nugget-linux",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T00:37:45.000Z"
-        },
-        {
-          "title": "The bitter lesson for agent memory",
-          "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T00:06:28.000Z"
-        },
-        {
-          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "link": "https://ghollbeck.github.io/claude-coke-blog/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T00:06:27.000Z"
-        },
-        {
-          "title": "I gave Claude a $100 drone and some instructions",
-          "link": "https://oleksgorpynich.com/blog/claude-drone",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T23:13:03.000Z"
-        },
-        {
-          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out…",
-          "published": "2026-12-05T22:46:47.000Z"
-        },
-        {
-          "title": "OpenBridge, a modern standard for industrial UIs",
-          "link": "https://www.openbridge.no",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T21:31:51.000Z"
-        },
-        {
-          "title": "Science fiction for people who hate science fiction",
-          "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T21:10:19.000Z"
-        },
-        {
-          "title": "Cryptography rumors are getting more specific",
-          "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T20:59:58.000Z"
-        },
-        {
-          "title": "Yo, one of the most pointless apps ever, is back",
-          "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It…",
-          "published": "2026-12-05T20:55:57.000Z"
-        },
-        {
-          "title": "Fortnite launches its ‘next era’ with a new way to play",
-          "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your…",
-          "published": "2026-12-05T20:33:04.000Z"
-        },
-        {
-          "title": "US official: China tested a new kind of space weapon nobody else has",
-          "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "\"China appears to have done something the United States has not done.\"",
-          "published": "2026-12-05T20:24:32.000Z"
-        },
-        {
-          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The…",
-          "published": "2026-12-05T19:49:32.000Z"
-        },
-        {
-          "title": "The need for at least a third mobile OS option",
-          "link": "https://blog.ovalerio.net/archives/3359",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T19:30:07.000Z"
-        },
-        {
-          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-          "link": "https://dreamstation.systems/personal/dkimdebian.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-05T19:12:56.000Z"
         }
       ]
     },
