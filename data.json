@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-06T18:23:30.415Z",
+  "updated": "2026-12-07T00:26:52.104Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+          "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+          "published": "2026-12-07T00:05:38.000Z"
+        },
+        {
+          "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+          "published": "2026-12-07T00:05:33.000Z"
+        },
+        {
+          "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+          "published": "2026-12-06T18:46:09.000Z"
+        },
         {
           "title": "Business secretary warns against laws to slow AI development",
           "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
@@ -75,14 +99,6 @@
           "category": "markets",
           "snippet": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
           "published": "2026-12-05T10:59:40.000Z"
-        },
-        {
-          "title": "Thousands of toys on offer from £1 at charity sale",
-          "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
-          "published": "2026-12-05T07:16:33.000Z"
         },
         {
           "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
@@ -179,22 +195,6 @@
           "category": "markets",
           "snippet": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
           "published": "2026-12-04T12:41:08.000Z"
-        },
-        {
-          "title": "Designer Sir Paul Smith pledges estate to foundation",
-          "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
-          "published": "2026-12-04T12:37:44.000Z"
-        },
-        {
-          "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-          "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-          "published": "2026-12-04T12:17:21.000Z"
         }
       ]
     },
@@ -202,7 +202,127 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "How fast can *you* break an elliptic curve?",
+          "title": "Data Centers in Space Don't Work",
+          "link": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-07T00:02:37.000Z"
+        },
+        {
+          "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+          "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T23:51:36.000Z"
+        },
+        {
+          "title": "\"ARR\" Stands for \"Fraud\"",
+          "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T23:45:32.000Z"
+        },
+        {
+          "title": "French chateau owner takes Google to court over fake reviews",
+          "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T23:06:06.000Z"
+        },
+        {
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "link": "https://twitter.com/game00dev/status/2129709935953076495",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T22:53:09.000Z"
+        },
+        {
+          "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T22:32:45.000Z"
+        },
+        {
+          "title": "Show HN: German Enigma Machine Walkthrough",
+          "link": "https://raemond.com/enigma/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T21:36:50.000Z"
+        },
+        {
+          "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+          "link": "https://github.com/matu6968/open-mt7601u-fw",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T21:33:36.000Z"
+        },
+        {
+          "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+          "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T21:29:40.000Z"
+        },
+        {
+          "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+          "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T21:26:22.000Z"
+        },
+        {
+          "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+          "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T20:48:15.000Z"
+        },
+        {
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T20:21:36.000Z"
+        },
+        {
+          "title": "Learnings from running an LLM honeypot network",
+          "link": "https://vectoral.com/blog/llm-honeypot-network",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-06T20:02:17.000Z"
+        },
+        {
+          "title": "Apple could build an App Store for AI agents",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But…",
+          "published": "2026-12-06T19:11:59.000Z"
+        },
+        {
+          "title": "The uncredited father of the CD has died",
+          "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and…",
+          "published": "2026-12-06T18:25:27.000Z"
+        },
+        {
+          "title": "How fast can you break an elliptic curve?",
           "link": "https://ecdlp.live/",
           "source": "Hacker News",
           "category": "tech",
@@ -216,14 +336,6 @@
           "category": "tech",
           "snippet": "\"We will transform you from tools of the military into symbols of prosperity.\"",
           "published": "2026-12-06T17:29:12.000Z"
-        },
-        {
-          "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-          "link": "https://opsh.dev/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T17:20:26.000Z"
         },
         {
           "title": "Mid-conversation system instructions in the Gemini API",
@@ -258,14 +370,6 @@
           "published": "2026-12-06T16:35:19.000Z"
         },
         {
-          "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
-          "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T16:32:32.000Z"
-        },
-        {
           "title": "YouTube is demonetizing AI music",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
           "source": "The Verge",
@@ -282,122 +386,26 @@
           "published": "2026-12-06T16:20:37.000Z"
         },
         {
-          "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "title": "Making open-source models reliable research assistants for mathematicians",
           "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-06T16:04:41.000Z"
-        },
-        {
-          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-          "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T14:46:23.000Z"
-        },
-        {
-          "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-          "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T14:28:54.000Z"
-        },
-        {
-          "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
-          "link": "https://rootbar.app/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T14:23:59.000Z"
-        },
-        {
-          "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-          "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some…",
-          "published": "2026-12-06T14:00:00.000Z"
-        },
-        {
-          "title": "LLM UI Smells and How to Avoid Them",
-          "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T13:36:11.000Z"
-        },
-        {
-          "title": "There are too many yearly app recaps",
-          "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it…",
-          "published": "2026-12-06T13:00:00.000Z"
-        },
-        {
-          "title": "An Antikythera Field Trip",
-          "link": "https://analogue.press/p/an-antikythera-field-trip",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T12:57:20.000Z"
-        },
-        {
-          "title": "Local models are good enough now",
-          "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T12:32:50.000Z"
-        },
-        {
-          "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-          "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-          "published": "2026-12-06T12:15:42.000Z"
-        },
-        {
-          "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-          "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T07:53:47.000Z"
-        },
-        {
-          "title": "Minisign 2 Is Here",
-          "link": "https://00f.net/2026/12/04/minisign2/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T06:49:14.000Z"
-        },
-        {
-          "title": "OpenSSH adds support for composite ML-DSA 87 &#x2F; ECDSA p384",
-          "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T05:37:18.000Z"
-        },
-        {
-          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-06T04:03:56.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Putting Together A Team See Generally",
+          "link": "https://abovethelaw.com/2026/12/putting-together-a-team-see-generally/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Foley Hoag Casts Ocean's 14: Amal Clooney is joining Foley Hoag as a New York partner to co-chair a new Global Disputes practice with former U.S. Ambassador to Hungary David Pressman. The Opposite Of Super Intelligence: Jensen Huang told…",
+          "published": "2026-12-06T23:52:20.000Z"
+        },
         {
           "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
           "link": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
@@ -581,14 +589,6 @@
           "category": "legal",
           "snippet": "Plus, we may soon hear about new grants.",
           "published": "2026-12-04T14:00:00.000Z"
-        },
-        {
-          "title": "Morning Docket: 12.04.26",
-          "link": "https://abovethelaw.com/2026/12/morning-docket-12-04-26/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "* Trial lawyers identify AI companies as \"gold mine.\" At least the tobacco industry had the good sense not to admit they thought their product would kill everyone. [ Politico ] * Top lawyer for the State Department resigns after only a…",
-          "published": "2026-12-04T13:58:00.000Z"
         }
       ]
     }
