@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-12T23:44:44.139Z",
+  "updated": "2026-12-13T10:50:53.463Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+          "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+          "published": "2026-12-13T07:12:23.000Z"
+        },
+        {
+          "title": "Too few applying for £350 heating subsidy, says MP",
+          "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+          "published": "2026-12-13T06:17:47.000Z"
+        },
+        {
+          "title": "Palace warning over Andrew bankers' North Korea links",
+          "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+          "published": "2026-12-13T06:01:25.000Z"
+        },
+        {
+          "title": "How to keep your parcels safe from thieves ahead of Christmas",
+          "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+          "published": "2026-12-13T01:30:35.000Z"
+        },
+        {
+          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+          "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+          "published": "2026-12-13T00:27:57.000Z"
+        },
         {
           "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
           "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
@@ -59,14 +99,6 @@
           "category": "markets",
           "snippet": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
           "published": "2026-12-12T07:05:58.000Z"
-        },
-        {
-          "title": "Mechanics warn social media DIY car repairs can be dangerous",
-          "link": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Garage owners report increase in DIY repairs as drivers turn to social media for advice.",
-          "published": "2026-12-12T07:05:38.000Z"
         },
         {
           "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
@@ -163,44 +195,116 @@
           "category": "markets",
           "snippet": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
           "published": "2026-12-11T09:00:01.000Z"
-        },
-        {
-          "title": "What GWR renationalisation means for passengers",
-          "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
-          "published": "2026-12-11T06:20:05.000Z"
-        },
-        {
-          "title": "Who is Time Person of The Year Dario Amodei?",
-          "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "It comes as advances made by AI are triggering increased concerns about the technology.",
-          "published": "2026-12-11T04:44:15.000Z"
-        },
-        {
-          "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-          "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
-          "published": "2026-12-11T01:34:21.000Z"
-        },
-        {
-          "title": "Why packaging is becoming collectable",
-          "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-          "published": "2026-12-11T00:02:31.000Z"
         }
       ]
     },
     "tech": {
       "label": "Tech Developments",
       "items": [
+        {
+          "title": "Ace Music V1 Flash: Local open weight text to song",
+          "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T09:30:38.000Z"
+        },
+        {
+          "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+          "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T08:54:24.000Z"
+        },
+        {
+          "title": "Oxford Handbooks",
+          "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T06:54:47.000Z"
+        },
+        {
+          "title": "Memory safe C and C++, checked at compile time",
+          "link": "https://safe-c-project.github.io/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T05:21:47.000Z"
+        },
+        {
+          "title": "OriDomi – fold the DOM like paper",
+          "link": "https://oridomi.dmotz.net/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T05:05:25.000Z"
+        },
+        {
+          "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+          "link": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T04:45:55.000Z"
+        },
+        {
+          "title": "RScode: A VSCode Clone in Rust",
+          "link": "https://github.com/rokartur/rscode",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T04:45:00.000Z"
+        },
+        {
+          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+          "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T04:34:55.000Z"
+        },
+        {
+          "title": "Ask HN: What are you optimistic about?",
+          "link": "https://news.ycombinator.com/item?id=50872798",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T04:16:47.000Z"
+        },
+        {
+          "title": "An Agreement with André, and What's Next",
+          "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T04:10:39.000Z"
+        },
+        {
+          "title": "SSH-only operating system for the Macintosh SE",
+          "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T03:11:46.000Z"
+        },
+        {
+          "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+          "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T01:03:29.000Z"
+        },
+        {
+          "title": "Installing PWA just became way easier",
+          "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-13T00:21:40.000Z"
+        },
         {
           "title": "Why JRR Tolkien never goes out of date",
           "link": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
@@ -210,20 +314,12 @@
           "published": "2026-12-12T23:24:58.000Z"
         },
         {
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title": "The extended Riemann hypothesis",
           "link": "https://math.mit.edu/~drew/erh/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-12T22:48:46.000Z"
-        },
-        {
-          "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-          "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-12T22:26:36.000Z"
         },
         {
           "title": "BMDS – Bare Metal Do Stuff",
@@ -242,14 +338,6 @@
           "published": "2026-12-12T21:44:48.000Z"
         },
         {
-          "title": "Ask HN: How unsafe are old devices?",
-          "link": "https://news.ycombinator.com/item?id=50869932",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-12T21:36:41.000Z"
-        },
-        {
           "title": "Zinc: An OCaml Bytecode CPU on FPGA",
           "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
           "source": "Hacker News",
@@ -258,20 +346,12 @@
           "published": "2026-12-12T21:13:04.000Z"
         },
         {
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+          "link": "https://github.com/Pauli1Go/a12z-linux",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-12T21:00:02.000Z"
-        },
-        {
-          "title": "The Making of a Market Maker (2025)",
-          "link": "https://colossus.com/article/thomas-peterffy-market-maker/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-12T20:57:52.000Z"
+          "published": "2026-12-12T20:33:39.000Z"
         },
         {
           "title": "Cat Petting Simulator",
@@ -290,14 +370,6 @@
           "published": "2026-12-12T19:13:02.000Z"
         },
         {
-          "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-          "link": "https://github.com/tuct/alpstuga-esphome",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-12T18:35:46.000Z"
-        },
-        {
           "title": "The abc conjecture [pdf]",
           "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
           "source": "Hacker News",
@@ -314,84 +386,12 @@
           "published": "2026-12-12T18:00:00.000Z"
         },
         {
-          "title": "QEMU is wasting your time",
-          "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-12T17:52:08.000Z"
-        },
-        {
           "title": "MediaTek AP driver: WPA2&#x2F;WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
           "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-12T17:42:47.000Z"
-        },
-        {
-          "title": "OpenAI’s new water and power numbers are missing the big picture",
-          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single…",
-          "published": "2026-12-12T17:24:57.000Z"
-        },
-        {
-          "title": "Ledger tells Taproot users to move funds",
-          "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an…",
-          "published": "2026-12-12T17:20:14.000Z"
-        },
-        {
-          "title": "Critical security update in Home Assistant 2026.12.2",
-          "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-12T17:04:55.000Z"
-        },
-        {
-          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-          "link": "https://github.com/McFredward/TableTop-Beamer",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-12T17:02:50.000Z"
-        },
-        {
-          "title": "Boys Noize on his tech obsessions and investing in yourself",
-          "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the…",
-          "published": "2026-12-12T16:00:00.000Z"
-        },
-        {
-          "title": "Where we live, and where we don't",
-          "link": "https://wherewelive.bogachev.fr/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-12T15:10:30.000Z"
-        },
-        {
-          "title": "Why the SpaceX-Tesla merger fell apart",
-          "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Today, I m talking with former superstar Verge reporter Sean O Kane, who just joined The Wall Street Journal to cover Tesla. He s here to talk about one of the biggest surprises in Elon Musk s world in a while: the proposed merger between…",
-          "published": "2026-12-12T15:00:00.000Z"
-        },
-        {
-          "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-          "link": "https://github.com/dadanobel/ptolemy",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-12T14:46:13.000Z"
         }
       ]
     },
