@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-18T17:06:40.018Z",
+  "updated": "2026-12-18T21:14:44.445Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+          "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+          "source": "CNBC Business",
+          "category": "markets",
+          "snippet": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+          "published": "2026-12-18T17:50:23.000Z"
+        },
         {
           "title": "We have never seen this many cyber-attacks. This is why they're happening",
           "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -187,14 +195,6 @@
           "category": "markets",
           "snippet": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
           "published": "2026-12-17T18:51:58.000Z"
-        },
-        {
-          "title": "Christmas joy for Poundland workers after jobs are saved",
-          "link": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
-          "published": "2026-12-17T18:35:47.000Z"
         }
       ]
     },
@@ -202,12 +202,172 @@
       "label": "Tech Developments",
       "items": [
         {
+          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+          "published": "2026-12-18T21:06:44.000Z"
+        },
+        {
+          "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+          "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T20:56:56.000Z"
+        },
+        {
+          "title": "New versions of CockroachDB are going to be closed source",
+          "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T20:50:26.000Z"
+        },
+        {
+          "title": "State Department takes systems offline amid cybersecurity investigation",
+          "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+          "published": "2026-12-18T20:48:59.000Z"
+        },
+        {
+          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T20:30:37.000Z"
+        },
+        {
+          "title": "Show HN: 107.9 tok&#x2F;s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+          "link": "https://github.com/V3sr/chonk.cpp",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T19:57:18.000Z"
+        },
+        {
+          "title": "Foxfire is the key to this wooden necklace's green glow",
+          "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+          "published": "2026-12-18T19:40:03.000Z"
+        },
+        {
+          "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+          "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it…",
+          "published": "2026-12-18T19:01:12.000Z"
+        },
+        {
+          "title": "M 7.1 – East of Hokkaido, Japan",
+          "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T18:48:12.000Z"
+        },
+        {
+          "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+          "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+          "published": "2026-12-18T18:41:54.000Z"
+        },
+        {
+          "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+          "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T18:20:59.000Z"
+        },
+        {
+          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T18:16:57.000Z"
+        },
+        {
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "link": "https://project-elyx.github.io/ATor/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T18:06:01.000Z"
+        },
+        {
+          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+          "link": "https://github.com/emberian/swarmholler",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T18:04:36.000Z"
+        },
+        {
+          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+          "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+          "published": "2026-12-18T17:59:32.000Z"
+        },
+        {
+          "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+          "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Help raise a charity haul that's already near $9,000 in just a few days.",
+          "published": "2026-12-18T17:45:32.000Z"
+        },
+        {
+          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+          "published": "2026-12-18T17:23:52.000Z"
+        },
+        {
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+          "published": "2026-12-18T17:00:22.000Z"
+        },
+        {
           "title": "Edible \"battery noodles\" used to power implants",
           "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
           "source": "Ars Technica",
           "category": "tech",
           "snippet": "A biodegradable battery noodle can link up with devices in the digestive tract.",
           "published": "2026-12-18T17:00:17.000Z"
+        },
+        {
+          "title": "Ask HN: What is the point of LICENCE in the AI age?",
+          "link": "https://news.ycombinator.com/item?id=50954030",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T16:59:32.000Z"
+        },
+        {
+          "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+          "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T16:48:29.000Z"
         },
         {
           "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
@@ -232,172 +392,76 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-18T16:31:04.000Z"
-        },
-        {
-          "title": "Gemini Helium",
-          "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T16:24:46.000Z"
-        },
-        {
-          "title": "Anthropic's Rattle Language",
-          "link": "https://github.com/anthropics/rattle",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T16:15:01.000Z"
-        },
-        {
-          "title": "GPT‑Live‑1.2 with full-duplex video",
-          "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T16:04:39.000Z"
-        },
-        {
-          "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-          "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Is one-handed use obsolete?",
-          "published": "2026-12-18T15:47:52.000Z"
-        },
-        {
-          "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
-          "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T15:26:17.000Z"
-        },
-        {
-          "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-          "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42…",
-          "published": "2026-12-18T15:21:38.000Z"
-        },
-        {
-          "title": "007 First Light is getting a sequel",
-          "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that…",
-          "published": "2026-12-18T15:18:04.000Z"
-        },
-        {
-          "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-          "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T14:57:47.000Z"
-        },
-        {
-          "title": "The Snap Specs are a disaster",
-          "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I…",
-          "published": "2026-12-18T14:39:32.000Z"
-        },
-        {
-          "title": "The first live-action Zelda movie footage is coming next week",
-          "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says…",
-          "published": "2026-12-18T14:21:39.000Z"
-        },
-        {
-          "title": "The Future of Libjpeg-Turbo",
-          "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T14:18:32.000Z"
-        },
-        {
-          "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-          "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has…",
-          "published": "2026-12-18T14:18:28.000Z"
-        },
-        {
-          "title": "Contabo got pwned. How bad is it? They'd like to know too",
-          "link": "https://chalmovsky.com/posts/contabo",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T14:10:45.000Z"
-        },
-        {
-          "title": "Silksong’s first expansion feels like a grand pirate adventure",
-          "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and…",
-          "published": "2026-12-18T14:00:00.000Z"
-        },
-        {
-          "title": "Using Apple's foundation models in Wolfram Language sessions",
-          "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T13:52:56.000Z"
-        },
-        {
-          "title": "Long Live Anna's Archive",
-          "link": "https://murugappan.com/long-live-annas-archive/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T13:33:32.000Z"
-        },
-        {
-          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100…",
-          "published": "2026-12-18T13:00:03.000Z"
-        },
-        {
-          "title": "The irony behind Anna's Archive shutdown",
-          "link": "https://carette.xyz/posts/money_vs_justice/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T12:27:33.000Z"
-        },
-        {
-          "title": "Ask HN: Should HN have its own &#x2F;meet page?",
-          "link": "https://news.ycombinator.com/item?id=50950472",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T12:25:18.000Z"
-        },
-        {
-          "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-          "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T12:01:11.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Law Student One Semester From His J.D. Killed On Birthday Trip",
+          "link": "https://abovethelaw.com/2026/12/law-student-one-semester-from-his-j-d-killed-on-birthday-trip/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "'Allen was ours.' The post Law Student One Semester From His J.D. Killed On Birthday Trip appeared first on Above the Law .",
+          "published": "2026-12-18T21:00:00.000Z"
+        },
+        {
+          "title": "Every Firm That s Picked Over The Carcass Of Weil Gotshal, Ranked",
+          "link": "https://abovethelaw.com/2026/11/mapping-the-weil-diaspora-one-partner-at-a-time/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "We've updated our Weil Diaspora tracker: 241 partners, 32 firms, and counting. Who's winning? The post Every Firm That s Picked Over The Carcass Of Weil Gotshal, Ranked appeared first on Above the Law .",
+          "published": "2026-12-18T20:43:00.000Z"
+        },
+        {
+          "title": "These Lawyers Are Fresh Out Of Law School And Already Costing Clients $1,000 An Hour",
+          "link": "https://abovethelaw.com/2026/12/these-lawyers-are-fresh-out-of-law-school-and-already-costing-clients-1000-an-hour/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Some junior lawyers worry their rates will upset clients, even as firms keep pushing them higher. The post These Lawyers Are Fresh Out Of Law School And Already Costing Clients $1,000 An Hour appeared first on Above the Law .",
+          "published": "2026-12-18T20:13:00.000Z"
+        },
+        {
+          "title": "Venezuelan nationals ask Supreme Court to deny Trump administration’s request to end their protected status",
+          "link": "https://www.scotusblog.com/2026/12/venezuelan-nationals-ask-supreme-court-to-deny-trump-administrations-request-to-end-their-protec/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Lawyers representing Venezuelan citizens who are in the United States under a program that allows them to remain here and work urged the Supreme Court on Friday to deny the Trump administration’s request to be able to end their…",
+          "published": "2026-12-18T19:46:32.000Z"
+        },
+        {
+          "title": "Associates Would Like To Take Their Vacation, Not Attend Your Wellness Webinar",
+          "link": "https://abovethelaw.com/2026/12/associates-would-like-to-take-their-vacation-not-attend-your-wellness-webinar/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "A look at what actually makes associates stay at their Biglaw firms. The post Associates Would Like To Take Their Vacation, Not Attend Your Wellness Webinar appeared first on Above the Law .",
+          "published": "2026-12-18T19:28:39.000Z"
+        },
+        {
+          "title": "Biglaw Holiday Runway Show Ends Dynasty",
+          "link": "https://abovethelaw.com/2026/12/biglaw-holiday-runway-show-ends-dynasty/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Seward Kissel's annual competition put an end to dominant run. The post Biglaw Holiday Runway Show Ends Dynasty appeared first on Above the Law .",
+          "published": "2026-12-18T18:44:44.000Z"
+        },
+        {
+          "title": "Elite Litigation Boutique Makes The Holidays Even Happier With Six-Figure Bonuses",
+          "link": "https://abovethelaw.com/2026/12/elite-litigation-boutique-makes-the-holidays-even-happier-with-six-figure-bonuses/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Associates have 155,000 reasons to celebrate. The post Elite Litigation Boutique Makes The Holidays Even Happier With Six-Figure Bonuses appeared first on Above the Law .",
+          "published": "2026-12-18T18:01:00.000Z"
+        },
+        {
+          "title": "Brendan Carr’s Illegal Assault On Media Consolidation Limits Moves Forward",
+          "link": "https://abovethelaw.com/2026/12/brendan-carrs-illegal-assault-on-media-consolidation-limits-moves-forward/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "From the propaganda-for-everybody! dept The post Brendan Carr’s Illegal Assault On Media Consolidation Limits Moves Forward appeared first on Above the Law .",
+          "published": "2026-12-18T17:12:00.000Z"
+        },
         {
           "title": "The Playbook Strategy: A Step-By-Step Guide For Planning Your Conference Success!",
           "link": "https://abovethelaw.com/2026/11/the-playbook-strategy-a-step-by-step-guide-for-planning-your-conference-success/",
@@ -525,70 +589,6 @@
           "category": "legal",
           "snippet": "It started with a bar exam scoring scandal and it's become an absolute trainwreck. The post Have We Tried Turning The Arkansas Supreme Court Off And On Again To See If It Works? appeared first on Above the Law .",
           "published": "2026-12-17T19:32:00.000Z"
-        },
-        {
-          "title": "Biglaw Merger Mania Has Officially Reached The Big Easy",
-          "link": "https://abovethelaw.com/2026/12/biglaw-merger-mania-has-officially-reached-the-big-easy/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Laissez les mergers rouler. The post Biglaw Merger Mania Has Officially Reached The Big Easy appeared first on Above the Law .",
-          "published": "2026-12-17T18:47:00.000Z"
-        },
-        {
-          "title": "Hey Adam Schiff, Maybe Don t Put Judges On Wanted Posters?",
-          "link": "https://abovethelaw.com/2026/12/hey-adam-schiff-maybe-dont-put-judges-on-wanted-posters/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The receipts are damning, the bounty aesthetic isn't necessary. The post Hey Adam Schiff, Maybe Don t Put Judges On Wanted Posters? appeared first on Above the Law .",
-          "published": "2026-12-17T18:01:00.000Z"
-        },
-        {
-          "title": "Make Next Year Your Most Profitable Yet: The Small Firm Year-End Operations Checklist",
-          "link": "https://abovethelaw.com/2026/12/make-next-year-your-most-profitable-yet-the-small-firm-year-end-operations-checklist/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "[Sponsored] Looking to improve your operations in 2027? From business planning to documenting your upgrades, this webinar has got your law firm covered. The post Make Next Year Your Most Profitable Yet: The Small Firm Year-End Operations…",
-          "published": "2026-12-17T17:17:00.000Z"
-        },
-        {
-          "title": "Legora’s Holiday Gift To Pro Bono: $750,000",
-          "link": "https://www.lawnext.com/2026/12/legoras-holiday-gift-to-pro-bono-750000.html",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The company said it is donating the money to five pro bono organizations in the U.S. and the U.K.: the Pro Bono Institute, American Bar Endowment, All Rise, LawWorks, and Law Centres Network. The post Legora’s Holiday Gift To Pro Bono:…",
-          "published": "2026-12-17T16:33:39.000Z"
-        },
-        {
-          "title": "ATL Holiday Card Contest: The Finalists! (2026)",
-          "link": "https://abovethelaw.com/2026/12/atl-holiday-card-contest-the-finalists-2026/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Which of these law firm holiday cards is the best of 2026? Cast your vote! The post ATL Holiday Card Contest: The Finalists! (2026) appeared first on Above the Law .",
-          "published": "2026-12-17T15:42:00.000Z"
-        },
-        {
-          "title": "What Should Healthcare Leaders Learn From California’s New Workplace Violence Law?",
-          "link": "https://medcitynews.com/2026/12/what-should-healthcare-leaders-learn-from-californias-new-workplace-violence-law/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Under the new state law, hospitals will be required to implement automated weapons screenings and maintain security staffing at their main public entrance, emergency department entrance, and labor and delivery entrance. The post What…",
-          "published": "2026-12-17T15:04:00.000Z"
-        },
-        {
-          "title": "Who writes the Supreme Court's unsigned emergency orders?",
-          "link": "https://www.scotusblog.com/2026/12/who-writes-the-supreme-courts-unsigned-emergency-orders/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "One of the most distinct characteristics of emergency docket orders is that they are unsigned. Individual justices put their names on concurrences, statements, and dissents, but the order itself speaks for the court. Most of these orders…",
-          "published": "2026-12-17T15:00:00.000Z"
-        },
-        {
-          "title": "Trump administration stumbles over basic questions at third-country removal oral argument",
-          "link": "https://www.scotusblog.com/2026/12/trump-administration-stumbles-over-basic-questions-at-third-country-removal-oral-argument/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "The U.S. solicitor general’s primary role is to represent the United States government in Supreme Court litigation. But during oral argument last week in a case concerning the Trump administration’s third-country removal policy, current…",
-          "published": "2026-12-17T14:30:00.000Z"
         }
       ]
     }
