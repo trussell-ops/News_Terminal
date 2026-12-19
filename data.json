@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:14:10.375Z",
+  "updated": "2026-12-19T15:57:53.607Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
@@ -202,36 +202,92 @@
       "label": "Tech Developments",
       "items": [
         {
+          "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+          "link": "https://m.slashdot.org/story/459730",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-19T15:15:45.000Z"
+        },
+        {
+          "title": "The Verge’s 2026 holiday gift guide for kids",
+          "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the…",
+          "published": "2026-12-19T15:00:00.000Z"
+        },
+        {
+          "title": "The year AI got better, and the backlash got worse",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the…",
+          "published": "2026-12-19T15:00:00.000Z"
+        },
+        {
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "link": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-19T14:06:24.000Z"
+        },
+        {
+          "title": "Of course AI can’t make GTA VI",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement,…",
+          "published": "2026-12-19T14:00:00.000Z"
+        },
+        {
+          "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+          "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its…",
+          "published": "2026-12-19T14:00:00.000Z"
+        },
+        {
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-19T13:39:22.000Z"
+        },
+        {
+          "title": "The Wastefulness of Tech",
+          "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-19T13:30:02.000Z"
+        },
+        {
+          "title": "Our favorite Installer things of 2026",
+          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been…",
+          "published": "2026-12-19T13:00:00.000Z"
+        },
+        {
+          "title": "Trump aims to cement lax methane rules for oil and gas",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+          "published": "2026-12-19T12:15:32.000Z"
+        },
+        {
           "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
           "link": "https://news.ycombinator.com/item?id=50962809",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-19T08:04:59.000Z"
-        },
-        {
-          "title": "Show HN: ML News – Hacker News for machine learning related content",
-          "link": "https://mlnews.fyi/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-19T07:25:36.000Z"
-        },
-        {
-          "title": "Discord: Enabling Project Phoenix",
-          "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-19T06:16:28.000Z"
-        },
-        {
-          "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-          "link": "https://opendingo.com/research/2026-11-popular-websites",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-19T05:17:10.000Z"
         },
         {
           "title": "Gitlab.com now supports post-quantum SSH keys",
@@ -314,14 +370,6 @@
           "published": "2026-12-18T22:37:33.000Z"
         },
         {
-          "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-          "link": "https://arxiv.org/abs/2612.28930",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T22:32:29.000Z"
-        },
-        {
           "title": "Mom sues Google, says Gemini urged teen daughter to run away",
           "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
           "source": "Ars Technica",
@@ -344,54 +392,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-18T21:24:54.000Z"
-        },
-        {
-          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-          "published": "2026-12-18T21:06:44.000Z"
-        },
-        {
-          "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-          "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T20:56:56.000Z"
-        },
-        {
-          "title": "New versions of CockroachDB are going to be closed source",
-          "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T20:50:26.000Z"
-        },
-        {
-          "title": "State Department takes systems offline amid cybersecurity investigation",
-          "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-          "published": "2026-12-18T20:48:59.000Z"
-        },
-        {
-          "title": "Bongo Cat",
-          "link": "https://bongo.cat/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T20:06:49.000Z"
-        },
-        {
-          "title": "Show HN: 107.9 tok&#x2F;s on one RTX 3090 with Mistral 5 Nano (95B)",
-          "link": "https://github.com/V3sr/chonk.cpp",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T19:57:18.000Z"
         }
       ]
     },
