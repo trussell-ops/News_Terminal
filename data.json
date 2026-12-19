@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-18T21:14:44.445Z",
+  "updated": "2026-12-19T00:45:22.573Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Late Christmas shopping surge 'essential' says retail association",
+          "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+          "published": "2026-12-18T23:01:42.000Z"
+        },
+        {
+          "title": "Gas bills to rise by £237 a year from January",
+          "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+          "published": "2026-12-18T21:26:25.000Z"
+        },
         {
           "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
           "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
@@ -101,14 +117,6 @@
           "published": "2026-12-18T07:48:21.000Z"
         },
         {
-          "title": "'Judge me on the cost of living' says PM",
-          "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
-          "published": "2026-12-18T06:00:23.000Z"
-        },
-        {
           "title": "Crypto thefts soar past $9bn to new high, researchers say",
           "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
@@ -187,20 +195,108 @@
           "category": "markets",
           "snippet": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
           "published": "2026-12-17T19:03:51.000Z"
-        },
-        {
-          "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-          "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
-          "published": "2026-12-17T18:51:58.000Z"
         }
       ]
     },
     "tech": {
       "label": "Tech Developments",
       "items": [
+        {
+          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+          "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for…",
+          "published": "2026-12-18T23:47:42.000Z"
+        },
+        {
+          "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+          "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "During recycling, the carbon dioxide gets captured into a mineral.",
+          "published": "2026-12-18T23:23:02.000Z"
+        },
+        {
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T23:17:24.000Z"
+        },
+        {
+          "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+          "link": "https://arxiv.org/abs/2612.14168",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T23:14:46.000Z"
+        },
+        {
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more…",
+          "published": "2026-12-18T23:04:08.000Z"
+        },
+        {
+          "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+          "published": "2026-12-18T22:55:08.000Z"
+        },
+        {
+          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ)…",
+          "published": "2026-12-18T22:37:33.000Z"
+        },
+        {
+          "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+          "link": "https://arxiv.org/abs/2612.28930",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T22:32:29.000Z"
+        },
+        {
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+          "published": "2026-12-18T21:59:31.000Z"
+        },
+        {
+          "title": "Immich v4.0",
+          "link": "https://immich.app/blog/v4.0.0-release",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T21:51:46.000Z"
+        },
+        {
+          "title": "GTA VI Now Playable at 30 FPS on Linux",
+          "link": "https://portwatch-vi.xyz/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T21:47:17.000Z"
+        },
+        {
+          "title": "Muse Glimmer 1.5",
+          "link": "https://dev.meta.ai/models/muse-glimmer",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T21:24:54.000Z"
+        },
         {
           "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
           "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
@@ -210,12 +306,20 @@
           "published": "2026-12-18T21:06:44.000Z"
         },
         {
-          "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+          "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
           "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-18T20:56:56.000Z"
+        },
+        {
+          "title": "PiSKuit: WPA2&#x2F;WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+          "link": "https://subjective.work/blog/piskuit/en.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-18T20:51:03.000Z"
         },
         {
           "title": "New versions of CockroachDB are going to be closed source",
@@ -234,15 +338,15 @@
           "published": "2026-12-18T20:48:59.000Z"
         },
         {
-          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-          "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "title": "Bongo Cat",
+          "link": "https://bongo.cat/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-18T20:30:37.000Z"
+          "published": "2026-12-18T20:06:49.000Z"
         },
         {
-          "title": "Show HN: 107.9 tok&#x2F;s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+          "title": "Show HN: 107.9 tok&#x2F;s on one RTX 3090 with Mistral 5 Nano (95B)",
           "link": "https://github.com/V3sr/chonk.cpp",
           "source": "Hacker News",
           "category": "tech",
@@ -266,14 +370,6 @@
           "published": "2026-12-18T19:01:12.000Z"
         },
         {
-          "title": "M 7.1 – East of Hokkaido, Japan",
-          "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T18:48:12.000Z"
-        },
-        {
           "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
           "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
           "source": "Ars Technica",
@@ -290,114 +386,82 @@
           "published": "2026-12-18T18:20:59.000Z"
         },
         {
-          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T18:16:57.000Z"
-        },
-        {
           "title": "Anna's Archive Torrent Swarm Triage",
           "link": "https://project-elyx.github.io/ATor/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-18T18:06:01.000Z"
-        },
-        {
-          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-          "link": "https://github.com/emberian/swarmholler",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T18:04:36.000Z"
-        },
-        {
-          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-          "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-          "published": "2026-12-18T17:59:32.000Z"
-        },
-        {
-          "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-          "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Help raise a charity haul that's already near $9,000 in just a few days.",
-          "published": "2026-12-18T17:45:32.000Z"
-        },
-        {
-          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-          "published": "2026-12-18T17:23:52.000Z"
-        },
-        {
-          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-          "published": "2026-12-18T17:00:22.000Z"
-        },
-        {
-          "title": "Edible \"battery noodles\" used to power implants",
-          "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-          "published": "2026-12-18T17:00:17.000Z"
-        },
-        {
-          "title": "Ask HN: What is the point of LICENCE in the AI age?",
-          "link": "https://news.ycombinator.com/item?id=50954030",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T16:59:32.000Z"
-        },
-        {
-          "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-          "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T16:48:29.000Z"
-        },
-        {
-          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-          "published": "2026-12-18T16:33:45.000Z"
-        },
-        {
-          "title": "Gemini Helium",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T16:33:12.000Z"
-        },
-        {
-          "title": "Ask HN: Intentional Typos on HN?",
-          "link": "https://news.ycombinator.com/item?id=50953555",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-18T16:31:04.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Arkansas s Supreme Court Is Now Openly At War With Itself See Also",
+          "link": "https://abovethelaw.com/2026/12/arkansass-supreme-court-is-now-openly-at-war-with-itself-see-also/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Arkansas Supreme Court Ousts Its Chief Justice Faster Than You Can Microwave A Burrito: The dissenting justice got five minutes' notice. Five! What Keeps Associates At Their Firms? Here's a Hint: It's not the wellness webinar. Still…",
+          "published": "2026-12-19T00:16:00.000Z"
+        },
+        {
+          "title": "When The ABA First Counted Lawyers, There Weren t Many",
+          "link": "https://abovethelaw.com/2026/12/when-the-aba-first-counted-lawyers-there-werent-many/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The profession has grown more than twentyfold since. The post When The ABA First Counted Lawyers, There Weren t Many appeared first on Above the Law .",
+          "published": "2026-12-18T23:46:00.000Z"
+        },
+        {
+          "title": "New Year, New Revenue Goals: Mapping Out Your 2027 Conference Attendance",
+          "link": "https://abovethelaw.com/2026/12/new-year-new-revenue-goals-mapping-out-your-2027-conference-attendance/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "What to do before, during, and after an event. The post New Year, New Revenue Goals: Mapping Out Your 2027 Conference Attendance appeared first on Above the Law .",
+          "published": "2026-12-18T23:16:00.000Z"
+        },
+        {
+          "title": "Floyd Mayweather Is Not Your Lawyer. So Who Is?",
+          "link": "https://abovethelaw.com/2026/12/floyd-mayweather-is-not-your-lawyer-so-who-is/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "If you are injured and need a lawyer, you won't be seeking out Floyd Mayweather. The post Floyd Mayweather Is Not Your Lawyer. So Who Is? appeared first on Above the Law .",
+          "published": "2026-12-18T22:45:00.000Z"
+        },
+        {
+          "title": "Defense Firms: We Gotta Mind The Gap",
+          "link": "https://abovethelaw.com/2026/12/defense-firms-we-gotta-mind-the-gap/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "For defense firms that bill by the hour, technology and AI decrease billable time and profit. The post Defense Firms: We Gotta Mind The Gap appeared first on Above the Law .",
+          "published": "2026-12-18T22:15:00.000Z"
+        },
+        {
+          "title": "Why Do Some Lawyers Omit Graduation Years From Bios?",
+          "link": "https://abovethelaw.com/2026/12/why-do-some-lawyers-omit-graduation-years-from-bios/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Omitting graduation years can sometimes draw more attention to the very information you're trying to avoid disclosing. The post Why Do Some Lawyers Omit Graduation Years From Bios? appeared first on Above the Law .",
+          "published": "2026-12-18T22:00:00.000Z"
+        },
+        {
+          "title": "Arkansas Chief Justice Suspended In A Five-Minute Vote As Scandal Reaches Conspiracy Stage",
+          "link": "https://abovethelaw.com/2026/12/arkansas-chief-justice-suspended-in-a-five-minute-vote-as-scandal-reaches-conspiracy-stage/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Bar exam debacle becomes full-blown crisis. The post Arkansas Chief Justice Suspended In A Five-Minute Vote As Scandal Reaches Conspiracy Stage appeared first on Above the Law .",
+          "published": "2026-12-18T21:44:00.000Z"
+        },
+        {
+          "title": "Associate Compensation Scorecard: The 2026 Biglaw Bonus And Salary Tracker",
+          "link": "https://abovethelaw.com/2026/06/associate-compensation-scorecard-the-2026-summer-of-salary-increases/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The race to match is on. We'll keep track of every raise, bonus, and compensation move as law firms make their decisions. The post Associate Compensation Scorecard: The 2026 Biglaw Bonus And Salary Tracker appeared first on Above the Law .",
+          "published": "2026-12-18T21:14:00.000Z"
+        },
         {
           "title": "Law Student One Semester From His J.D. Killed On Birthday Trip",
           "link": "https://abovethelaw.com/2026/12/law-student-one-semester-from-his-j-d-killed-on-birthday-trip/",
@@ -525,70 +589,6 @@
           "category": "legal",
           "snippet": "Trump's Judicial Nominees Deserve The Roast, Judges Don't Deserve The Wanted Poster: It's December, Senator. The Naughty List was right there. Arkansas Chief Justice Wants A Grand Jury To Investigate Her Own Court, Including Herself: This…",
           "published": "2026-12-18T00:33:00.000Z"
-        },
-        {
-          "title": "The Lawyer Population Is Booming In One State More Than Anywhere Else",
-          "link": "https://abovethelaw.com/2026/12/the-lawyer-population-is-booming-in-one-state-more-than-anywhere-else/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "While others shed lawyers, this one added them the fastest. The post The Lawyer Population Is Booming In One State More Than Anywhere Else appeared first on Above the Law .",
-          "published": "2026-12-18T00:00:00.000Z"
-        },
-        {
-          "title": "An Illinois Judge Throws The AI Baby Out With The Bathwater",
-          "link": "https://abovethelaw.com/2026/12/an-illinois-judge-throws-the-ai-baby-out-with-the-bathwater/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Arguments should be evaluated on their merits, not on where they came from. The post An Illinois Judge Throws The AI Baby Out With The Bathwater appeared first on Above the Law .",
-          "published": "2026-12-17T23:16:00.000Z"
-        },
-        {
-          "title": "Seward Kissel Bonuses Are Here With A Little Extra, If You Billed For It",
-          "link": "https://abovethelaw.com/2026/12/seward-kissel-bonuses-are-here-with-a-little-extra-if-you-billed-for-it/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Assuming you've been billing all year. The post Seward & Kissel Bonuses Are Here With A Little Extra, If You Billed For It appeared first on Above the Law .",
-          "published": "2026-12-17T22:54:57.000Z"
-        },
-        {
-          "title": "Starting A Law Firm In 2027? Check Out This Free Video Playlist!",
-          "link": "https://www.myshingle.com/2026/12/starting-a-law-firm-in-2027-check-out-our-updated-free-video-playlist/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "MyShingle’s recently updated their free YouTube playlist with even more resources to help you get your practice off the ground. The post Starting A Law Firm In 2027? Check Out This Free Video Playlist! appeared first on Above the Law .",
-          "published": "2026-12-17T22:33:00.000Z"
-        },
-        {
-          "title": "What Nicole Kidman Taught Me In An Unexpected Moment",
-          "link": "https://abovethelaw.com/2026/12/what-nicole-kidman-taught-me-in-an-unexpected-moment/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Many women are conditioned to make the best of a situation rather than risk being perceived as difficult. The post What Nicole Kidman Taught Me In An Unexpected Moment appeared first on Above the Law .",
-          "published": "2026-12-17T21:44:00.000Z"
-        },
-        {
-          "title": "Sometimes Your Mentor Is Opposing Counsel",
-          "link": "https://abovethelaw.com/2026/12/sometimes-your-mentor-is-opposing-counsel/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "If you’re a young litigator looking for a mentor, take a look at the service list. The post Sometimes Your Mentor Is Opposing Counsel appeared first on Above the Law .",
-          "published": "2026-12-17T21:04:00.000Z"
-        },
-        {
-          "title": "Jenner Block Makes History With New Co-Chair After Trump Fight",
-          "link": "https://abovethelaw.com/2026/12/jenner-block-makes-history-with-new-co-chair-after-trump-fight/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Katya Jestin will become the first woman to lead the firm as it moves to a two-chair model. The post Jenner & Block Makes History With New Co-Chair After Trump Fight appeared first on Above the Law .",
-          "published": "2026-12-17T20:15:00.000Z"
-        },
-        {
-          "title": "Have We Tried Turning The Arkansas Supreme Court Off And On Again To See If It Works?",
-          "link": "https://abovethelaw.com/2026/12/have-we-tried-turning-the-arkansas-supreme-court-off-and-on-again-to-see-if-it-works/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "It started with a bar exam scoring scandal and it's become an absolute trainwreck. The post Have We Tried Turning The Arkansas Supreme Court Off And On Again To See If It Works? appeared first on Above the Law .",
-          "published": "2026-12-17T19:32:00.000Z"
         }
       ]
     }
