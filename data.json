@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-20T12:57:54.625Z",
+  "updated": "2026-12-20T17:36:06.843Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+          "source": "CNBC Business",
+          "category": "markets",
+          "snippet": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+          "published": "2026-12-20T13:08:38.000Z"
+        },
+        {
+          "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+          "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+          "source": "CNBC Business",
+          "category": "markets",
+          "snippet": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+          "published": "2026-12-20T13:07:37.000Z"
+        },
+        {
+          "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+          "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+          "source": "CNBC Business",
+          "category": "markets",
+          "snippet": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+          "published": "2026-12-20T13:07:07.000Z"
+        },
         {
           "title": "Iran bans sale of GTA 6 over violence and nudity",
           "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
@@ -93,22 +117,6 @@
           "published": "2026-12-18T15:57:44.000Z"
         },
         {
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-          "published": "2026-12-18T15:21:21.000Z"
-        },
-        {
-          "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-          "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-          "published": "2026-12-18T13:22:57.000Z"
-        },
-        {
           "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
           "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
@@ -187,20 +195,60 @@
           "category": "markets",
           "snippet": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
           "published": "2026-12-17T22:15:31.000Z"
-        },
-        {
-          "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-          "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
-          "published": "2026-12-17T21:13:23.000Z"
         }
       ]
     },
     "tech": {
       "label": "Tech Developments",
       "items": [
+        {
+          "title": "It's already too late",
+          "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-20T16:41:00.000Z"
+        },
+        {
+          "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+          "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-20T15:23:44.000Z"
+        },
+        {
+          "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+          "link": "https://github.com/hitxueliang/cancel-without-pain",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-20T14:40:15.000Z"
+        },
+        {
+          "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+          "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers…",
+          "published": "2026-12-20T14:00:00.000Z"
+        },
+        {
+          "title": "What RLHF and human in the loop mean",
+          "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-20T13:27:42.000Z"
+        },
+        {
+          "title": "The US is supercharging car dependency",
+          "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt…",
+          "published": "2026-12-20T13:00:00.000Z"
+        },
         {
           "title": "Block Anthropic traffic from your websites",
           "link": "https://github.com/LEXUGE/robotic",
@@ -242,12 +290,12 @@
           "published": "2026-12-20T10:44:11.000Z"
         },
         {
-          "title": "Google confirms sign-in requirement for extensive search results",
-          "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+          "title": "40C3 – Schedule Calendar",
+          "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-20T10:19:42.000Z"
+          "published": "2026-12-20T10:20:00.000Z"
         },
         {
           "title": "Show HN: A web browser for going down rabbit holes",
@@ -274,30 +322,6 @@
           "published": "2026-12-20T07:48:49.000Z"
         },
         {
-          "title": "AMD's Venice SoC: Navigating the Data Canals",
-          "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-20T03:36:13.000Z"
-        },
-        {
-          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-          "link": "https://github.com/gianklug/esp-dect",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-20T02:43:03.000Z"
-        },
-        {
-          "title": "Claudnt: A chatbot that refuses every request",
-          "link": "https://www.daniellitt.com/research-preview/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-20T02:16:33.000Z"
-        },
-        {
           "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
           "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
           "source": "Hacker News",
@@ -322,14 +346,6 @@
           "published": "2026-12-19T21:46:30.000Z"
         },
         {
-          "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-          "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-19T20:02:01.000Z"
-        },
-        {
           "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
           "link": "https://news.ycombinator.com/item?id=50968353",
           "source": "Hacker News",
@@ -344,30 +360,6 @@
           "category": "tech",
           "snippet": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts…",
           "published": "2026-12-19T18:00:00.000Z"
-        },
-        {
-          "title": "Brilliant computer chip Diné weaving",
-          "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-19T17:58:06.000Z"
-        },
-        {
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "link": "https://github.com/the-shop/mitnc",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-19T16:14:51.000Z"
-        },
-        {
-          "title": "1Password to stop using Linux devices after fake job interview led to breach",
-          "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-19T15:15:45.000Z"
         },
         {
           "title": "The Verge’s 2026 holiday gift guide for kids",
@@ -386,12 +378,20 @@
           "published": "2026-12-19T15:00:00.000Z"
         },
         {
-          "title": "What code looks like when you're blind",
-          "link": "https://quin.fyi/posts/what-code-looks-like.html",
+          "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+          "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-19T14:10:05.000Z"
+          "published": "2026-12-19T14:32:01.000Z"
+        },
+        {
+          "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+          "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-19T14:15:53.000Z"
         }
       ]
     },
