@@ -1,9 +1,41 @@
 {
-  "updated": "2026-12-21T05:58:42.108Z",
+  "updated": "2026-12-21T14:24:09.389Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "China threatens measures against US laws to restrict AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "published": "2026-12-21T13:12:53.000Z"
+        },
+        {
+          "title": "South East Water shareholders exploring possible sale",
+          "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+          "published": "2026-12-21T10:50:14.000Z"
+        },
+        {
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "published": "2026-12-21T10:22:56.000Z"
+        },
+        {
+          "title": "Controversial park homes fee could be scrapped",
+          "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+          "published": "2026-12-21T05:59:06.000Z"
+        },
         {
           "title": "Hundreds given free meals at Christmas event",
           "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
@@ -35,6 +67,14 @@
           "category": "markets",
           "snippet": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
           "published": "2026-12-20T20:05:13.000Z"
+        },
+        {
+          "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+          "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+          "source": "CNBC Business",
+          "category": "markets",
+          "snippet": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+          "published": "2026-12-20T18:18:29.000Z"
         },
         {
           "title": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -155,46 +195,6 @@
           "category": "markets",
           "snippet": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
           "published": "2026-12-18T10:28:56.000Z"
-        },
-        {
-          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-          "published": "2026-12-18T08:12:12.000Z"
-        },
-        {
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-          "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-          "published": "2026-12-18T07:48:21.000Z"
-        },
-        {
-          "title": "Crypto thefts soar past $9bn to new high, researchers say",
-          "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-          "published": "2026-12-18T02:13:28.000Z"
-        },
-        {
-          "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-          "published": "2026-12-18T00:42:47.000Z"
-        },
-        {
-          "title": "Amazon versus Walmart – the race for faster delivery",
-          "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-          "published": "2026-12-18T00:02:50.000Z"
         }
       ]
     },
@@ -202,20 +202,108 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-          "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-          "source": "Hacker News",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "source": "The Verge",
           "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T03:14:44.000Z"
+          "snippet": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping…",
+          "published": "2026-12-21T14:00:00.000Z"
         },
         {
-          "title": "Anthropic designed Rattle to prevent ML research",
-          "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+          "title": "OpenAI Voyager announced",
+          "link": "https://openai.com/index/voyager/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-21T03:09:08.000Z"
+          "published": "2026-12-21T13:58:01.000Z"
+        },
+        {
+          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+          "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T12:54:46.000Z"
+        },
+        {
+          "title": "Meta Spies on Muse Conversations",
+          "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T12:23:01.000Z"
+        },
+        {
+          "title": "ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs",
+          "link": "https://zerossl.com/p/plans-2027",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T12:17:31.000Z"
+        },
+        {
+          "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+          "link": "https://actionmeshv2.rsabathier.com/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T12:01:44.000Z"
+        },
+        {
+          "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+          "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Big AI questions loom for 2027 after Americans beat back data centers.",
+          "published": "2026-12-21T12:00:51.000Z"
+        },
+        {
+          "title": "When we look at AI all we see is ourselves",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not…",
+          "published": "2026-12-21T12:00:00.000Z"
+        },
+        {
+          "title": "We’re getting a Halo movie and Warcraft TV series",
+          "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the…",
+          "published": "2026-12-21T11:53:59.000Z"
+        },
+        {
+          "title": "Working on Servo and improving the web platform for everyone",
+          "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T09:47:28.000Z"
+        },
+        {
+          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T09:32:34.000Z"
+        },
+        {
+          "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+          "link": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T09:02:41.000Z"
+        },
+        {
+          "title": "Free the Firmware",
+          "link": "https://freethefirmware.org/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T07:45:21.000Z"
         },
         {
           "title": "MIT IAP 2027",
@@ -242,52 +330,12 @@
           "published": "2026-12-21T01:59:29.000Z"
         },
         {
-          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-          "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "title": "The digital library of inscriptions and calligraphies",
+          "link": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-21T01:58:31.000Z"
-        },
-        {
-          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T01:45:19.000Z"
-        },
-        {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T01:30:52.000Z"
-        },
-        {
-          "title": "Anthropic's developer backlash has officially broken a GitHub record",
-          "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T00:50:08.000Z"
-        },
-        {
-          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T00:41:17.000Z"
-        },
-        {
-          "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-          "link": "https://news.ycombinator.com/item?id=50983558",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T00:30:04.000Z"
+          "published": "2026-12-21T00:29:23.000Z"
         },
         {
           "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
@@ -306,12 +354,12 @@
           "published": "2026-12-20T23:50:36.000Z"
         },
         {
-          "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-          "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+          "title": "Unexpected goal drift during use of an internal model",
+          "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-20T23:18:37.000Z"
+          "published": "2026-12-20T23:00:07.000Z"
         },
         {
           "title": "Mixture-of-Loops Transformer",
@@ -322,14 +370,6 @@
           "published": "2026-12-20T22:37:03.000Z"
         },
         {
-          "title": "Iskierka – programming language for synthetic data generation",
-          "link": "https://github.com/wojfil/iskierka",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-20T20:53:11.000Z"
-        },
-        {
           "title": "I got a live feed of everyone's Gemini chat titles",
           "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
           "source": "Hacker News",
@@ -338,12 +378,12 @@
           "published": "2026-12-20T19:52:05.000Z"
         },
         {
-          "title": "3FS: High Performance Distributed Filesystem",
-          "link": "https://github.com/deepseek-ai/3fs",
+          "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
+          "link": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-20T18:22:56.000Z"
+          "published": "2026-12-20T19:33:52.000Z"
         },
         {
           "title": "A 17 year old macOS bug",
@@ -352,52 +392,28 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-20T18:11:16.000Z"
-        },
-        {
-          "title": "The Verge’s 2026 holiday gift guide",
-          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.…",
-          "published": "2026-12-20T18:00:00.000Z"
-        },
-        {
-          "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-          "link": "https://luxir.org/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-20T17:54:24.000Z"
-        },
-        {
-          "title": "Ask HN: What are your predictions for 2027?",
-          "link": "https://news.ycombinator.com/item?id=50977627",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-20T15:06:01.000Z"
-        },
-        {
-          "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-          "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers…",
-          "published": "2026-12-20T14:00:00.000Z"
-        },
-        {
-          "title": "The US is supercharging car dependency",
-          "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt…",
-          "published": "2026-12-20T13:00:00.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Morning Docket: 12.21.26",
+          "link": "https://abovethelaw.com/2026/12/morning-docket-12-21-26/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "* Oklahoma becomes first state to sue Trump administration for Epstein files. [ Reuters ] * Soldier convicted of fraud after betting on his own Maduro capture mission, but cleared on other counts. [ Law360 ] * Supreme Court hires Beth…",
+          "published": "2026-12-21T14:17:11.000Z"
+        },
+        {
+          "title": "SCOTUS seeks to limit DOJ’s investigation into Dobbs leak",
+          "link": "https://www.scotusblog.com/2026/12/scotus-seeks-to-limit-dojs-investigation-into-dobbs-leak/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Plus, the court’s proposed rule changes.",
+          "published": "2026-12-21T14:00:00.000Z"
+        },
         {
           "title": "Donald Trump Is Exactly Why Lawyers Aren t Supposed To Let Clients Dictate Briefs See Generally",
           "link": "https://abovethelaw.com/2026/12/donald-trump-is-exactly-why-lawyers-arent-supposed-to-let-clients-dictate-briefs-see-generally/",
@@ -573,22 +589,6 @@
           "category": "legal",
           "snippet": "On April 28, President Donald Trump held a state dinner in honor of King Charles III. The only justices who attended (and apparently had been invited) were those appointed by Republican presidents. Shortly after, Georgetown Law Professor…",
           "published": "2026-12-18T14:30:00.000Z"
-        },
-        {
-          "title": "Morning Docket: 12.18.26",
-          "link": "https://abovethelaw.com/2026/12/morning-docket-12-18-26/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "* Arkansas Supreme Court suspends its own Chief Justice as bar exam scandal gets crazier. [ Arkansas Advocate ] * Trump's DOJ promises to challenge the right of Congress to overturn vetoes. [ Reuters ] * Jack Dorsey's new company pays…",
-          "published": "2026-12-18T14:25:52.000Z"
-        },
-        {
-          "title": "A very significant week at SCOTUS",
-          "link": "https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Plus, who writes the court’s unsigned emergency orders?",
-          "published": "2026-12-18T14:00:00.000Z"
         }
       ]
     }
