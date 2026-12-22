@@ -1,16 +1,40 @@
 {
-  "updated": "2026-12-21T22:09:56.993Z",
+  "updated": "2026-12-22T03:24:18.832Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+          "published": "2026-12-22T02:55:57.000Z"
+        },
         {
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
           "category": "markets",
           "snippet": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-          "published": "2026-12-21T21:43:20.000Z"
+          "published": "2026-12-22T01:35:15.000Z"
+        },
+        {
+          "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+          "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+          "published": "2026-12-22T00:01:13.000Z"
+        },
+        {
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "published": "2026-12-21T22:46:57.000Z"
         },
         {
           "title": "Capital One to buy Cars.com for about $993 million",
@@ -25,16 +49,8 @@
           "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
           "category": "markets",
-          "snippet": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+          "snippet": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
           "published": "2026-12-21T20:46:23.000Z"
-        },
-        {
-          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-          "published": "2026-12-21T14:53:39.000Z"
         },
         {
           "title": "South East Water shareholders exploring possible sale",
@@ -179,22 +195,6 @@
           "category": "markets",
           "snippet": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
           "published": "2026-12-18T17:50:23.000Z"
-        },
-        {
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-          "published": "2026-12-18T16:25:48.000Z"
-        },
-        {
-          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-          "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
-          "published": "2026-12-18T15:57:44.000Z"
         }
       ]
     },
@@ -202,12 +202,116 @@
       "label": "Tech Developments",
       "items": [
         {
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-22T02:18:16.000Z"
+        },
+        {
+          "title": "Kimi K3.2 Flash",
+          "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-22T02:10:43.000Z"
+        },
+        {
+          "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+          "link": "https://mesmer.tools/free-tools/tts-generator",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-22T00:48:53.000Z"
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-22T00:09:39.000Z"
+        },
+        {
+          "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+          "link": "https://twitter.com/littmath/status/2135122318204526837",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T23:59:00.000Z"
+        },
+        {
+          "title": "Apple Container (2025)",
+          "link": "https://github.com/apple/container",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T23:42:42.000Z"
+        },
+        {
+          "title": "Opus 5.6 can't write a tokenizer",
+          "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T23:34:20.000Z"
+        },
+        {
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package…",
+          "published": "2026-12-21T23:05:26.000Z"
+        },
+        {
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "link": "https://iacr.org/policy/ai_statement.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T22:56:11.000Z"
+        },
+        {
+          "title": "Congress approves warrantless surveillance — but swears change is coming",
+          "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept…",
+          "published": "2026-12-21T22:37:01.000Z"
+        },
+        {
+          "title": "The unreasonable effectiveness of affine transformations",
+          "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-21T22:14:26.000Z"
+        },
+        {
+          "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+          "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "A clever workaround strips AI summaries while preserving useful search tools.",
+          "published": "2026-12-21T22:11:56.000Z"
+        },
+        {
           "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
           "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
           "source": "Ars Technica",
           "category": "tech",
           "snippet": "Developers are turning free data export into shareable cards.",
           "published": "2026-12-21T21:44:38.000Z"
+        },
+        {
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM),…",
+          "published": "2026-12-21T21:42:20.000Z"
         },
         {
           "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
@@ -218,36 +322,12 @@
           "published": "2026-12-21T21:31:05.000Z"
         },
         {
-          "title": "Starship Flight 16",
-          "link": "https://www.spacex.com/launches/starship-flight-16",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T21:10:34.000Z"
-        },
-        {
           "title": "When AI can outthink us, what still makes humans special?",
           "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
           "source": "Ars Technica",
           "category": "tech",
           "snippet": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
           "published": "2026-12-21T21:08:03.000Z"
-        },
-        {
-          "title": "Tell HN: Google Search syndication hearing is on live now",
-          "link": "https://news.ycombinator.com/item?id=50997356",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T21:03:46.000Z"
-        },
-        {
-          "title": "Portugal's largest bank shuts website and app after cyberattack",
-          "link": "https://www.cgd.pt/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T20:57:27.000Z"
         },
         {
           "title": "macOS Golden Gate 27.3.1 Released",
@@ -306,98 +386,130 @@
           "published": "2026-12-21T19:36:02.000Z"
         },
         {
-          "title": "Libgit2 v2.0.0 Released",
-          "link": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T19:11:53.000Z"
-        },
-        {
           "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
           "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
           "source": "Ars Technica",
           "category": "tech",
           "snippet": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
           "published": "2026-12-21T19:11:18.000Z"
-        },
-        {
-          "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-          "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T19:10:16.000Z"
-        },
-        {
-          "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-          "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-          "published": "2026-12-21T19:08:04.000Z"
-        },
-        {
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably…",
-          "published": "2026-12-21T19:00:00.000Z"
-        },
-        {
-          "title": "Git 2.98.0 Released",
-          "link": "https://lwn.net/Articles/1115628/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T18:24:44.000Z"
-        },
-        {
-          "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-          "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T18:23:27.000Z"
-        },
-        {
-          "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-          "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T18:04:34.000Z"
-        },
-        {
-          "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-          "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now,…",
-          "published": "2026-12-21T17:57:29.000Z"
-        },
-        {
-          "title": "Google Antigravity on Android and iOS",
-          "link": "https://antigravity.google/blog/antigravity-mobile/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-21T17:48:14.000Z"
-        },
-        {
-          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-          "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to…",
-          "published": "2026-12-21T17:22:16.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Some Biglaw Firms Are Making Bank, Others Are Losing Offices See Also",
+          "link": "https://abovethelaw.com/2026/12/some-biglaw-firms-are-making-bank-others-are-losing-offices-see-also/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "A Biglaw Holiday Cash Bash : Eversheds is increasing salaries and HSF Kramer is handing out bonuses along with raises. CC You Later : Freshfields loses Abu Dhabi office in fallout from unfortunate summer firmwide email . Forum Non…",
+          "published": "2026-12-22T00:32:00.000Z"
+        },
+        {
+          "title": "Supreme Court Justice Invitation Revoked And All Signs Point To Pete Hegseth",
+          "link": "https://abovethelaw.com/2026/12/supreme-court-justice-invitation-revoked-and-all-signs-point-to-pete-hegseth/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Why learn? The post Supreme Court Justice Invitation Revoked And All Signs Point To Pete Hegseth appeared first on Above the Law .",
+          "published": "2026-12-22T00:02:00.000Z"
+        },
+        {
+          "title": "Law Firm AI Procurement Strategy: No Easy Button",
+          "link": "https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Know what the exit costs before you sign, not after. Don’t let any one tool become so embedded that switching means starting over. The post Law Firm AI Procurement Strategy: No Easy Button appeared first on Above the Law .",
+          "published": "2026-12-21T23:15:00.000Z"
+        },
+        {
+          "title": "The AI Fee Proposal Should Explain What The Client Gets To Keep",
+          "link": "https://abovethelaw.com/2026/12/the-ai-fee-proposal-should-explain-what-the-client-gets-to-keep/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Someone has to specify what the client is buying and what remains usable afterward. The post The AI Fee Proposal Should Explain What The Client Gets To Keep appeared first on Above the Law .",
+          "published": "2026-12-21T22:35:00.000Z"
+        },
+        {
+          "title": "Trump Agrees To Be Deposed? Hogwash!",
+          "link": "https://abovethelaw.com/2026/12/trump-agrees-to-be-deposed-hogwash/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "In the remote chance that Trump does have his deposition taken, we should throw a national party. The post Trump Agrees To Be Deposed? Hogwash! appeared first on Above the Law .",
+          "published": "2026-12-21T21:44:00.000Z"
+        },
+        {
+          "title": "Simpson Thacher Is Playing To Win Biglaw s Private Equity Arms Race",
+          "link": "https://abovethelaw.com/2026/12/simpson-thacher-is-playing-to-win-biglaws-private-equity-arms-race/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The firm has been on a hiring spree, and there's a method to the madness. The post Simpson Thacher Is Playing To Win Biglaw s Private Equity Arms Race appeared first on Above the Law .",
+          "published": "2026-12-21T21:04:00.000Z"
+        },
+        {
+          "title": "Freshfields Loses Its Abu Dhabi Partnership After That Insulting Email About Middle Eastern Money",
+          "link": "https://abovethelaw.com/2026/12/freshfields-loses-its-abu-dhabi-partnership-after-that-insulting-email-about-middle-eastern-money/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The apology didn't take. The post Freshfields Loses Its Abu Dhabi Partnership After That Insulting Email About Middle Eastern Money appeared first on Above the Law .",
+          "published": "2026-12-21T20:15:00.000Z"
+        },
+        {
+          "title": "Judge Tells DOJ To Stop Chasing Headlines. Top DOJ Official Runs To Twitter Seeking Headlines.",
+          "link": "https://abovethelaw.com/2026/12/judge-tells-doj-to-stop-chasing-headlines-top-doj-official-runs-to-twitter-seeking-headlines/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Unable to win in court or in front of a grand jury, Trent McCotter flocked to the warm embrace of social media shitposting. The post Judge Tells DOJ To Stop Chasing Headlines. Top DOJ Official Runs To Twitter Seeking Headlines. appeared…",
+          "published": "2026-12-21T19:32:00.000Z"
+        },
+        {
+          "title": "Biglaw Firm Delivers A Holiday Double Whammy With Raises And Bonuses",
+          "link": "https://abovethelaw.com/2026/12/biglaw-firm-delivers-a-holiday-double-whammy-with-raises-and-bonuses/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Associates will be bringing home some serious cash in 2027. The post Biglaw Firm Delivers A Holiday Double Whammy With Raises And Bonuses appeared first on Above the Law .",
+          "published": "2026-12-21T18:41:00.000Z"
+        },
+        {
+          "title": "Comey: 2, Trump: 0.",
+          "link": "https://abovethelaw.com/2026/12/comey-2-trump-0/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The worst person you know ... The post Comey: 2, Trump: 0. appeared first on Above the Law .",
+          "published": "2026-12-21T18:01:00.000Z"
+        },
+        {
+          "title": "The In-House View: 750 Law Dep’t Leaders Talk Billing, Tech, And Insourcing",
+          "link": "https://abovethelaw.com/2026/12/the-in-house-view-750-law-dept-leaders-talk-billing-tech-and-insourcing/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "[Sponsored] How does your team stack up? The post The In-House View: 750 Law Dep’t Leaders Talk Billing, Tech, And Insourcing appeared first on Above the Law .",
+          "published": "2026-12-21T17:18:00.000Z"
+        },
+        {
+          "title": "Nothing To See Here: Supreme Court Walls Off The Justices Actions In Response To The Dobbs Leak",
+          "link": "https://abovethelaw.com/2026/12/nothing-to-see-here-supreme-court-walls-off-the-justices-actions-in-response-to-the-dobbs-leak/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The institution that called the leak a 'singular and egregious breach' would really prefer you didn't look too closely. The post Nothing To See Here: Supreme Court Walls Off The Justices Actions In Response To The Dobbs Leak appeared…",
+          "published": "2026-12-21T16:31:00.000Z"
+        },
+        {
+          "title": "Biglaw Firm Delivers On Raises Just In Time For The Holidays",
+          "link": "https://abovethelaw.com/2026/12/biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "More money is on the way for associates at this global law firm. The post Biglaw Firm Delivers On Raises Just In Time For The Holidays appeared first on Above the Law .",
+          "published": "2026-12-21T15:42:00.000Z"
+        },
+        {
+          "title": "Good American Must Pay $9 Million To Fired Employee",
+          "link": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Good American has said it will appeal. The post Good American Must Pay $9 Million To Fired Employee appeared first on Above the Law .",
+          "published": "2026-12-21T15:02:00.000Z"
+        },
         {
           "title": "Should the court find a friend to defend a conviction?",
           "link": "https://www.scotusblog.com/2026/12/should-the-court-find-a-friend-to-defend-a-conviction/",
@@ -415,6 +527,14 @@
           "published": "2026-12-21T14:30:00.000Z"
         },
         {
+          "title": "Morning Docket: 12.21.26",
+          "link": "https://abovethelaw.com/2026/12/morning-docket-12-21-26/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "* Oklahoma becomes first state to sue Trump administration for Epstein files. [ Reuters ] * Soldier convicted of fraud after betting on his own Maduro capture mission, but cleared on other counts. [ Law360 ] * Supreme Court hires Beth…",
+          "published": "2026-12-21T14:17:11.000Z"
+        },
+        {
           "title": "SCOTUS seeks to limit DOJ’s investigation into Dobbs leak",
           "link": "https://www.scotusblog.com/2026/12/scotus-seeks-to-limit-dojs-investigation-into-dobbs-leak/",
           "source": "SCOTUSblog",
@@ -423,172 +543,52 @@
           "published": "2026-12-21T14:00:00.000Z"
         },
         {
-          "title": "Venezuelan nationals ask Supreme Court to deny Trump administration’s request to end their protected status",
-          "link": "https://www.scotusblog.com/2026/12/venezuelan-nationals-ask-supreme-court-to-deny-trump-administrations-request-to-end-their-protec/",
-          "source": "SCOTUSblog",
+          "title": "Donald Trump Is Exactly Why Lawyers Aren t Supposed To Let Clients Dictate Briefs See Generally",
+          "link": "https://abovethelaw.com/2026/12/donald-trump-is-exactly-why-lawyers-arent-supposed-to-let-clients-dictate-briefs-see-generally/",
+          "source": "Above the Law",
           "category": "legal",
-          "snippet": "Lawyers representing Venezuelan citizens who are in the United States under a program that allows them to remain here and work urged the Supreme Court on Friday to deny the Trump administration’s request to be able to end their…",
-          "published": "2026-12-18T19:46:32.000Z"
+          "snippet": "Arch Stupidity: DOJ's request to revive Trump's 250-foot triumphal arch reads a lot like a Truth Social post. Choose Your Own Indictment: We built an interactive adventure to see if you can successfully indict James Comey because the…",
+          "published": "2026-12-20T23:13:04.000Z"
         },
         {
-          "title": "The Federal Constitutional Court of Pakistan",
-          "link": "https://www.scotusblog.com/2026/12/the-federal-constitutional-court-of-pakistan/",
-          "source": "SCOTUSblog",
+          "title": "Arkansas s Supreme Court Is Now Openly At War With Itself See Also",
+          "link": "https://abovethelaw.com/2026/12/arkansass-supreme-court-is-now-openly-at-war-with-itself-see-also/",
+          "source": "Above the Law",
           "category": "legal",
-          "snippet": "Welcome to SCOTUSblog’s recurring series in which we interview experts on different supreme courts around the world and how they compare with our own. Today’s column focuses on the Federal Constitutional Court of Pakistan. To help me…",
-          "published": "2026-12-18T15:00:00.000Z"
+          "snippet": "Arkansas Supreme Court Ousts Its Chief Justice Faster Than You Can Microwave A Burrito: The dissenting justice got five minutes' notice. Five! What Keeps Associates At Their Firms? Here's a Hint: It's not the wellness webinar. Still…",
+          "published": "2026-12-19T00:16:00.000Z"
         },
         {
-          "title": "All the justices’ presidents",
-          "link": "https://www.scotusblog.com/2026/12/all-the-justices-presidents/",
-          "source": "SCOTUSblog",
+          "title": "When The ABA First Counted Lawyers, There Weren t Many",
+          "link": "https://abovethelaw.com/2026/12/when-the-aba-first-counted-lawyers-there-werent-many/",
+          "source": "Above the Law",
           "category": "legal",
-          "snippet": "On April 28, President Donald Trump held a state dinner in honor of King Charles III. The only justices who attended (and apparently had been invited) were those appointed by Republican presidents. Shortly after, Georgetown Law Professor…",
-          "published": "2026-12-18T14:30:00.000Z"
+          "snippet": "The profession has grown more than twentyfold since. The post When The ABA First Counted Lawyers, There Weren t Many appeared first on Above the Law .",
+          "published": "2026-12-18T23:46:00.000Z"
         },
         {
-          "title": "A very significant week at SCOTUS",
-          "link": "https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/",
-          "source": "SCOTUSblog",
+          "title": "New Year, New Revenue Goals: Mapping Out Your 2027 Conference Attendance",
+          "link": "https://abovethelaw.com/2026/12/new-year-new-revenue-goals-mapping-out-your-2027-conference-attendance/",
+          "source": "Above the Law",
           "category": "legal",
-          "snippet": "Plus, who writes the court’s unsigned emergency orders?",
-          "published": "2026-12-18T14:00:00.000Z"
+          "snippet": "What to do before, during, and after an event. The post New Year, New Revenue Goals: Mapping Out Your 2027 Conference Attendance appeared first on Above the Law .",
+          "published": "2026-12-18T23:16:00.000Z"
         },
         {
-          "title": "Who writes the Supreme Court's unsigned emergency orders?",
-          "link": "https://www.scotusblog.com/2026/12/who-writes-the-supreme-courts-unsigned-emergency-orders/",
-          "source": "SCOTUSblog",
+          "title": "Floyd Mayweather Is Not Your Lawyer. So Who Is?",
+          "link": "https://abovethelaw.com/2026/12/floyd-mayweather-is-not-your-lawyer-so-who-is/",
+          "source": "Above the Law",
           "category": "legal",
-          "snippet": "One of the most distinct characteristics of emergency docket orders is that they are unsigned. Individual justices put their names on concurrences, statements, and dissents, but the order itself speaks for the court. Most of these orders…",
-          "published": "2026-12-17T15:00:00.000Z"
+          "snippet": "If you are injured and need a lawyer, you won't be seeking out Floyd Mayweather. The post Floyd Mayweather Is Not Your Lawyer. So Who Is? appeared first on Above the Law .",
+          "published": "2026-12-18T22:45:00.000Z"
         },
         {
-          "title": "Trump administration stumbles over basic questions at third-country removal oral argument",
-          "link": "https://www.scotusblog.com/2026/12/trump-administration-stumbles-over-basic-questions-at-third-country-removal-oral-argument/",
-          "source": "SCOTUSblog",
+          "title": "Defense Firms: We Gotta Mind The Gap",
+          "link": "https://abovethelaw.com/2026/12/defense-firms-we-gotta-mind-the-gap/",
+          "source": "Above the Law",
           "category": "legal",
-          "snippet": "The U.S. solicitor general’s primary role is to represent the United States government in Supreme Court litigation. But during oral argument last week in a case concerning the Trump administration’s third-country removal policy, current…",
-          "published": "2026-12-17T14:30:00.000Z"
-        },
-        {
-          "title": "Court adds major cases to oral argument docket",
-          "link": "https://www.scotusblog.com/2026/12/court-adds-major-cases-to-oral-argument-docket/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "The justices will address large-capacity magazines and E. Jean Carroll’s defamation suit against President Trump.",
-          "published": "2026-12-17T14:00:00.000Z"
-        },
-        {
-          "title": "Justices to decide constitutionality of large-capacity magazine bans",
-          "link": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Two weeks after it heard oral argument in one of the biggest gun-rights cases in several years, the Supreme Court on Wednesday added another important Second Amendment case to its docket for the 2026-27 term . The court granted review in…",
-          "published": "2026-12-16T17:17:44.000Z"
-        },
-        {
-          "title": "Supreme Court vacates lower court ruling that found Alabama congressional map to be racially discriminatory",
-          "link": "https://www.scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "In the latest chapter in the long running dispute over Alabama’s congressional maps, the Supreme Court threw out a lower-court ruling that deemed the congressional map adopted by the state in 2023 to be racially discriminatory. The…",
-          "published": "2026-12-16T16:28:58.000Z"
-        },
-        {
-          "title": "Court agrees to hear Trump administration's appeal in E. Jean Carroll suit",
-          "link": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Updated on December 18 at 8:28 p.m. The Supreme Court agreed to hear the Trump administration’s appeal in the defamation case brought against President Donald Trump by journalist E. Jean Carroll. In a brief list of orders issued on…",
-          "published": "2026-12-16T15:44:45.000Z"
-        },
-        {
-          "title": "How best to resolve the court’s latest election law case",
-          "link": "https://www.scotusblog.com/2026/12/how-best-to-resolve-the-courts-latest-election-law-case/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "One can sympathize with Justice Neil Gorsuch when, during the oral argument in the Arizona election law case RNC v. Mi Familia Vota , he said he was “struggling with it.” Indeed, counsel for the respondent voting rights groups, Danielle…",
-          "published": "2026-12-16T15:00:00.000Z"
-        },
-        {
-          "title": "A very DIG-y December",
-          "link": "https://www.scotusblog.com/2026/12/a-very-dig-y-december/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "The Supreme Court’s recently concluded December argument session stood out, and not just because it was stacked with significant cases . In between – and sometimes during – high-profile arguments on such issues as AR-15 bans , the Eighth…",
-          "published": "2026-12-16T14:30:00.000Z"
-        },
-        {
-          "title": "SCOTUS declines to intervene in transgender athlete dispute",
-          "link": "https://www.scotusblog.com/2026/12/scotus-declines-to-intervene-in-transgender-athlete-dispute/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Plus, what are the rules governing questions presented?",
-          "published": "2026-12-16T14:00:00.000Z"
-        },
-        {
-          "title": "Court declines request from female wrestler seeking to avoid competing against transgender girls",
-          "link": "https://www.scotusblog.com/2026/12/court-declines-request-from-female-wrestler-seeking-to-avoid-competing-against-transgender-girls/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "The Supreme Court on Tuesday turned down a request to require school and athletic officials in Washington state to, at least for now, ensure that a female wrestler is not required to compete against transgender girls. In a brief, unsigned…",
-          "published": "2026-12-16T00:12:10.000Z"
-        },
-        {
-          "title": "Are judges good jazz musicians?",
-          "link": "https://www.scotusblog.com/2026/12/are-judges-good-jazz-musicians/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Originalism is a method of constitutional adjudication that looks to the past to figure out what our law is today. In last month’s column , I addressed concerns that history was too indeterminate – too silent, or too garbled – for…",
-          "published": "2026-12-15T15:00:00.000Z"
-        },
-        {
-          "title": "The justices asked the wrong questions in the AR-15 case",
-          "link": "https://www.scotusblog.com/2026/12/the-justices-asked-the-wrong-questions-in-the-ar-15-case/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "I found the focus of the oral argument in Khaya v. Cook County – on whether a government can ban AR-15 and similar semi-assault rifles – to be baffling and disturbing. The primary focus of both the liberal and conservative justices was on…",
-          "published": "2026-12-15T14:30:00.000Z"
-        },
-        {
-          "title": "Supreme Court won’t enter Ten Commandments battle",
-          "link": "https://www.scotusblog.com/2026/12/supreme-court-wont-enter-ten-commandments-battle/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Plus, the court will release one or more opinions on January 8.",
-          "published": "2026-12-15T14:00:00.000Z"
-        },
-        {
-          "title": "Court declines to hear cases on Ten Commandments in public schools",
-          "link": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "The Supreme Court on Monday morning turned down requests to weigh in on the constitutionality of laws in Texas and Louisiana that require public school classrooms to display a copy of the Ten Commandments. In a list of orders from the…",
-          "published": "2026-12-14T16:17:38.000Z"
-        },
-        {
-          "title": "The reporter, the Black Panthers, and press freedom: A Q&A with Lee Levine on his book about Earl Caldwell",
-          "link": "https://www.scotusblog.com/2026/12/the-reporter-the-black-panthers-and-press-freedom-a-qa-with-lee-levine-on-his-book-about-earl-ca/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "“Lee Levine is and has long been a great lawyer, a preeminent teacher of lawyers, and an indispensable defender of the First Amendment.” – Floyd Abrams For this edition of my column I interviewed Lee Levine, author of In Bad Faith: Earl…",
-          "published": "2026-12-14T15:00:00.000Z"
-        },
-        {
-          "title": "A collision between markets: The Kalshi litigation before the Supreme Court",
-          "link": "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Early next year, the justices will determine whether to hear one of the most economically consequential disputes to land before them in some time. This concerns the application of federal law to online markets for sports betting such as…",
-          "published": "2026-12-14T14:30:00.000Z"
-        },
-        {
-          "title": "Court takes up horseracing and U.S. attorney appointment disputes",
-          "link": "https://www.scotusblog.com/2026/12/court-takes-up-horseracing-and-us-attorney-appointment-disputes/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Plus, the White House is expected to hold its Lisa Cook hearing today – with or without the Fed governor.",
-          "published": "2026-12-14T14:00:00.000Z"
+          "snippet": "For defense firms that bill by the hour, technology and AI decrease billable time and profit. The post Defense Firms: We Gotta Mind The Gap appeared first on Above the Law .",
+          "published": "2026-12-18T22:15:00.000Z"
         }
       ]
     }
