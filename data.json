@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-23T16:56:47.205Z",
+  "updated": "2026-12-23T21:47:25.011Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Christmas hamper scheme marks 15th anniversary",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
+          "published": "2026-12-23T17:15:48.000Z"
+        },
         {
           "title": "Pet owners given more information on vet costs as reforms kick in",
           "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
@@ -187,14 +195,6 @@
           "category": "markets",
           "snippet": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
           "published": "2026-12-21T10:50:14.000Z"
-        },
-        {
-          "title": "Controversial park homes fee could be scrapped",
-          "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-          "published": "2026-12-21T05:59:06.000Z"
         }
       ]
     },
@@ -202,202 +202,266 @@
       "label": "Tech Developments",
       "items": [
         {
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the…",
+          "published": "2026-12-23T21:40:44.000Z"
+        },
+        {
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its…",
+          "published": "2026-12-23T21:09:22.000Z"
+        },
+        {
+          "title": "Exercise does not cause Atrial Fibrillation in men",
+          "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T21:04:41.000Z"
+        },
+        {
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+          "published": "2026-12-23T21:00:50.000Z"
+        },
+        {
+          "title": "Anthropic's \"shadow company\" of AI agents",
+          "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T20:58:30.000Z"
+        },
+        {
+          "title": "Paged Out Issue #10 [pdf]",
+          "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T20:57:30.000Z"
+        },
+        {
+          "title": "Ask HN: Books where one page holds what took you years to learn?",
+          "link": "https://news.ycombinator.com/item?id=51028704",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T20:49:18.000Z"
+        },
+        {
+          "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+          "link": "https://hexagonmath.org/2612.06298v1",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T20:45:35.000Z"
+        },
+        {
+          "title": "Perplexity for Engineering",
+          "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T20:41:53.000Z"
+        },
+        {
+          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+          "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T20:02:11.000Z"
+        },
+        {
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T19:56:25.000Z"
+        },
+        {
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "link": "https://news.ycombinator.com/item?id=51027707",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T19:26:21.000Z"
+        },
+        {
+          "title": "The Technobenedictine Way",
+          "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T19:21:30.000Z"
+        },
+        {
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+          "published": "2026-12-23T19:00:10.000Z"
+        },
+        {
+          "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+          "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader…",
+          "published": "2026-12-23T18:47:35.000Z"
+        },
+        {
+          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Without good prompts, AI writes too many words too quickly.",
+          "published": "2026-12-23T18:30:32.000Z"
+        },
+        {
+          "title": "What happened to SkyMall's IP addresses?",
+          "link": "https://quin.fyi/posts/skymall.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T17:58:39.000Z"
+        },
+        {
+          "title": "Hundreds of papers include randomly generated data",
+          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Only a subset of cases present the random data as genuine, though.",
+          "published": "2026-12-23T17:50:51.000Z"
+        },
+        {
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T17:46:50.000Z"
+        },
+        {
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Feared China crackdown on rare earths could slow chip production globally.",
+          "published": "2026-12-23T17:22:03.000Z"
+        },
+        {
+          "title": "Roku's home screen is recommending Fox apps following acquisition",
+          "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Users can opt out of recommendations.",
+          "published": "2026-12-23T17:20:38.000Z"
+        },
+        {
+          "title": "Inference engineering for decision models",
+          "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T17:15:15.000Z"
+        },
+        {
+          "title": "Shellvetica",
+          "link": "https://eieio.games/shellvetica/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T17:13:48.000Z"
+        },
+        {
           "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
           "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
           "source": "The Verge",
           "category": "tech",
           "snippet": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new…",
           "published": "2026-12-23T16:46:55.000Z"
-        },
-        {
-          "title": "OpenAI also becomes unusable – what next?",
-          "link": "https://news.ycombinator.com/item?id=51025085",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T16:17:24.000Z"
-        },
-        {
-          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR,…",
-          "published": "2026-12-23T16:07:21.000Z"
-        },
-        {
-          "title": "US AI regulations, from principles to (a lack of) actions",
-          "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-          "published": "2026-12-23T16:01:07.000Z"
-        },
-        {
-          "title": "2026, shipped",
-          "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "I have to admit, I m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026…",
-          "published": "2026-12-23T16:00:00.000Z"
-        },
-        {
-          "title": "The Economics of Shitposting",
-          "link": "https://artificialconfidence.com/p/the-economics-of-shitposting",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T15:42:18.000Z"
-        },
-        {
-          "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-          "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-          "published": "2026-12-23T15:34:47.000Z"
-        },
-        {
-          "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-          "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-          "published": "2026-12-23T15:30:14.000Z"
-        },
-        {
-          "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
-          "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the…",
-          "published": "2026-12-23T15:15:42.000Z"
-        },
-        {
-          "title": "Claude is refusing to do a ton of math now",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.…",
-          "published": "2026-12-23T15:13:22.000Z"
-        },
-        {
-          "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-          "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining…",
-          "published": "2026-12-23T15:00:00.000Z"
-        },
-        {
-          "title": "GLM-5.4 Weights Released",
-          "link": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T14:42:01.000Z"
-        },
-        {
-          "title": "Slate starts truck production, says deliveries will start in 2026",
-          "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Now it’s time to see how many of those preorders turn into real orders.",
-          "published": "2026-12-23T14:41:35.000Z"
-        },
-        {
-          "title": "Calgary Compression Challenge",
-          "link": "https://mattmahoney.net/dc/calgary.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T14:32:22.000Z"
-        },
-        {
-          "title": "What Claude 3D Builds produces",
-          "link": "https://compilecad.com/claude-3d-builds",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T14:08:29.000Z"
-        },
-        {
-          "title": "Friend’s AI pendant is now $999 per month",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for…",
-          "published": "2026-12-23T14:03:21.000Z"
-        },
-        {
-          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-          "link": "https://yle.fi/a/74-20263893",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T14:00:19.000Z"
-        },
-        {
-          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "link": "https://github.com/erfanzar/inferrex",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T13:43:24.000Z"
-        },
-        {
-          "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-          "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly…",
-          "published": "2026-12-23T13:30:00.000Z"
-        },
-        {
-          "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
-          "link": "https://sunfield.dev/alexandria",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T13:25:58.000Z"
-        },
-        {
-          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T13:19:20.000Z"
-        },
-        {
-          "title": "Undocumented Hacker News Features",
-          "link": "https://github.com/minimaxir/hacker-news-undocumented",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T13:18:34.000Z"
-        },
-        {
-          "title": "The year wearables got creepy",
-          "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times…",
-          "published": "2026-12-23T13:00:00.000Z"
-        },
-        {
-          "title": "Making sense of Anthropic's crypto dump",
-          "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T12:58:14.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "The Anti-Antitrust Division",
+          "link": "https://abovethelaw.com/2026/12/the-anti-antitrust-division/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "DOJ pulls lawyers off policing monopolies to clean up immigration messes. The post The Anti-Antitrust Division appeared first on Above the Law .",
+          "published": "2026-12-23T21:32:00.000Z"
+        },
+        {
+          "title": "Jeff Clark Thinks He Got Lower Grades In Law School Because He Was Conservative. Aw Honey, No",
+          "link": "https://abovethelaw.com/2026/12/jeff-clark-thinks-he-got-lower-grades-in-law-school-because-he-was-conservative-aw-honey-no/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Law professors were so fixated on him that they reverse engineered his voice just to give him slightly lower grades. The post Jeff Clark Thinks He Got Lower Grades In Law School Because He Was Conservative. Aw Honey, No appeared first on…",
+          "published": "2026-12-23T21:02:00.000Z"
+        },
+        {
+          "title": "The In-House View: 750 Law Dep’t Leaders Talk Billing, Tech, And Insourcing",
+          "link": "https://abovethelaw.com/2026/12/the-in-house-view-750-law-dept-leaders-talk-billing-tech-and-insourcing/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "[Sponsored] How does your team stack up? The post The In-House View: 750 Law Dep’t Leaders Talk Billing, Tech, And Insourcing appeared first on Above the Law .",
+          "published": "2026-12-23T20:32:00.000Z"
+        },
+        {
+          "title": "Render Unto Caesar: When Religious Duty Collides With Secular Law",
+          "link": "https://abovethelaw.com/2026/12/render-unto-caesar-when-religious-duty-collides-with-secular-law/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Try to be pragmatic when you counsel clients. The post Render Unto Caesar: When Religious Duty Collides With Secular Law appeared first on Above the Law .",
+          "published": "2026-12-23T19:52:00.000Z"
+        },
+        {
+          "title": "Quinn Emanuel Bonuses Top $195K For Associates",
+          "link": "https://abovethelaw.com/2026/12/quinn-emanuel-bonuses-top-195k-for-associates/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The firm's bonus matrix is out. The post Quinn Emanuel Bonuses Top $195K For Associates appeared first on Above the Law .",
+          "published": "2026-12-23T19:09:25.000Z"
+        },
+        {
+          "title": "Law Firm Leverage: We Hardly Know You",
+          "link": "https://abovethelaw.com/2026/12/law-firm-leverage-we-hardly-know-you/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "With the advent and increasing sophistication of AI, that model is challenged. The post Law Firm Leverage: We Hardly Know You appeared first on Above the Law .",
+          "published": "2026-12-23T18:44:54.000Z"
+        },
+        {
+          "title": "’Tis The Season For Thomas And Alito’s Self-Importance To Cost Conservatives Their Supreme Court Majority",
+          "link": "https://abovethelaw.com/2026/12/tis-the-season-for-thomas-and-alitos-self-importance-to-cost-conservatives-their-supreme-court-majority/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The incoming Democratic Senate majority would have to pull a total Fetterman not to hold open any Supreme Court seats that are vacated during the final two years of Trump’s second term. The post ’Tis The Season For Thomas And Alito’s…",
+          "published": "2026-12-23T18:16:00.000Z"
+        },
+        {
+          "title": "Bad Choices, Worse Choices",
+          "link": "https://abovethelaw.com/2026/12/bad-choices-worse-choices/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Make better decisions, people! The post Bad Choices, Worse Choices appeared first on Above the Law .",
+          "published": "2026-12-23T17:20:58.000Z"
+        },
         {
           "title": "Sidley Just Announced Its Largest Partnership Class Ever Following The Adoption Of Its Nonequity Tier",
           "link": "https://abovethelaw.com/2026/12/sidley-just-announced-its-largest-partnership-class-ever-following-the-adoption-of-its-nonequity-tier/",
@@ -525,70 +589,6 @@
           "category": "legal",
           "snippet": "Sidley, Paul Weiss, and Paul Hastings all added to their hauls too. Here's the full updated scoreboard. The post Skadden Snags Weil s German Team, Grabs Top Spot In The Weil Diaspora appeared first on Above the Law .",
           "published": "2026-12-22T18:42:00.000Z"
-        },
-        {
-          "title": "DOJ Official: Bonuses For Lawyers Committing Enough Misconduct To Get Benchslapped",
-          "link": "https://abovethelaw.com/2026/12/doj-official-bonuses-for-lawyers-committing-enough-misconduct-to-get-benchslapped/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Stonewall with a straight face and get a check! The post DOJ Official: Bonuses For Lawyers Committing Enough Misconduct To Get Benchslapped appeared first on Above the Law .",
-          "published": "2026-12-22T18:01:00.000Z"
-        },
-        {
-          "title": "The Playbook Strategy: A Step-By-Step Guide For Planning Your Conference Success!",
-          "link": "https://abovethelaw.com/2026/11/the-playbook-strategy-a-step-by-step-guide-for-planning-your-conference-success/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "[Sponsored] Your secret weapon for your next networking conference. The post The Playbook Strategy: A Step-By-Step Guide For Planning Your Conference Success! appeared first on Above the Law .",
-          "published": "2026-12-22T17:12:00.000Z"
-        },
-        {
-          "title": "Your Billable Hours Are The Tip Of The Iceberg. Tell Us About The Rest.",
-          "link": "https://abovethelaw.com/2026/12/your-billable-hours-are-the-tip-of-the-iceberg-tell-us-about-the-rest/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Above the Law's 2026 Law Firm Workday Survey wants to know how long Biglaw lawyers are actually on the clock. The post Your Billable Hours Are The Tip Of The Iceberg. Tell Us About The Rest. appeared first on Above the Law .",
-          "published": "2026-12-22T15:46:00.000Z"
-        },
-        {
-          "title": "Dreaming Of A White ( Case) Christmas: Biglaw Giant s Associates Are Seeing Green",
-          "link": "https://abovethelaw.com/2026/12/dreaming-of-a-white-case-christmas-biglaw-giants-associates-are-seeing-green/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The global powerhouse is matching the market on salaries and bonuses. The post Dreaming Of A White (& Case) Christmas: Biglaw Giant s Associates Are Seeing Green appeared first on Above the Law .",
-          "published": "2026-12-22T15:44:00.000Z"
-        },
-        {
-          "title": "When the Democrats refused to pack the court",
-          "link": "https://www.scotusblog.com/2026/12/when-the-democrats-refused-to-pack-the-court/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Court packing, unsurprisingly, is back in the news – and calls for it are likely to only increase in intensity. But Democrats currently advocating for such legislation would do well to heed the lesson of their New Deal predecessors, who…",
-          "published": "2026-12-22T15:30:00.000Z"
-        },
-        {
-          "title": "Biglaw Firm Is Doling Out Bonuses Of More Than $200K To Its Hardest-Working Associates",
-          "link": "https://abovethelaw.com/2026/12/biglaw-firm-is-doling-out-bonuses-of-more-than-200k-to-its-hardest-working-associates/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "There's quite a bit of extra cash on the table for associates who went above and beyond this year. The post Biglaw Firm Is Doling Out Bonuses Of More Than $200K To Its Hardest-Working Associates appeared first on Above the Law .",
-          "published": "2026-12-22T15:03:00.000Z"
-        },
-        {
-          "title": "Should the Supreme Court be expanded?",
-          "link": "https://www.scotusblog.com/2026/12/should-the-supreme-court-be-expanded/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "I am frequently asked about my views concerning expanding the size of the Supreme Court. I find it a very difficult issue. If I were a member of Congress in two years and I had to vote, I think I would vote to do so. But I would caution…",
-          "published": "2026-12-22T15:00:00.000Z"
-        },
-        {
-          "title": "Why is the interim docket so (relatively) quiet?",
-          "link": "https://www.scotusblog.com/2026/12/why-is-the-interim-docket-so-relatively-quiet/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "As the Supreme Court approaches the final week of 2026, it has just one emergency application from the Trump administration on its docket : a request to overturn or pause a ruling by a federal court in California that maintains…",
-          "published": "2026-12-22T14:30:00.000Z"
         }
       ]
     }
