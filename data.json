@@ -1,9 +1,41 @@
 {
-  "updated": "2026-12-23T09:40:24.005Z",
+  "updated": "2026-12-23T16:56:47.205Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Pet owners given more information on vet costs as reforms kick in",
+          "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+          "published": "2026-12-23T15:14:00.000Z"
+        },
+        {
+          "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+          "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+          "source": "CNBC Business",
+          "category": "markets",
+          "snippet": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+          "published": "2026-12-23T13:51:38.000Z"
+        },
+        {
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+          "published": "2026-12-23T12:36:17.000Z"
+        },
+        {
+          "title": "Why new US chip controls will be all but impossible to enforce",
+          "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+          "published": "2026-12-23T09:57:01.000Z"
+        },
         {
           "title": "Cost of living squeeze hitting foodbank donations",
           "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
@@ -163,38 +195,6 @@
           "category": "markets",
           "snippet": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
           "published": "2026-12-21T05:59:06.000Z"
-        },
-        {
-          "title": "Hundreds given free meals at Christmas event",
-          "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
-          "published": "2026-12-21T05:49:49.000Z"
-        },
-        {
-          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-          "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-          "published": "2026-12-21T00:43:14.000Z"
-        },
-        {
-          "title": "We're optimistic about the new Spanish government",
-          "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-          "published": "2026-12-21T00:27:51.000Z"
-        },
-        {
-          "title": "'Dunesday' helps smash US box office record with $465m weekend",
-          "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-          "published": "2026-12-20T20:05:13.000Z"
         }
       ]
     },
@@ -202,202 +202,258 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "link": "https://news.ycombinator.com/item?id=51020354",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T08:57:45.000Z"
-        },
-        {
-          "title": "Tell HN: Claude Is Stopping My Everything",
-          "link": "https://news.ycombinator.com/item?id=51019938",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T08:07:08.000Z"
-        },
-        {
-          "title": "Microsoft's 1.4B Buildings",
-          "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T07:44:01.000Z"
-        },
-        {
-          "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
-          "link": "https://github.com/otthe/elda",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T07:13:13.000Z"
-        },
-        {
-          "title": "Baldur's Gate II",
-          "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T07:10:24.000Z"
-        },
-        {
-          "title": "Using GitHub from IPv6-only hosts",
-          "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T07:02:00.000Z"
-        },
-        {
-          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-          "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T06:40:37.000Z"
-        },
-        {
-          "title": "Targeted model compression leads to compute multipliers",
-          "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T06:36:28.000Z"
-        },
-        {
-          "title": "Moonshot Kimi 3.2 Flash",
-          "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T06:27:34.000Z"
-        },
-        {
-          "title": "Happy Birthday, London Underground",
-          "link": "https://plus.maths.org/happy-birthday-london-underground",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T06:14:19.000Z"
-        },
-        {
-          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-          "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T04:44:21.000Z"
-        },
-        {
-          "title": "The bitter lesson is still upon us",
-          "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T02:59:09.000Z"
-        },
-        {
-          "title": "Clint Eastwood has died",
-          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T01:42:43.000Z"
-        },
-        {
-          "title": "Tiny Hat Linux – the new distro for old computers",
-          "link": "https://github.com/xyproto/tinyhat",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T01:16:36.000Z"
-        },
-        {
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "link": "https://news.ycombinator.com/item?id=51016411",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T00:28:03.000Z"
-        },
-        {
-          "title": "A woman who mapped the moon",
-          "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T00:08:06.000Z"
-        },
-        {
-          "title": "I love you, William Morris",
-          "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T00:06:52.000Z"
-        },
-        {
-          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-          "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Historically, NASA has moved quickly to address issues with the cooling system.",
-          "published": "2026-12-22T23:14:44.000Z"
-        },
-        {
-          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+          "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
           "source": "The Verge",
           "category": "tech",
-          "snippet": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia…",
-          "published": "2026-12-22T22:54:35.000Z"
+          "snippet": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new…",
+          "published": "2026-12-23T16:46:55.000Z"
         },
         {
-          "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-          "link": "https://tellviolet.com/",
+          "title": "OpenAI also becomes unusable – what next?",
+          "link": "https://news.ycombinator.com/item?id=51025085",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-22T22:48:24.000Z"
+          "published": "2026-12-23T16:17:24.000Z"
         },
         {
-          "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-          "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR,…",
+          "published": "2026-12-23T16:07:21.000Z"
+        },
+        {
+          "title": "US AI regulations, from principles to (a lack of) actions",
+          "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
           "source": "Ars Technica",
           "category": "tech",
-          "snippet": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-          "published": "2026-12-22T22:30:19.000Z"
+          "snippet": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+          "published": "2026-12-23T16:01:07.000Z"
         },
         {
-          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-          "link": "https://mistral.ai/pricing/",
+          "title": "2026, shipped",
+          "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "I have to admit, I m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026…",
+          "published": "2026-12-23T16:00:00.000Z"
+        },
+        {
+          "title": "The Economics of Shitposting",
+          "link": "https://artificialconfidence.com/p/the-economics-of-shitposting",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-22T22:02:33.000Z"
+          "published": "2026-12-23T15:42:18.000Z"
         },
         {
-          "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-          "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+          "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+          "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
           "source": "Ars Technica",
           "category": "tech",
-          "snippet": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-          "published": "2026-12-22T20:54:28.000Z"
+          "snippet": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+          "published": "2026-12-23T15:34:47.000Z"
         },
         {
-          "title": "The Blood programming language",
-          "link": "https://github.com/anomalyco/blood",
+          "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+          "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+          "published": "2026-12-23T15:30:14.000Z"
+        },
+        {
+          "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+          "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the…",
+          "published": "2026-12-23T15:15:42.000Z"
+        },
+        {
+          "title": "Claude is refusing to do a ton of math now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.…",
+          "published": "2026-12-23T15:13:22.000Z"
+        },
+        {
+          "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+          "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining…",
+          "published": "2026-12-23T15:00:00.000Z"
+        },
+        {
+          "title": "GLM-5.4 Weights Released",
+          "link": "https://huggingface.co/zai-org/GLM-5.4",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-22T20:37:35.000Z"
+          "published": "2026-12-23T14:42:01.000Z"
+        },
+        {
+          "title": "Slate starts truck production, says deliveries will start in 2026",
+          "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Now it’s time to see how many of those preorders turn into real orders.",
+          "published": "2026-12-23T14:41:35.000Z"
+        },
+        {
+          "title": "Calgary Compression Challenge",
+          "link": "https://mattmahoney.net/dc/calgary.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T14:32:22.000Z"
+        },
+        {
+          "title": "What Claude 3D Builds produces",
+          "link": "https://compilecad.com/claude-3d-builds",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T14:08:29.000Z"
+        },
+        {
+          "title": "Friend’s AI pendant is now $999 per month",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for…",
+          "published": "2026-12-23T14:03:21.000Z"
+        },
+        {
+          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+          "link": "https://yle.fi/a/74-20263893",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T14:00:19.000Z"
+        },
+        {
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "link": "https://github.com/erfanzar/inferrex",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T13:43:24.000Z"
+        },
+        {
+          "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+          "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly…",
+          "published": "2026-12-23T13:30:00.000Z"
+        },
+        {
+          "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+          "link": "https://sunfield.dev/alexandria",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T13:25:58.000Z"
+        },
+        {
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T13:19:20.000Z"
+        },
+        {
+          "title": "Undocumented Hacker News Features",
+          "link": "https://github.com/minimaxir/hacker-news-undocumented",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T13:18:34.000Z"
+        },
+        {
+          "title": "The year wearables got creepy",
+          "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times…",
+          "published": "2026-12-23T13:00:00.000Z"
+        },
+        {
+          "title": "Making sense of Anthropic's crypto dump",
+          "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T12:58:14.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Sidley Just Announced Its Largest Partnership Class Ever Following The Adoption Of Its Nonequity Tier",
+          "link": "https://abovethelaw.com/2026/12/sidley-just-announced-its-largest-partnership-class-ever-following-the-adoption-of-its-nonequity-tier/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Two record-breaking rounds of promotions in a single year? That's quite a growth spurt. The post Sidley Just Announced Its Largest Partnership Class Ever Following The Adoption Of Its Nonequity Tier appeared first on Above the Law .",
+          "published": "2026-12-23T15:44:00.000Z"
+        },
+        {
+          "title": "Machines versus humans in forecasting the Supreme Court",
+          "link": "https://www.scotusblog.com/2026/12/machines-versus-humans-in-forecasting-the-supreme-court/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "In collaboration with SCOTUSblog, we at Good Judgment have been giving readers a way to formally prognosticate how the Supreme Court will decide the most important cases of the term. As an additional twist, we will also compare how well…",
+          "published": "2026-12-23T15:30:00.000Z"
+        },
+        {
+          "title": "Wearable And Biosensing Patent Filings Surge As AI Reshapes The Healthtech Landscape",
+          "link": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Wearable health technology innovation is growing rapidly, with a patent applications surging by 87% from 2024 to 2025, according to a new report by Patsnap. The post Wearable And Biosensing Patent Filings Surge As AI Reshapes The…",
+          "published": "2026-12-23T15:03:00.000Z"
+        },
+        {
+          "title": "The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts",
+          "link": "https://www.scotusblog.com/2026/12/the-dojs-investigation-into-the-dobbs-leak-and-the-inherent-powers-of-federal-courts/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "A front-page New York Times story this weekend by Michael Schmidt and Jodi Kantor exposed an unexpected, even unprecedented, separation-of-powers drama. It concerns a collision between the federal executive and the Supreme Court wielding…",
+          "published": "2026-12-23T15:00:00.000Z"
+        },
+        {
+          "title": "What the Democrats poised to lead Congress have said about court reform",
+          "link": "https://www.scotusblog.com/2026/12/what-the-democrats-poised-to-lead-congress-have-said-about-court-reform/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "In less than two weeks, the new Democrat-led Congress will be seated, which means Supreme Court reform will be in the spotlight – and likely remain there. Already, several top Democrats have expressed support for making changes, whether…",
+          "published": "2026-12-23T14:30:00.000Z"
+        },
+        {
+          "title": "Senator proposes new limits on Supreme Court service",
+          "link": "https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Plus, what explains the decrease in interim docket activity?",
+          "published": "2026-12-23T14:00:00.000Z"
+        },
+        {
+          "title": "Morning Docket: 12.23.26",
+          "link": "https://abovethelaw.com/2026/12/morning-docket-12-23-26/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "* SantaCon founder pleads guilty to tax fraud charges. Will not face justice for ruining a perfectly good weekend with vomiting frat bros. [ People ] * Trump administration letting Trump buy historic building for smidgeon of its value. […",
+          "published": "2026-12-23T13:56:00.000Z"
+        },
         {
           "title": "Blanche Blanked See Also",
           "link": "https://abovethelaw.com/2026/12/blanche-blanked-see-also/",
@@ -533,62 +589,6 @@
           "category": "legal",
           "snippet": "As the Supreme Court approaches the final week of 2026, it has just one emergency application from the Trump administration on its docket : a request to overturn or pause a ruling by a federal court in California that maintains…",
           "published": "2026-12-22T14:30:00.000Z"
-        },
-        {
-          "title": "Morning Docket: 12.22.26",
-          "link": "https://abovethelaw.com/2026/12/morning-docket-12-22-26/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "* Judges prefer to cite their own opinions in survey commissioned by the Institute of Obvious Things. [ Bloomberg Law News ] * DOJ pushes return to ancient legal regime to deal with Iran. [ Fortune ] * Lawyers ask Arkansas Supreme Court…",
-          "published": "2026-12-22T14:12:31.000Z"
-        },
-        {
-          "title": "The intensely competitive Supreme Court bar",
-          "link": "https://www.scotusblog.com/2026/12/the-intensely-competitive-supreme-court-bar/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Plus, Justice Kagan’s disinvitation from West Point.",
-          "published": "2026-12-22T14:00:00.000Z"
-        },
-        {
-          "title": "Some Biglaw Firms Are Making Bank, Others Are Losing Offices See Also",
-          "link": "https://abovethelaw.com/2026/12/some-biglaw-firms-are-making-bank-others-are-losing-offices-see-also/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "A Biglaw Holiday Cash Bash : Eversheds is increasing salaries and HSF Kramer is handing out bonuses along with raises. CC You Later : Freshfields loses Abu Dhabi office in fallout from unfortunate summer firmwide email . Forum Non…",
-          "published": "2026-12-22T00:32:00.000Z"
-        },
-        {
-          "title": "Supreme Court Justice Invitation Revoked And All Signs Point To Pete Hegseth",
-          "link": "https://abovethelaw.com/2026/12/supreme-court-justice-invitation-revoked-and-all-signs-point-to-pete-hegseth/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Why learn? The post Supreme Court Justice Invitation Revoked And All Signs Point To Pete Hegseth appeared first on Above the Law .",
-          "published": "2026-12-22T00:02:00.000Z"
-        },
-        {
-          "title": "Law Firm AI Procurement Strategy: No Easy Button",
-          "link": "https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Know what the exit costs before you sign, not after. Don’t let any one tool become so embedded that switching means starting over. The post Law Firm AI Procurement Strategy: No Easy Button appeared first on Above the Law .",
-          "published": "2026-12-21T23:15:00.000Z"
-        },
-        {
-          "title": "The AI Fee Proposal Should Explain What The Client Gets To Keep",
-          "link": "https://abovethelaw.com/2026/12/the-ai-fee-proposal-should-explain-what-the-client-gets-to-keep/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Someone has to specify what the client is buying and what remains usable afterward. The post The AI Fee Proposal Should Explain What The Client Gets To Keep appeared first on Above the Law .",
-          "published": "2026-12-21T22:35:00.000Z"
-        },
-        {
-          "title": "Trump Agrees To Be Deposed? Hogwash!",
-          "link": "https://abovethelaw.com/2026/12/trump-agrees-to-be-deposed-hogwash/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "In the remote chance that Trump does have his deposition taken, we should throw a national party. The post Trump Agrees To Be Deposed? Hogwash! appeared first on Above the Law .",
-          "published": "2026-12-21T21:44:00.000Z"
         }
       ]
     }
