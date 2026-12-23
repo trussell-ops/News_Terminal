@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-23T02:59:53.032Z",
+  "updated": "2026-12-23T09:40:24.005Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Cost of living squeeze hitting foodbank donations",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+          "published": "2026-12-23T06:09:08.000Z"
+        },
+        {
+          "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+          "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+          "published": "2026-12-23T03:03:02.000Z"
+        },
         {
           "title": "Why TV prices are beating inflation",
           "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
@@ -179,22 +195,6 @@
           "category": "markets",
           "snippet": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
           "published": "2026-12-20T20:05:13.000Z"
-        },
-        {
-          "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-          "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
-          "published": "2026-12-20T18:18:29.000Z"
-        },
-        {
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-          "published": "2026-12-20T13:08:38.000Z"
         }
       ]
     },
@@ -202,15 +202,103 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "Ask HN: AI Labs, are there adults in the room?",
-          "link": "https://news.ycombinator.com/item?id=51017485",
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "link": "https://news.ycombinator.com/item?id=51020354",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-23T02:26:06.000Z"
+          "published": "2026-12-23T08:57:45.000Z"
         },
         {
-          "title": "Clint Eastwood Dead at 96",
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "link": "https://news.ycombinator.com/item?id=51019938",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T08:07:08.000Z"
+        },
+        {
+          "title": "Microsoft's 1.4B Buildings",
+          "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T07:44:01.000Z"
+        },
+        {
+          "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+          "link": "https://github.com/otthe/elda",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T07:13:13.000Z"
+        },
+        {
+          "title": "Baldur's Gate II",
+          "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T07:10:24.000Z"
+        },
+        {
+          "title": "Using GitHub from IPv6-only hosts",
+          "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T07:02:00.000Z"
+        },
+        {
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T06:40:37.000Z"
+        },
+        {
+          "title": "Targeted model compression leads to compute multipliers",
+          "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T06:36:28.000Z"
+        },
+        {
+          "title": "Moonshot Kimi 3.2 Flash",
+          "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T06:27:34.000Z"
+        },
+        {
+          "title": "Happy Birthday, London Underground",
+          "link": "https://plus.maths.org/happy-birthday-london-underground",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T06:14:19.000Z"
+        },
+        {
+          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+          "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T04:44:21.000Z"
+        },
+        {
+          "title": "The bitter lesson is still upon us",
+          "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T02:59:09.000Z"
+        },
+        {
+          "title": "Clint Eastwood has died",
           "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
           "source": "Hacker News",
           "category": "tech",
@@ -234,14 +322,6 @@
           "published": "2026-12-23T00:28:03.000Z"
         },
         {
-          "title": "What made Bell Labs special? (2012) [pdf]",
-          "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-23T00:16:32.000Z"
-        },
-        {
           "title": "A woman who mapped the moon",
           "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
           "source": "Hacker News",
@@ -256,14 +336,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-23T00:06:52.000Z"
-        },
-        {
-          "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-          "link": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T23:19:13.000Z"
         },
         {
           "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
@@ -290,22 +362,6 @@
           "published": "2026-12-22T22:48:24.000Z"
         },
         {
-          "title": "An update on OpenAI's approach to safety cases",
-          "link": "https://openai.com/index/openai-safety-cases-update/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T22:40:46.000Z"
-        },
-        {
-          "title": "Forgejo source repository compromised by disgruntled contributor",
-          "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T22:36:08.000Z"
-        },
-        {
           "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
           "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
           "source": "Ars Technica",
@@ -322,14 +378,6 @@
           "published": "2026-12-22T22:02:33.000Z"
         },
         {
-          "title": "BOOX Picco",
-          "link": "https://shop.boox.com/products/picco",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T21:37:04.000Z"
-        },
-        {
           "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
           "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
           "source": "Ars Technica",
@@ -344,54 +392,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-22T20:37:35.000Z"
-        },
-        {
-          "title": "OpenRouter Introduces \"Verified ZDR\"",
-          "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T20:33:31.000Z"
-        },
-        {
-          "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-          "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "The privilege escalation flaw dates back to December 2018.",
-          "published": "2026-12-22T20:30:45.000Z"
-        },
-        {
-          "title": "My challenge to everyone making TLA+ model checkers",
-          "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T20:30:35.000Z"
-        },
-        {
-          "title": "Anthropic's Crypto-Notes",
-          "link": "https://github.com/anthropics/crypto-notes",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T19:56:29.000Z"
-        },
-        {
-          "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-          "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Accused ShinyHunters hackers face decades in prison if convicted.",
-          "published": "2026-12-22T19:55:05.000Z"
-        },
-        {
-          "title": "Google got Gemini back to the frontier",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T19:47:35.000Z"
         }
       ]
     },
