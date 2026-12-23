@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-22T22:38:03.687Z",
+  "updated": "2026-12-23T02:59:53.032Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Why TV prices are beating inflation",
+          "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "When most things are getting more expensive, televisions have become better value. Why is that?",
+          "published": "2026-12-23T00:01:37.000Z"
+        },
         {
           "title": "Share Energy set to increase electricity prices by 21%",
           "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
@@ -187,20 +195,116 @@
           "category": "markets",
           "snippet": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
           "published": "2026-12-20T13:08:38.000Z"
-        },
-        {
-          "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-          "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-          "published": "2026-12-20T13:07:37.000Z"
         }
       ]
     },
     "tech": {
       "label": "Tech Developments",
       "items": [
+        {
+          "title": "Ask HN: AI Labs, are there adults in the room?",
+          "link": "https://news.ycombinator.com/item?id=51017485",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T02:26:06.000Z"
+        },
+        {
+          "title": "Clint Eastwood Dead at 96",
+          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T01:42:43.000Z"
+        },
+        {
+          "title": "Tiny Hat Linux – the new distro for old computers",
+          "link": "https://github.com/xyproto/tinyhat",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T01:16:36.000Z"
+        },
+        {
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "link": "https://news.ycombinator.com/item?id=51016411",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T00:28:03.000Z"
+        },
+        {
+          "title": "What made Bell Labs special? (2012) [pdf]",
+          "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T00:16:32.000Z"
+        },
+        {
+          "title": "A woman who mapped the moon",
+          "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T00:08:06.000Z"
+        },
+        {
+          "title": "I love you, William Morris",
+          "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-23T00:06:52.000Z"
+        },
+        {
+          "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+          "link": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-22T23:19:13.000Z"
+        },
+        {
+          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+          "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Historically, NASA has moved quickly to address issues with the cooling system.",
+          "published": "2026-12-22T23:14:44.000Z"
+        },
+        {
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia…",
+          "published": "2026-12-22T22:54:35.000Z"
+        },
+        {
+          "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+          "link": "https://tellviolet.com/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-22T22:48:24.000Z"
+        },
+        {
+          "title": "An update on OpenAI's approach to safety cases",
+          "link": "https://openai.com/index/openai-safety-cases-update/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-22T22:40:46.000Z"
+        },
+        {
+          "title": "Forgejo source repository compromised by disgruntled contributor",
+          "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-22T22:36:08.000Z"
+        },
         {
           "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
           "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
@@ -210,20 +314,12 @@
           "published": "2026-12-22T22:30:19.000Z"
         },
         {
-          "title": "Anthropic Crypto-Notes",
-          "link": "https://github.com/anthropics/crypto-notes/tree/main",
+          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "link": "https://mistral.ai/pricing/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-22T22:11:17.000Z"
-        },
-        {
-          "title": "Post-Millennium Problems",
-          "link": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T21:39:26.000Z"
+          "published": "2026-12-22T22:02:33.000Z"
         },
         {
           "title": "BOOX Picco",
@@ -234,38 +330,6 @@
           "published": "2026-12-22T21:37:04.000Z"
         },
         {
-          "title": "The NSF wants to fast-track PhDs",
-          "link": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T21:34:35.000Z"
-        },
-        {
-          "title": "Making AI represent knowledge more accurately using less space",
-          "link": "https://arxiv.org/abs/2612.32595",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T21:20:14.000Z"
-        },
-        {
-          "title": "BookedOS: Community Driven Android E-Ink Experience",
-          "link": "https://bookedos.dev/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T21:10:59.000Z"
-        },
-        {
-          "title": "AI is worse for the climate than previously known",
-          "link": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T21:02:33.000Z"
-        },
-        {
           "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
           "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
           "source": "Ars Technica",
@@ -274,7 +338,7 @@
           "published": "2026-12-22T20:54:28.000Z"
         },
         {
-          "title": "Blood – Programming Language",
+          "title": "The Blood programming language",
           "link": "https://github.com/anomalyco/blood",
           "source": "Hacker News",
           "category": "tech",
@@ -328,76 +392,36 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-22T19:47:35.000Z"
-        },
-        {
-          "title": "Starship Caught",
-          "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T19:46:26.000Z"
-        },
-        {
-          "title": "Mathematicians challenge OpenAI to show its receipts",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and…",
-          "published": "2026-12-22T19:43:10.000Z"
-        },
-        {
-          "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-          "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the…",
-          "published": "2026-12-22T19:33:44.000Z"
-        },
-        {
-          "title": "Live-action Legend of Zelda gets first trailer",
-          "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-          "published": "2026-12-22T19:30:18.000Z"
-        },
-        {
-          "title": "I do not consent to be governed by AI corporations",
-          "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T19:28:08.000Z"
-        },
-        {
-          "title": "Anthropic is speedrunning the \"trust\" problem",
-          "link": "https://news.ycombinator.com/item?id=51010557",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T18:00:00.000Z"
-        },
-        {
-          "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-          "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and…",
-          "published": "2026-12-22T17:49:44.000Z"
-        },
-        {
-          "title": "Claude Opus 5.6 requires data retention by default",
-          "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-22T17:21:32.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Blanche Blanked See Also",
+          "link": "https://abovethelaw.com/2026/12/blanche-blanked-see-also/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Todd Blanche Got Past The Senate, The Metropolitan Club Was Another Story: Turns out 50-49 doesn't cut it everywhere. The Weil Diaspora Has A New Leader: Skadden overtakes Simpson Thacher. Contempt Pays : DOJ official teases bonuses for…",
+          "published": "2026-12-23T00:32:00.000Z"
+        },
+        {
+          "title": "Meet The Judge Who Can t Stop Quoting Himself",
+          "link": "https://abovethelaw.com/2026/12/meet-the-judge-who-cant-stop-quoting-himself/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "A new study of citation habits crowns the federal bench's top self-citer. The post Meet The Judge Who Can t Stop Quoting Himself appeared first on Above the Law .",
+          "published": "2026-12-23T00:01:00.000Z"
+        },
+        {
+          "title": "How Healthcare Leaders Are Reacting To The Passage Of Congress’s Healthcare Package",
+          "link": "https://medcitynews.com/2026/12/how-healthcare-leaders-are-reacting-to-the-passage-of-congress-healthcare-package/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The post How Healthcare Leaders Are Reacting To The Passage Of Congress’s Healthcare Package appeared first on Above the Law .",
+          "published": "2026-12-22T23:15:00.000Z"
+        },
         {
           "title": "Are You A Survivorman Lawyer? 5 Survival Skills For Building A Book Of Business",
           "link": "https://abovethelaw.com/2026/12/are-you-a-survivorman-lawyer-5-survival-skills-for-building-a-book-of-business/",
@@ -565,30 +589,6 @@
           "category": "legal",
           "snippet": "In the remote chance that Trump does have his deposition taken, we should throw a national party. The post Trump Agrees To Be Deposed? Hogwash! appeared first on Above the Law .",
           "published": "2026-12-21T21:44:00.000Z"
-        },
-        {
-          "title": "Simpson Thacher Is Playing To Win Biglaw s Private Equity Arms Race",
-          "link": "https://abovethelaw.com/2026/12/simpson-thacher-is-playing-to-win-biglaws-private-equity-arms-race/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The firm has been on a hiring spree, and there's a method to the madness. The post Simpson Thacher Is Playing To Win Biglaw s Private Equity Arms Race appeared first on Above the Law .",
-          "published": "2026-12-21T21:04:00.000Z"
-        },
-        {
-          "title": "Freshfields Loses Its Abu Dhabi Partnership After That Insulting Email About Middle Eastern Money",
-          "link": "https://abovethelaw.com/2026/12/freshfields-loses-its-abu-dhabi-partnership-after-that-insulting-email-about-middle-eastern-money/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The apology didn't take. The post Freshfields Loses Its Abu Dhabi Partnership After That Insulting Email About Middle Eastern Money appeared first on Above the Law .",
-          "published": "2026-12-21T20:15:00.000Z"
-        },
-        {
-          "title": "Judge Tells DOJ To Stop Chasing Headlines. Top DOJ Official Runs To Twitter Seeking Headlines.",
-          "link": "https://abovethelaw.com/2026/12/judge-tells-doj-to-stop-chasing-headlines-top-doj-official-runs-to-twitter-seeking-headlines/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Unable to win in court or in front of a grand jury, Trent McCotter flocked to the warm embrace of social media shitposting. The post Judge Tells DOJ To Stop Chasing Headlines. Top DOJ Official Runs To Twitter Seeking Headlines. appeared…",
-          "published": "2026-12-21T19:32:00.000Z"
         }
       ]
     }
