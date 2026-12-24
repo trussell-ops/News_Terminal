@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-24T16:40:41.403Z",
+  "updated": "2026-12-24T21:44:26.020Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+          "published": "2026-12-24T19:16:27.000Z"
+        },
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+          "published": "2026-12-24T16:40:54.000Z"
+        },
         {
           "title": "Council seeks to reassure people over bank details request",
           "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
@@ -35,14 +51,6 @@
           "category": "markets",
           "snippet": "The company says it has been unable to secure the necessary funding to take it into production.",
           "published": "2026-12-24T13:34:28.000Z"
-        },
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-          "published": "2026-12-24T12:32:00.000Z"
         },
         {
           "title": "Chris Mason: How a chart about disposable income helps explain politics now",
@@ -187,14 +195,6 @@
           "category": "markets",
           "snippet": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
           "published": "2026-12-22T07:28:17.000Z"
-        },
-        {
-          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-          "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-          "published": "2026-12-22T03:30:59.000Z"
         }
       ]
     },
@@ -202,15 +202,87 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-          "link": "https://news.ycombinator.com/item?id=51039208",
+          "title": "Tell HN: Merry Christmas",
+          "link": "https://news.ycombinator.com/item?id=51042923",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-24T15:58:39.000Z"
+          "published": "2026-12-24T21:21:53.000Z"
         },
         {
-          "title": "Merry Christmas!",
+          "title": "US ambassador to Belgium threatens country",
+          "link": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-24T20:41:33.000Z"
+        },
+        {
+          "title": "Roc is sans-io",
+          "link": "https://arjunbajaj.com/roc-is-sans-io/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-24T20:40:16.000Z"
+        },
+        {
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "link": "https://github.com/openai/codex/issues/70477",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-24T20:02:13.000Z"
+        },
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-24T19:48:05.000Z"
+        },
+        {
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+          "published": "2026-12-24T18:44:38.000Z"
+        },
+        {
+          "title": "An Ode to Header Files",
+          "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-24T18:33:57.000Z"
+        },
+        {
+          "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+          "link": "https://github.com/margelo/nitro-ui",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-24T18:29:22.000Z"
+        },
+        {
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1…",
+          "published": "2026-12-24T18:00:00.000Z"
+        },
+        {
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-24T17:05:01.000Z"
+        },
+        {
+          "title": "Tell HN: Merry Christmas",
           "link": "https://news.ycombinator.com/item?id=51039205",
           "source": "Hacker News",
           "category": "tech",
@@ -218,7 +290,7 @@
           "published": "2026-12-24T15:58:26.000Z"
         },
         {
-          "title": "The Hackintosh Is Back",
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
           "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
           "source": "Hacker News",
           "category": "tech",
@@ -240,30 +312,6 @@
           "category": "tech",
           "snippet": "Watching Earth from spacecraft to understand what living planets look like.",
           "published": "2026-12-24T15:00:23.000Z"
-        },
-        {
-          "title": "Rust 1.101.0",
-          "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T14:10:34.000Z"
-        },
-        {
-          "title": "Loyal Puli 1.5",
-          "link": "https://loyal.ai/puli1.5",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T13:33:24.000Z"
-        },
-        {
-          "title": "Show HN: BUSE – Block Devices in Userspace",
-          "link": "https://github.com/guilt/buse",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T13:12:45.000Z"
         },
         {
           "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -290,28 +338,12 @@
           "published": "2026-12-24T13:00:00.000Z"
         },
         {
-          "title": "OpenAI has banned composing music in Codex",
-          "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T12:47:51.000Z"
-        },
-        {
           "title": "Meta ordered to stop selling smart glasses in the Netherlands",
           "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
           "source": "The Verge",
           "category": "tech",
           "snippet": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR…",
           "published": "2026-12-24T12:34:55.000Z"
-        },
-        {
-          "title": "French court forces public DNS providers to censor data visualization site [pdf]",
-          "link": "https://mafrance.app/jugementOVMF.pdf",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T12:13:57.000Z"
         },
         {
           "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -330,36 +362,12 @@
           "published": "2026-12-24T12:00:00.000Z"
         },
         {
-          "title": "Meta Glasses Banned in the Netherlands",
-          "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T11:45:46.000Z"
-        },
-        {
-          "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-          "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T11:35:41.000Z"
-        },
-        {
           "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
           "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-24T11:33:09.000Z"
-        },
-        {
-          "title": "Sale of Meta glasses banned in the Netherlands",
-          "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T11:28:35.000Z"
         },
         {
           "title": "The FCC is retroactively banning ‘DJI white-label’ products",
@@ -384,20 +392,60 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-24T11:07:04.000Z"
-        },
-        {
-          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun…",
-          "published": "2026-12-24T10:50:37.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "The One About Prompt Portability When Lawyers Depart A Firm",
+          "link": "https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure. The post The One About Prompt Portability When Lawyers Depart A Firm appeared first on Above the Law .",
+          "published": "2026-12-24T21:04:00.000Z"
+        },
+        {
+          "title": "Law Firms And AI Hallucinations: We’re Insured, Right?",
+          "link": "https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "If the application representations turn out to be incorrect, the carriers could then deny coverage once a claim is made. The post Law Firms And AI Hallucinations: We’re Insured, Right? appeared first on Above the Law .",
+          "published": "2026-12-24T20:18:00.000Z"
+        },
+        {
+          "title": "Clio’s Joshua Lenon On What The 2026 Legal Trends Report Reveals About AI’s ROI For Law Firms",
+          "link": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Lawyers are on pace to bill 42% of their workday this year, a three-point jump from 2025 and the biggest in the report’s history. The post Clio’s Joshua Lenon On What The 2026 Legal Trends Report Reveals About AI’s ROI For Law Firms…",
+          "published": "2026-12-24T19:32:00.000Z"
+        },
+        {
+          "title": "The Case For Being A 3 Out Of 5 Lawyer",
+          "link": "https://abovethelaw.com/2026/12/the-case-for-being-a-3-out-of-5-lawyer/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Read on to learn how to become the centered lawyer. The post The Case For Being A 3 Out Of 5 Lawyer appeared first on Above the Law .",
+          "published": "2026-12-24T18:42:00.000Z"
+        },
+        {
+          "title": "ATL Holiday Card Contest: The Finalists! (2026)",
+          "link": "https://abovethelaw.com/2026/12/atl-holiday-card-contest-the-finalists-2026/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Which of these law firm holiday cards is the best of 2026? Cast your vote! The post ATL Holiday Card Contest: The Finalists! (2026) appeared first on Above the Law .",
+          "published": "2026-12-24T18:01:00.000Z"
+        },
+        {
+          "title": "Twas The Night Before Christmas, And Biglaw Associates Were Counting Their Cash",
+          "link": "https://abovethelaw.com/2026/06/associate-compensation-scorecard-the-2026-summer-of-salary-increases/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "We're making a list and checking it twice to see which Biglaw firms have been naughty or nice when it comes to raises and bonuses in 2026. The post Twas The Night Before Christmas, And Biglaw Associates Were Counting Their Cash appeared…",
+          "published": "2026-12-24T17:12:00.000Z"
+        },
         {
           "title": "House Democrats Recruit Biglaw Heavyweight To Take On Trump’s ‘Abuse Of Power’",
           "link": "https://abovethelaw.com/2026/12/house-democrats-recruit-biglaw-heavyweight-to-take-on-trumps-abuse-of-power/",
@@ -541,54 +589,6 @@
           "category": "legal",
           "snippet": "Wearable health technology innovation is growing rapidly, with a patent applications surging by 87% from 2024 to 2025, according to a new report by Patsnap. The post Wearable And Biosensing Patent Filings Surge As AI Reshapes The…",
           "published": "2026-12-23T15:03:00.000Z"
-        },
-        {
-          "title": "The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts",
-          "link": "https://www.scotusblog.com/2026/12/the-dojs-investigation-into-the-dobbs-leak-and-the-inherent-powers-of-federal-courts/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "A front-page New York Times story this weekend by Michael Schmidt and Jodi Kantor exposed an unexpected, even unprecedented, separation-of-powers drama. It concerns a collision between the federal executive and the Supreme Court wielding…",
-          "published": "2026-12-23T15:00:00.000Z"
-        },
-        {
-          "title": "What the Democrats poised to lead Congress have said about court reform",
-          "link": "https://www.scotusblog.com/2026/12/what-the-democrats-poised-to-lead-congress-have-said-about-court-reform/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "In less than two weeks, the new Democrat-led Congress will be seated, which means Supreme Court reform will be in the spotlight – and likely remain there. Already, several top Democrats have expressed support for making changes, whether…",
-          "published": "2026-12-23T14:30:00.000Z"
-        },
-        {
-          "title": "Senator proposes new limits on Supreme Court service",
-          "link": "https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Plus, what explains the decrease in interim docket activity?",
-          "published": "2026-12-23T14:00:00.000Z"
-        },
-        {
-          "title": "Morning Docket: 12.23.26",
-          "link": "https://abovethelaw.com/2026/12/morning-docket-12-23-26/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "* SantaCon founder pleads guilty to tax fraud charges. Will not face justice for ruining a perfectly good weekend with vomiting frat bros. [ People ] * Trump administration letting Trump buy historic building for smidgeon of its value. […",
-          "published": "2026-12-23T13:56:00.000Z"
-        },
-        {
-          "title": "Blanche Blanked See Also",
-          "link": "https://abovethelaw.com/2026/12/blanche-blanked-see-also/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Todd Blanche Got Past The Senate, The Metropolitan Club Was Another Story: Turns out 50-49 doesn't cut it everywhere. The Weil Diaspora Has A New Leader: Skadden overtakes Simpson Thacher. Contempt Pays : DOJ official teases bonuses for…",
-          "published": "2026-12-23T00:32:00.000Z"
-        },
-        {
-          "title": "Meet The Judge Who Can t Stop Quoting Himself",
-          "link": "https://abovethelaw.com/2026/12/meet-the-judge-who-cant-stop-quoting-himself/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "A new study of citation habits crowns the federal bench's top self-citer. The post Meet The Judge Who Can t Stop Quoting Himself appeared first on Above the Law .",
-          "published": "2026-12-23T00:01:00.000Z"
         }
       ]
     }
