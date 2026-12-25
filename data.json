@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:59:18.100Z",
+  "updated": "2026-12-25T08:40:55.261Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
@@ -10,7 +10,15 @@
           "source": "BBC Business",
           "category": "markets",
           "snippet": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-          "published": "2026-12-24T22:54:03.000Z"
+          "published": "2026-12-25T08:19:46.000Z"
+        },
+        {
+          "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+          "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+          "published": "2026-12-25T07:52:16.000Z"
         },
         {
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -75,14 +83,6 @@
           "category": "markets",
           "snippet": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
           "published": "2026-12-24T07:51:44.000Z"
-        },
-        {
-          "title": "Almost four out of 10 pints are short measures",
-          "link": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
-          "published": "2026-12-24T06:25:07.000Z"
         },
         {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -202,20 +202,84 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "Ombrine – a web browser written from scratch in Go",
-          "link": "https://github.com/ombrine/ombrine",
+          "title": "CollectWise (YC F24) Is Hiring",
+          "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-24T22:37:23.000Z"
+          "published": "2026-12-25T07:01:20.000Z"
         },
         {
-          "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-          "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+          "link": "https://regolith-desktop.com/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-24T21:58:46.000Z"
+          "published": "2026-12-25T06:44:12.000Z"
+        },
+        {
+          "title": "Evenlab, a new color space",
+          "link": "https://meetevenlab.vercel.app/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T05:54:30.000Z"
+        },
+        {
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T05:34:38.000Z"
+        },
+        {
+          "title": "Windows 3.1 source code from OS&#x2F;2 leaked",
+          "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T04:43:34.000Z"
+        },
+        {
+          "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+          "link": "https://github.com/Ionavel/WPSplinter-askey",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T03:09:24.000Z"
+        },
+        {
+          "title": "Anacron was backdoored, what now",
+          "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T03:05:17.000Z"
+        },
+        {
+          "title": "What's New in Ruby 4.1",
+          "link": "https://nithinbekal.com/posts/ruby-4-1/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T02:58:54.000Z"
+        },
+        {
+          "title": "Zerotier Data Security Incident",
+          "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T02:49:27.000Z"
+        },
+        {
+          "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+          "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T01:04:56.000Z"
         },
         {
           "title": "A full 0-click AirDrop chain from a TLS bug",
@@ -250,20 +314,12 @@
           "published": "2026-12-24T18:44:38.000Z"
         },
         {
-          "title": "An Ode to Header Files",
+          "title": "An Ode to Header Files (2025)",
           "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-24T18:33:57.000Z"
-        },
-        {
-          "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-          "link": "https://github.com/margelo/nitro-ui",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T18:29:22.000Z"
         },
         {
           "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -272,14 +328,6 @@
           "category": "tech",
           "snippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1…",
           "published": "2026-12-24T18:00:00.000Z"
-        },
-        {
-          "title": "The App Store and the end of software scarcity",
-          "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T17:56:56.000Z"
         },
         {
           "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
@@ -344,54 +392,6 @@
           "category": "tech",
           "snippet": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for…",
           "published": "2026-12-24T13:00:00.000Z"
-        },
-        {
-          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-          "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR…",
-          "published": "2026-12-24T12:34:55.000Z"
-        },
-        {
-          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-          "published": "2026-12-24T12:00:10.000Z"
-        },
-        {
-          "title": "The night sky is not your server farm",
-          "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in…",
-          "published": "2026-12-24T12:00:00.000Z"
-        },
-        {
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-          "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T11:33:09.000Z"
-        },
-        {
-          "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-          "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and…",
-          "published": "2026-12-24T11:27:03.000Z"
-        },
-        {
-          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-          "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T11:23:22.000Z"
         }
       ]
     },
