@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:40:55.261Z",
+  "updated": "2026-12-25T16:06:20.114Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
@@ -202,20 +202,164 @@
       "label": "Tech Developments",
       "items": [
         {
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "link": "https://news.ycombinator.com/item?id=51050528",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T15:34:21.000Z"
+        },
+        {
+          "title": "Show HN: Pinterest for Sideprojects",
+          "link": "https://hacklab.so",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T15:27:18.000Z"
+        },
+        {
+          "title": "The Grug Brained AI-Developer: An LLM Appendix",
+          "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T14:59:14.000Z"
+        },
+        {
+          "title": "Found a backdoor on my NixOS laptop",
+          "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T14:59:10.000Z"
+        },
+        {
+          "title": "Coinbase Hack – $80M+ Stolen",
+          "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T14:24:43.000Z"
+        },
+        {
+          "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+          "link": "https://github.com/cl3m/swift-native",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T14:02:29.000Z"
+        },
+        {
+          "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+          "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T14:00:12.000Z"
+        },
+        {
+          "title": "The Grug Brained Developer",
+          "link": "https://grugbrain.dev/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T13:35:44.000Z"
+        },
+        {
+          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+          "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\"…",
+          "published": "2026-12-25T13:00:00.000Z"
+        },
+        {
+          "title": "France suspends online fine payments after ANSSI confirms compromise",
+          "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T12:52:34.000Z"
+        },
+        {
+          "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+          "link": "https://news.ycombinator.com/item?id=51048950",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T12:47:03.000Z"
+        },
+        {
+          "title": "Opus disagreed with my decisions changed my project and lied about it",
+          "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T12:45:18.000Z"
+        },
+        {
+          "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+          "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T12:36:02.000Z"
+        },
+        {
+          "title": "How Perplexity made sessions faster",
+          "link": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T12:30:48.000Z"
+        },
+        {
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to…",
+          "published": "2026-12-25T12:00:00.000Z"
+        },
+        {
+          "title": "Volkswagen is the canary in China’s automotive coal mine",
+          "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th…",
+          "published": "2026-12-25T12:00:00.000Z"
+        },
+        {
+          "title": "Trying Nuance Audio's Glasses",
+          "link": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T11:39:20.000Z"
+        },
+        {
+          "title": "KFC Japan breach exposes up to 17.45M app accounts",
+          "link": "https://japan.kfc.co.jp/news_release/8208",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T11:12:12.000Z"
+        },
+        {
+          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "This holiday season, give the gift of repairability.",
+          "published": "2026-12-25T11:00:28.000Z"
+        },
+        {
           "title": "CollectWise (YC F24) Is Hiring",
           "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-25T07:01:20.000Z"
-        },
-        {
-          "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-          "link": "https://regolith-desktop.com/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T06:44:12.000Z"
         },
         {
           "title": "Evenlab, a new color space",
@@ -234,22 +378,6 @@
           "published": "2026-12-25T05:34:38.000Z"
         },
         {
-          "title": "Windows 3.1 source code from OS&#x2F;2 leaked",
-          "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T04:43:34.000Z"
-        },
-        {
-          "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-          "link": "https://github.com/Ionavel/WPSplinter-askey",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T03:09:24.000Z"
-        },
-        {
           "title": "Anacron was backdoored, what now",
           "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
           "source": "Hacker News",
@@ -264,134 +392,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-25T02:58:54.000Z"
-        },
-        {
-          "title": "Zerotier Data Security Incident",
-          "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T02:49:27.000Z"
-        },
-        {
-          "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-          "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T01:04:56.000Z"
-        },
-        {
-          "title": "A full 0-click AirDrop chain from a TLS bug",
-          "link": "https://calif.io/research/airdrop",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T21:42:31.000Z"
-        },
-        {
-          "title": "Roc is sans-io",
-          "link": "https://arjunbajaj.com/roc-is-sans-io/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T20:40:16.000Z"
-        },
-        {
-          "title": "Backdoor in upstream anacron since Dec 2025",
-          "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T19:48:05.000Z"
-        },
-        {
-          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-          "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-          "published": "2026-12-24T18:44:38.000Z"
-        },
-        {
-          "title": "An Ode to Header Files (2025)",
-          "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T18:33:57.000Z"
-        },
-        {
-          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1…",
-          "published": "2026-12-24T18:00:00.000Z"
-        },
-        {
-          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-          "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T17:05:01.000Z"
-        },
-        {
-          "title": "Tell HN: Merry Christmas",
-          "link": "https://news.ycombinator.com/item?id=51039205",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T15:58:26.000Z"
-        },
-        {
-          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-          "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-24T15:42:51.000Z"
-        },
-        {
-          "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-          "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now…",
-          "published": "2026-12-24T15:30:00.000Z"
-        },
-        {
-          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Watching Earth from spacecraft to understand what living planets look like.",
-          "published": "2026-12-24T15:00:23.000Z"
-        },
-        {
-          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting…",
-          "published": "2026-12-24T13:08:03.000Z"
-        },
-        {
-          "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-          "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-          "published": "2026-12-24T13:00:41.000Z"
-        },
-        {
-          "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-          "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for…",
-          "published": "2026-12-24T13:00:00.000Z"
         }
       ]
     },
