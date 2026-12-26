@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-26T01:26:39.488Z",
+  "updated": "2026-12-26T07:32:57.773Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Are influencers changing the way we see car boot sales?",
+          "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+          "published": "2026-12-26T07:11:56.000Z"
+        },
         {
           "title": "China warns of global economic chaos over US chip law",
           "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -83,14 +91,6 @@
           "category": "markets",
           "snippet": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
           "published": "2026-12-24T10:01:04.000Z"
-        },
-        {
-          "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-          "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
-          "published": "2026-12-24T07:51:44.000Z"
         },
         {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -202,28 +202,44 @@
       "label": "Tech Developments",
       "items": [
         {
+          "title": "You Are Not Google",
+          "link": "https://thiesen.dev/posts/you-are-not-google/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T05:10:08.000Z"
+        },
+        {
+          "title": "FTLC is a _fast_ C and C++ compiler",
+          "link": "https://github.com/rysana-os/ftlc",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T02:35:56.000Z"
+        },
+        {
+          "title": "In-browser STM32 bare metal Arduino-like IDE",
+          "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T01:53:14.000Z"
+        },
+        {
+          "title": "Thin NbP wires outperform copper in computer chips",
+          "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T00:39:14.000Z"
+        },
+        {
           "title": "Dolphin Progress Release 2612",
           "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-26T00:37:41.000Z"
-        },
-        {
-          "title": "Bash is the only tool a coding agent needs",
-          "link": "https://ytimesy.com/blog/bash-only",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T00:25:10.000Z"
-        },
-        {
-          "title": "Hardening Neural Networks for Space",
-          "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T00:19:57.000Z"
         },
         {
           "title": "Evil Attractor States in LLMs",
@@ -242,12 +258,12 @@
           "published": "2026-12-25T22:34:07.000Z"
         },
         {
-          "title": "Recreation of the EIM-1 wedding alignment incident",
-          "link": "https://heartofthelake.art/",
+          "title": "End of an Era",
+          "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-25T20:44:57.000Z"
+          "published": "2026-12-25T21:29:57.000Z"
         },
         {
           "title": "Daedlock&#x2F;hyperbox: Hyper fast email client. Linux, macOS and Windows",
@@ -314,28 +330,12 @@
           "published": "2026-12-25T18:01:56.000Z"
         },
         {
-          "title": "What makes a quantum programming language?",
-          "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T17:59:16.000Z"
-        },
-        {
           "title": "World's largest telescope dome perform its first half-turn",
           "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-25T17:57:49.000Z"
-        },
-        {
-          "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-          "link": "https://github.com/italianconcerto/roguelm",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T17:48:18.000Z"
         },
         {
           "title": "Leonard Bernstein – What is a Melody? [video]",
@@ -352,14 +352,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-25T17:35:19.000Z"
-        },
-        {
-          "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-          "link": "https://rejigged.app/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T16:49:28.000Z"
         },
         {
           "title": "Inference Cooperative",
@@ -392,6 +384,14 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-25T14:11:51.000Z"
+        },
+        {
+          "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+          "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-25T14:05:26.000Z"
         }
       ]
     },
