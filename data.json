@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-26T14:34:03.578Z",
+  "updated": "2026-12-26T19:13:01.735Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
         {
-          "title": "Boxing Day sales off to steady start, early data suggests",
+          "title": "Boxing Day sales footfall down 11% year on year",
           "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
           "category": "markets",
-          "snippet": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-          "published": "2026-12-26T13:45:48.000Z"
+          "snippet": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+          "published": "2026-12-26T18:08:04.000Z"
+        },
+        {
+          "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+          "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+          "published": "2026-12-26T16:45:35.000Z"
         },
         {
           "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -187,14 +195,6 @@
           "category": "markets",
           "snippet": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
           "published": "2026-12-22T14:38:28.000Z"
-        },
-        {
-          "title": "Roblox sued for 'empty promises' over child safety",
-          "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-          "published": "2026-12-22T11:56:42.000Z"
         }
       ]
     },
@@ -202,60 +202,116 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "One Flipped Bit Sent Russian Missile into Finland",
-          "link": "https://100toolkit.com/blog/kh101-finland/",
+          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+          "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T14:11:10.000Z"
+          "published": "2026-12-26T17:35:31.000Z"
         },
         {
-          "title": "Ask HN: Why are phone networks not compromised yet?",
-          "link": "https://news.ycombinator.com/item?id=51061126",
+          "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+          "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T14:04:54.000Z"
+          "published": "2026-12-26T17:32:50.000Z"
         },
         {
-          "title": "How lab-made lightning is creating cleaner fertiliser",
-          "link": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
+          "title": "Ask HN: How are you hoping build a business in the AI era?",
+          "link": "https://news.ycombinator.com/item?id=51063812",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T13:49:38.000Z"
+          "published": "2026-12-26T17:23:59.000Z"
         },
         {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+          "title": "Why doesn't the compiler do that?",
+          "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T13:49:14.000Z"
+          "published": "2026-12-26T17:00:32.000Z"
         },
         {
-          "title": "German voice actors who fear being dubbed out of existence by AI",
-          "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+          "title": "My blog does not have DNSSEC any more",
+          "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T13:48:56.000Z"
+          "published": "2026-12-26T16:48:44.000Z"
         },
         {
-          "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-          "link": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+          "title": "Ask HN: What is with the whole stop reading code posts?",
+          "link": "https://news.ycombinator.com/item?id=51063238",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T13:43:39.000Z"
+          "published": "2026-12-26T16:42:17.000Z"
         },
         {
-          "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-          "link": "https://news.ycombinator.com/item?id=51060903",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T13:37:46.000Z"
+          "published": "2026-12-26T16:19:19.000Z"
+        },
+        {
+          "title": "Global Blackboard service outage due to security incident",
+          "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T16:09:16.000Z"
+        },
+        {
+          "title": "If using Opus 5.6, check your projects and skills with a different provider",
+          "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T15:33:02.000Z"
+        },
+        {
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "link": "https://github.com/CyberTofue/Superintelligence-1",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T15:29:30.000Z"
+        },
+        {
+          "title": "Everyone is building something and no one is using anything",
+          "link": "https://news.ycombinator.com/item?id=51061881",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T15:10:46.000Z"
+        },
+        {
+          "title": "The bitter lesson of biology: Compute doesn’t always win",
+          "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T14:51:39.000Z"
+        },
+        {
+          "title": "We are investigating a security incident affecting the Gem platform",
+          "link": "https://status.gem.com",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T14:28:07.000Z"
+        },
+        {
+          "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+          "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T14:19:02.000Z"
         },
         {
           "title": "Simpler, Faster, Alternative to Nix",
@@ -266,28 +322,12 @@
           "published": "2026-12-26T13:08:10.000Z"
         },
         {
-          "title": "Lost our home in Georgia to eminent domain for a data center",
-          "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T13:05:59.000Z"
-        },
-        {
           "title": "One company says Congress just gave it a green light for deep-sea mining",
           "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
           "source": "The Verge",
           "category": "tech",
           "snippet": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump…",
           "published": "2026-12-26T13:00:00.000Z"
-        },
-        {
-          "title": "A Year of GrapheneOS",
-          "link": "https://mossward.li/articles/a-year-of-grapheneos/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T12:09:13.000Z"
         },
         {
           "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
@@ -306,6 +346,14 @@
           "published": "2026-12-26T12:00:00.000Z"
         },
         {
+          "title": "Logic Theorist",
+          "link": "https://en.wikipedia.org/wiki/Logic_Theorist",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T10:52:03.000Z"
+        },
+        {
           "title": "Show HN: Touch screens for Home Assistant – esphome &#x2F; lvgl",
           "link": "https://github.com/MaxGramser/homeassistant_espscreen",
           "source": "Hacker News",
@@ -314,84 +362,36 @@
           "published": "2026-12-26T10:26:18.000Z"
         },
         {
-          "title": "Glibc cbrt is not monotonic",
-          "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+          "title": "Moonotype: A font that runs Lua",
+          "link": "https://moonotype.jross.dev/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T08:55:13.000Z"
+          "published": "2026-12-26T08:22:22.000Z"
         },
         {
-          "title": "Happy Eyeballs v3 in Firefox",
-          "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+          "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T06:49:32.000Z"
+          "published": "2026-12-26T06:07:48.000Z"
         },
         {
-          "title": "Bookworm is a 3D PDF reader",
-          "link": "https://github.com/resarytrew/bookworm",
+          "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+          "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T06:32:15.000Z"
+          "published": "2026-12-26T00:31:37.000Z"
         },
         {
-          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+          "link": "https://arxiv.org/abs/1507.05724",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T06:21:09.000Z"
-        },
-        {
-          "title": "Thin NbP wires outperform copper in computer chips",
-          "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T00:39:14.000Z"
-        },
-        {
-          "title": "150 Years of the Telephone",
-          "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T22:34:07.000Z"
-        },
-        {
-          "title": "End of an Era",
-          "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T21:29:57.000Z"
-        },
-        {
-          "title": "I Built a Ruby Compiler",
-          "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T20:05:39.000Z"
-        },
-        {
-          "title": "Ask HN: What fiction books have you been reading in 2026?",
-          "link": "https://news.ycombinator.com/item?id=51053147",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T19:53:20.000Z"
-        },
-        {
-          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-          "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T18:32:19.000Z"
+          "published": "2026-12-25T22:33:15.000Z"
         }
       ]
     },
