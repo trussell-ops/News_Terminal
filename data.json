@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-26T07:32:57.773Z",
+  "updated": "2026-12-26T14:34:03.578Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Boxing Day sales off to steady start, early data suggests",
+          "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+          "published": "2026-12-26T13:45:48.000Z"
+        },
+        {
+          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+          "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+          "published": "2026-12-26T09:50:53.000Z"
+        },
         {
           "title": "Are influencers changing the way we see car boot sales?",
           "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
@@ -179,22 +195,6 @@
           "category": "markets",
           "snippet": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
           "published": "2026-12-22T11:56:42.000Z"
-        },
-        {
-          "title": "UK government borrows less than expected in November",
-          "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-          "published": "2026-12-22T10:32:49.000Z"
-        },
-        {
-          "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-          "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-          "published": "2026-12-22T10:12:07.000Z"
         }
       ]
     },
@@ -202,28 +202,148 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "You Are Not Google",
-          "link": "https://thiesen.dev/posts/you-are-not-google/",
+          "title": "One Flipped Bit Sent Russian Missile into Finland",
+          "link": "https://100toolkit.com/blog/kh101-finland/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T05:10:08.000Z"
+          "published": "2026-12-26T14:11:10.000Z"
         },
         {
-          "title": "FTLC is a _fast_ C and C++ compiler",
-          "link": "https://github.com/rysana-os/ftlc",
+          "title": "Ask HN: Why are phone networks not compromised yet?",
+          "link": "https://news.ycombinator.com/item?id=51061126",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T02:35:56.000Z"
+          "published": "2026-12-26T14:04:54.000Z"
         },
         {
-          "title": "In-browser STM32 bare metal Arduino-like IDE",
-          "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+          "title": "How lab-made lightning is creating cleaner fertiliser",
+          "link": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T01:53:14.000Z"
+          "published": "2026-12-26T13:49:38.000Z"
+        },
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "link": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T13:49:14.000Z"
+        },
+        {
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T13:48:56.000Z"
+        },
+        {
+          "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+          "link": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T13:43:39.000Z"
+        },
+        {
+          "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+          "link": "https://news.ycombinator.com/item?id=51060903",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T13:37:46.000Z"
+        },
+        {
+          "title": "Simpler, Faster, Alternative to Nix",
+          "link": "https://namios.dev/#",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T13:08:10.000Z"
+        },
+        {
+          "title": "Lost our home in Georgia to eminent domain for a data center",
+          "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T13:05:59.000Z"
+        },
+        {
+          "title": "One company says Congress just gave it a green light for deep-sea mining",
+          "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump…",
+          "published": "2026-12-26T13:00:00.000Z"
+        },
+        {
+          "title": "A Year of GrapheneOS",
+          "link": "https://mossward.li/articles/a-year-of-grapheneos/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T12:09:13.000Z"
+        },
+        {
+          "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+          "link": "https://9mothers.com/careers",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T12:00:09.000Z"
+        },
+        {
+          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+          "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.…",
+          "published": "2026-12-26T12:00:00.000Z"
+        },
+        {
+          "title": "Show HN: Touch screens for Home Assistant – esphome &#x2F; lvgl",
+          "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T10:26:18.000Z"
+        },
+        {
+          "title": "Glibc cbrt is not monotonic",
+          "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T08:55:13.000Z"
+        },
+        {
+          "title": "Happy Eyeballs v3 in Firefox",
+          "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T06:49:32.000Z"
+        },
+        {
+          "title": "Bookworm is a 3D PDF reader",
+          "link": "https://github.com/resarytrew/bookworm",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T06:32:15.000Z"
+        },
+        {
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T06:21:09.000Z"
         },
         {
           "title": "Thin NbP wires outperform copper in computer chips",
@@ -232,22 +352,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-26T00:39:14.000Z"
-        },
-        {
-          "title": "Dolphin Progress Release 2612",
-          "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T00:37:41.000Z"
-        },
-        {
-          "title": "Evil Attractor States in LLMs",
-          "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T23:17:07.000Z"
         },
         {
           "title": "150 Years of the Telephone",
@@ -266,28 +370,12 @@
           "published": "2026-12-25T21:29:57.000Z"
         },
         {
-          "title": "Daedlock&#x2F;hyperbox: Hyper fast email client. Linux, macOS and Windows",
-          "link": "https://github.com/daedlock/hyperbox",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T20:26:59.000Z"
-        },
-        {
           "title": "I Built a Ruby Compiler",
           "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-25T20:05:39.000Z"
-        },
-        {
-          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T19:58:31.000Z"
         },
         {
           "title": "Ask HN: What fiction books have you been reading in 2026?",
@@ -298,100 +386,12 @@
           "published": "2026-12-25T19:53:20.000Z"
         },
         {
-          "title": "Hy4.1 Flash",
-          "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T19:50:33.000Z"
-        },
-        {
           "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
           "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-25T18:32:19.000Z"
-        },
-        {
-          "title": "Challenging projects every programmer should try (2019)",
-          "link": "https://austinhenley.com/blog/challengingprojects.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T18:26:27.000Z"
-        },
-        {
-          "title": "Freenet 1.0",
-          "link": "https://freenet.org/about/news/freenet-1-0/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T18:01:56.000Z"
-        },
-        {
-          "title": "World's largest telescope dome perform its first half-turn",
-          "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T17:57:49.000Z"
-        },
-        {
-          "title": "Leonard Bernstein – What is a Melody? [video]",
-          "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T17:44:51.000Z"
-        },
-        {
-          "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-          "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T17:35:19.000Z"
-        },
-        {
-          "title": "Inference Cooperative",
-          "link": "https://docs.inference.coop/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T15:49:54.000Z"
-        },
-        {
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "link": "https://news.ycombinator.com/item?id=51050528",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T15:34:21.000Z"
-        },
-        {
-          "title": "Found a backdoor on my NixOS laptop",
-          "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T14:59:10.000Z"
-        },
-        {
-          "title": "Post-Millennium Problem 1",
-          "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T14:11:51.000Z"
-        },
-        {
-          "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-          "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T14:05:26.000Z"
         }
       ]
     },
