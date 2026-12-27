@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-27T09:05:52.654Z",
+  "updated": "2026-12-27T16:25:24.792Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+          "published": "2026-12-27T14:00:47.000Z"
+        },
         {
           "title": "The woman who went from bankruptcy to helping others with money woes",
           "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
@@ -187,14 +195,6 @@
           "category": "markets",
           "snippet": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
           "published": "2026-12-22T15:02:11.000Z"
-        },
-        {
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-          "published": "2026-12-22T14:38:28.000Z"
         }
       ]
     },
@@ -202,20 +202,116 @@
       "label": "Tech Developments",
       "items": [
         {
+          "title": "Model_Citizens: 40th Chaos Communication Congress",
+          "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T15:05:27.000Z"
+        },
+        {
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T15:01:07.000Z"
+        },
+        {
+          "title": "Rust's LLM policy doesn't work",
+          "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T14:29:52.000Z"
+        },
+        {
+          "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+          "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest…",
+          "published": "2026-12-27T14:00:00.000Z"
+        },
+        {
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+          "link": "https://tinyapps.org/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T13:45:12.000Z"
+        },
+        {
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T13:29:24.000Z"
+        },
+        {
+          "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+          "link": "https://news.ycombinator.com/item?id=51073273",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T12:48:39.000Z"
+        },
+        {
+          "title": "How China’s EVs became an existential threat to the US",
+          "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for…",
+          "published": "2026-12-27T12:00:00.000Z"
+        },
+        {
+          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "link": "https://eprint.iacr.org/2026/3595",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T11:10:56.000Z"
+        },
+        {
+          "title": "He was one of the World's most wanted men. So he bought a west African country",
+          "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T10:48:46.000Z"
+        },
+        {
+          "title": "Asahi Linux Progress Linux 7.4",
+          "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T10:13:54.000Z"
+        },
+        {
+          "title": "Full Birch and Swinnerton-Dyer Conjecture",
+          "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T10:10:21.000Z"
+        },
+        {
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "link": "https://www.nippon.com/en/articles/-/58275",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T09:16:39.000Z"
+        },
+        {
           "title": "Dav1d 1.6.0 Concorde",
           "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-27T06:48:48.000Z"
-        },
-        {
-          "title": "Stryker – What is mutation testing?",
-          "link": "https://stryker-mutator.io/docs/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-27T06:47:44.000Z"
         },
         {
           "title": "Intel GPU D270: Software Ready for Evolving AI Models",
@@ -234,22 +330,6 @@
           "published": "2026-12-27T04:36:46.000Z"
         },
         {
-          "title": "OSAI Defense",
-          "link": "https://osaidefense.org/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-27T04:16:32.000Z"
-        },
-        {
-          "title": "Parrot – Find tests that pass without testing anything",
-          "link": "https://github.com/ghassan-gaidi/parrot",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-27T04:11:48.000Z"
-        },
-        {
           "title": "Dither is a programming language for creative coding",
           "link": "https://dither-lang.netlify.app/",
           "source": "Hacker News",
@@ -266,52 +346,12 @@
           "published": "2026-12-27T03:47:52.000Z"
         },
         {
-          "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-          "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-27T02:28:47.000Z"
-        },
-        {
-          "title": "The Art of the Holzhausen",
-          "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T23:19:56.000Z"
-        },
-        {
-          "title": "State of Obsidian 2026",
-          "link": "https://obsidian.md/2026/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T21:54:54.000Z"
-        },
-        {
-          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-          "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T21:18:28.000Z"
-        },
-        {
           "title": "UK Pirate Radio – Archive of British pirate radio stations",
           "link": "https://ukpirateradio.co.uk/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-26T20:44:20.000Z"
-        },
-        {
-          "title": "C&#x2F;C++: Faster Than Light Compiler",
-          "link": "https://rysana.com/ftlc",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T20:23:20.000Z"
         },
         {
           "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
@@ -322,12 +362,12 @@
           "published": "2026-12-26T20:01:22.000Z"
         },
         {
-          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-          "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "title": "Neural nets, fluids and splats on a 1988 console [video]",
+          "link": "https://twitter.com/gandamu_ml/status/2136341459129565560",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-26T17:35:31.000Z"
+          "published": "2026-12-26T16:54:35.000Z"
         },
         {
           "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -336,22 +376,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-26T16:19:19.000Z"
-        },
-        {
-          "title": "How BART (Balanced Routing Tables) works",
-          "link": "https://gaissmai.github.io/bart/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T16:00:24.000Z"
-        },
-        {
-          "title": "The bitter lesson of biology: Compute doesn’t always win",
-          "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T14:51:39.000Z"
         },
         {
           "title": "One company says Congress just gave it a green light for deep-sea mining",
@@ -368,30 +392,6 @@
           "category": "tech",
           "snippet": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.…",
           "published": "2026-12-26T12:00:00.000Z"
-        },
-        {
-          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-          "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T06:07:48.000Z"
-        },
-        {
-          "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-          "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T00:31:37.000Z"
-        },
-        {
-          "title": "Roughly Here: Finds where you are from network delay alone",
-          "link": "https://roughlyhere.com/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-25T20:55:43.000Z"
         }
       ]
     },
