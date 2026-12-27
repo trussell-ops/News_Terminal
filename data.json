@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:25:24.792Z",
+  "updated": "2026-12-27T20:50:47.445Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
@@ -10,7 +10,23 @@
           "source": "BBC Business",
           "category": "markets",
           "snippet": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-          "published": "2026-12-27T14:00:47.000Z"
+          "published": "2026-12-27T19:16:26.000Z"
+        },
+        {
+          "title": "Historic Paris BHV department store closes after 170 years",
+          "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+          "published": "2026-12-27T16:09:39.000Z"
+        },
+        {
+          "title": "Record rush to court before no-fault evictions ended",
+          "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+          "published": "2026-12-27T08:03:38.000Z"
         },
         {
           "title": "The woman who went from bankruptcy to helping others with money woes",
@@ -179,28 +195,76 @@
           "category": "markets",
           "snippet": "When most things are getting more expensive, televisions have become better value. Why is that?",
           "published": "2026-12-23T00:01:37.000Z"
-        },
-        {
-          "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-          "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-          "source": "CNBC Business",
-          "category": "markets",
-          "snippet": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
-          "published": "2026-12-22T21:19:22.000Z"
-        },
-        {
-          "title": "Festive 1p supermarket veg sale causes farmer fury",
-          "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-          "published": "2026-12-22T15:02:11.000Z"
         }
       ]
     },
     "tech": {
       "label": "Tech Developments",
       "items": [
+        {
+          "title": "You Had No Taste Before AI",
+          "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T19:57:12.000Z"
+        },
+        {
+          "title": "The anime girl blocking bots from websites",
+          "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T19:34:00.000Z"
+        },
+        {
+          "title": "AI debt insurance cost surges to record level",
+          "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T19:28:49.000Z"
+        },
+        {
+          "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+          "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T19:02:55.000Z"
+        },
+        {
+          "title": "New stool test detects 90% of colorectal cancer cases",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T18:46:34.000Z"
+        },
+        {
+          "title": "Windows 3.1 source code leaked",
+          "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T16:58:30.000Z"
+        },
+        {
+          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "link": "http://chunkofcoal.com/posts/gpu-json/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T16:51:00.000Z"
+        },
+        {
+          "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+          "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T16:16:26.000Z"
+        },
         {
           "title": "Model_Citizens: 40th Chaos Communication Congress",
           "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
@@ -210,20 +274,20 @@
           "published": "2026-12-27T15:05:27.000Z"
         },
         {
+          "title": "Pulling Up the Ladder, Locking Down the Future",
+          "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-27T15:02:38.000Z"
+        },
+        {
           "title": "Dedicated Cryptanalysis Safeguards for Gemini",
           "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-27T15:01:07.000Z"
-        },
-        {
-          "title": "Rust's LLM policy doesn't work",
-          "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-27T14:29:52.000Z"
         },
         {
           "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
@@ -266,7 +330,7 @@
           "published": "2026-12-27T12:00:00.000Z"
         },
         {
-          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "title": "New Collision Attacks on SHA-512",
           "link": "https://eprint.iacr.org/2026/3595",
           "source": "Hacker News",
           "category": "tech",
@@ -274,8 +338,8 @@
           "published": "2026-12-27T11:10:56.000Z"
         },
         {
-          "title": "He was one of the World's most wanted men. So he bought a west African country",
-          "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+          "title": "He was one of the world’s most wanted men, so he bought a west African country",
+          "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
@@ -314,22 +378,6 @@
           "published": "2026-12-27T06:48:48.000Z"
         },
         {
-          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-27T04:46:00.000Z"
-        },
-        {
-          "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-          "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-27T04:36:46.000Z"
-        },
-        {
           "title": "Dither is a programming language for creative coding",
           "link": "https://dither-lang.netlify.app/",
           "source": "Hacker News",
@@ -344,54 +392,6 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-27T03:47:52.000Z"
-        },
-        {
-          "title": "UK Pirate Radio – Archive of British pirate radio stations",
-          "link": "https://ukpirateradio.co.uk/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T20:44:20.000Z"
-        },
-        {
-          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-          "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T20:01:22.000Z"
-        },
-        {
-          "title": "Neural nets, fluids and splats on a 1988 console [video]",
-          "link": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T16:54:35.000Z"
-        },
-        {
-          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-26T16:19:19.000Z"
-        },
-        {
-          "title": "One company says Congress just gave it a green light for deep-sea mining",
-          "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump…",
-          "published": "2026-12-26T13:00:00.000Z"
-        },
-        {
-          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-          "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.…",
-          "published": "2026-12-26T12:00:00.000Z"
         }
       ]
     },
