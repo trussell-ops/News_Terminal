@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-27T20:50:47.445Z",
+  "updated": "2026-12-28T00:25:49.127Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+          "published": "2026-12-27T22:57:46.000Z"
+        },
         {
           "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
           "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
@@ -187,14 +195,6 @@
           "category": "markets",
           "snippet": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
           "published": "2026-12-23T03:03:02.000Z"
-        },
-        {
-          "title": "Why TV prices are beating inflation",
-          "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "When most things are getting more expensive, televisions have become better value. Why is that?",
-          "published": "2026-12-23T00:01:37.000Z"
         }
       ]
     },
@@ -202,20 +202,20 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "You Had No Taste Before AI",
-          "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+          "title": "Everything Wrong With Anubis('s default configuration)",
+          "link": "https://hackerdude.tech/vault/Anubis/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-27T19:57:12.000Z"
+          "published": "2026-12-27T21:31:43.000Z"
         },
         {
-          "title": "The anime girl blocking bots from websites",
-          "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+          "title": "US AI Compute to More Than Quintuple by 2028",
+          "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-27T19:34:00.000Z"
+          "published": "2026-12-27T21:24:28.000Z"
         },
         {
           "title": "AI debt insurance cost surges to record level",
@@ -282,14 +282,6 @@
           "published": "2026-12-27T15:02:38.000Z"
         },
         {
-          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-27T15:01:07.000Z"
-        },
-        {
           "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
           "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
           "source": "The Verge",
@@ -354,14 +346,6 @@
           "published": "2026-12-27T10:13:54.000Z"
         },
         {
-          "title": "Full Birch and Swinnerton-Dyer Conjecture",
-          "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-27T10:10:21.000Z"
-        },
-        {
           "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "link": "https://www.nippon.com/en/articles/-/58275",
           "source": "Hacker News",
@@ -392,12 +376,36 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-27T03:47:52.000Z"
+        },
+        {
+          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+          "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-26T20:01:22.000Z"
+        },
+        {
+          "title": "One company says Congress just gave it a green light for deep-sea mining",
+          "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump…",
+          "published": "2026-12-26T13:00:00.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Rewarding Bad Behavior See Generally",
+          "link": "https://abovethelaw.com/2026/12/rewarding-bad-behavior-see-generally/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Contempt Pay: Acting Deputy Attorney General Trent McCotter announces bonuses for DOJ lawyers whose actions get them chewed out by judges. Blanche-Balled: Attorney General Todd Blanche drops his bid to join Washington's Metropolitan Club…",
+          "published": "2026-12-27T23:00:43.000Z"
+        },
         {
           "title": "Deck The Halls With Stacks Of Money See Also",
           "link": "https://abovethelaw.com/2026/12/deck-the-halls-with-stacks-of-money-see-also/",
@@ -581,14 +589,6 @@
           "category": "legal",
           "snippet": "Two record-breaking rounds of promotions in a single year? That's quite a growth spurt. The post Sidley Just Announced Its Largest Partnership Class Ever Following The Adoption Of Its Nonequity Tier appeared first on Above the Law .",
           "published": "2026-12-23T15:44:00.000Z"
-        },
-        {
-          "title": "Machines versus humans in forecasting the Supreme Court",
-          "link": "https://www.scotusblog.com/2026/12/machines-versus-humans-in-forecasting-the-supreme-court/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "In collaboration with SCOTUSblog, we at Good Judgment have been giving readers a way to formally prognosticate how the Supreme Court will decide the most important cases of the term. As an additional twist, we will also compare how well…",
-          "published": "2026-12-23T15:30:00.000Z"
         }
       ]
     }
