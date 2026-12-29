@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-29T01:32:54.892Z",
+  "updated": "2026-12-29T08:56:46.870Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Man who sofa surfed for two years calls for housing action",
+          "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+          "published": "2026-12-29T07:10:17.000Z"
+        },
+        {
+          "title": "Cost of living increases raise debt concerns",
+          "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+          "published": "2026-12-29T06:28:44.000Z"
+        },
         {
           "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
           "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
@@ -109,28 +125,12 @@
           "published": "2026-12-26T09:50:53.000Z"
         },
         {
-          "title": "Are influencers changing the way we see car boot sales?",
-          "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
-          "published": "2026-12-26T07:11:56.000Z"
-        },
-        {
           "title": "China warns of global economic chaos over US chip law",
           "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
           "category": "markets",
           "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
           "published": "2026-12-25T14:01:20.000Z"
-        },
-        {
-          "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-          "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-          "published": "2026-12-25T08:19:46.000Z"
         },
         {
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -202,12 +202,84 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "Springer Nature websites offline for days after cyberattack",
-          "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+          "title": "Building a joyful and extensive font-testing machine",
+          "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-29T01:05:50.000Z"
+          "published": "2026-12-29T07:39:35.000Z"
+        },
+        {
+          "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+          "link": "https://news.ycombinator.com/item?id=51100230",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T07:17:37.000Z"
+        },
+        {
+          "title": "rm -rf &#x2F;usr (2011)",
+          "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T05:28:12.000Z"
+        },
+        {
+          "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+          "link": "https://github.com/JacksonDam/32Silicon",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T05:21:30.000Z"
+        },
+        {
+          "title": "Every \"rogue AI\" incident was prompted to go rogue",
+          "link": "https://emeraldbook.org/news/dec-2526-2/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T04:13:21.000Z"
+        },
+        {
+          "title": "Gratitude in the Time of Private Equity",
+          "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T03:48:08.000Z"
+        },
+        {
+          "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+          "link": "https://facebookresearch.github.io/DeFormer/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T02:34:20.000Z"
+        },
+        {
+          "title": "OpenRouter for Uncensored Models",
+          "link": "https://openuncensored.com",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T01:30:04.000Z"
+        },
+        {
+          "title": "Removing a fraud prevention test from Claude",
+          "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T01:18:53.000Z"
+        },
+        {
+          "title": "Humane",
+          "link": "https://www.yanirnulman.com/humane",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T01:13:50.000Z"
         },
         {
           "title": "Inference Cooperative",
@@ -226,36 +298,12 @@
           "published": "2026-12-28T23:09:32.000Z"
         },
         {
-          "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-          "link": "https://www.petervijeh.com/projects/cuba-strike",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-28T22:35:04.000Z"
-        },
-        {
-          "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-          "link": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-28T22:25:55.000Z"
-        },
-        {
           "title": "The recovery of the Morris Worm's original source code, after 38 years",
           "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-28T22:13:22.000Z"
-        },
-        {
-          "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
-          "link": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-28T22:04:21.000Z"
         },
         {
           "title": "Show HN: Stem Fission, a new music source separation model",
@@ -274,36 +322,12 @@
           "published": "2026-12-28T21:06:04.000Z"
         },
         {
-          "title": "Fraude – Anthropic Wall of Shame",
-          "link": "https://edison-land.github.io/fraude/?lang=en",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-28T20:39:57.000Z"
-        },
-        {
-          "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-          "link": "https://lamaterial.com/p/x2-six-flags-investigation",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-28T20:39:24.000Z"
-        },
-        {
-          "title": "Check if Claude's trojan ran on your device",
+          "title": "Check if Claude Desktop's hidden device check ran on your computer",
           "link": "https://github.com/LayoutXML/Umber-Finch-check",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-28T20:36:56.000Z"
-        },
-        {
-          "title": "Beyond the Git bottleneck: scaling Git on any server",
-          "link": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-28T20:36:38.000Z"
         },
         {
           "title": "Time to DeClaude",
@@ -314,14 +338,6 @@
           "published": "2026-12-28T20:36:07.000Z"
         },
         {
-          "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-          "link": "https://yacht-simulator.up.railway.app",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-28T20:35:37.000Z"
-        },
-        {
           "title": "Linux man-pages are no longer maintained due to lack of funding",
           "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
           "source": "Hacker News",
@@ -330,28 +346,12 @@
           "published": "2026-12-28T20:16:25.000Z"
         },
         {
-          "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-          "link": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-28T20:15:36.000Z"
-        },
-        {
           "title": "The Mind of a DeepSeek Engineer",
           "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-28T19:51:59.000Z"
-        },
-        {
-          "title": "Old cRPGs on a Cheap Plastic Handheld",
-          "link": "https://max.engineer/miyoo-flip-crpgs",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-28T19:48:43.000Z"
         },
         {
           "title": "What will enter the public domain in 2027?",
