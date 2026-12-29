@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:55:00.880Z",
+  "updated": "2026-12-29T22:31:25.371Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
@@ -202,7 +202,127 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "Building language models from scratch [video]",
+          "title": "String operations are evil, pick a better data structure instead",
+          "link": "https://boppreh.com/strings",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T21:29:12.000Z"
+        },
+        {
+          "title": "Ask HN: Best short but information dense books?",
+          "link": "https://news.ycombinator.com/item?id=51109767",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T20:50:58.000Z"
+        },
+        {
+          "title": "Politics overrules personal experience: partisanship and antidepressants",
+          "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+          "published": "2026-12-29T20:41:40.000Z"
+        },
+        {
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T20:17:47.000Z"
+        },
+        {
+          "title": "How Postgres Gets Developed",
+          "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T20:16:18.000Z"
+        },
+        {
+          "title": "5.4M Solar Panels",
+          "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T20:13:52.000Z"
+        },
+        {
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T20:01:30.000Z"
+        },
+        {
+          "title": "We have forgotten that privacy is a means, not a goal [video]",
+          "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T19:14:09.000Z"
+        },
+        {
+          "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+          "link": "https://pentester.ca/blog/troomi",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T19:11:52.000Z"
+        },
+        {
+          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+          "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+          "published": "2026-12-29T18:10:01.000Z"
+        },
+        {
+          "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+          "link": "https://github.com/kpdyer/dualcoll",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T17:38:47.000Z"
+        },
+        {
+          "title": "Google pranksters trick tourists into visiting 'puddle' in Manchester",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T17:35:56.000Z"
+        },
+        {
+          "title": "TexFont: A font that typesets LaTeX",
+          "link": "https://theblazehen.github.io/texfont/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T17:13:12.000Z"
+        },
+        {
+          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T17:06:32.000Z"
+        },
+        {
+          "title": "Europe's Electricity, Live",
+          "link": "https://380kv.eu/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T16:56:17.000Z"
+        },
+        {
+          "title": "Small, quirky, needy: building language models from scratch [video]",
           "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
           "source": "Hacker News",
           "category": "tech",
@@ -234,36 +354,20 @@
           "published": "2026-12-29T15:45:09.000Z"
         },
         {
-          "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
-          "link": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
+          "title": "The next wave of software innovation will come from removing layers",
+          "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-29T15:23:27.000Z"
+          "published": "2026-12-29T15:33:56.000Z"
         },
         {
-          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-          "link": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+          "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+          "link": "https://john-leitch.github.io/win31.html",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-29T15:20:13.000Z"
-        },
-        {
-          "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T15:18:47.000Z"
-        },
-        {
-          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-          "link": "https://kantiai.com/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T14:34:56.000Z"
+          "published": "2026-12-29T15:16:26.000Z"
         },
         {
           "title": "1700 rave tapes uploaded to the Internet Archive",
@@ -274,23 +378,7 @@
           "published": "2026-12-29T14:34:50.000Z"
         },
         {
-          "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-          "link": "https://news.ycombinator.com/item?id=51104172",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T14:28:09.000Z"
-        },
-        {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T14:26:54.000Z"
-        },
-        {
-          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title": "Unauthorized exfiltration from a testing environment",
           "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
           "source": "Hacker News",
           "category": "tech",
@@ -298,106 +386,66 @@
           "published": "2026-12-29T14:16:35.000Z"
         },
         {
-          "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-          "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't…",
-          "published": "2026-12-29T14:00:00.000Z"
-        },
-        {
-          "title": "A new app tries to redefine your relationship with phone calls",
-          "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time…",
-          "published": "2026-12-29T14:00:00.000Z"
-        },
-        {
-          "title": "PlayStation has been training AI on your personal data for months",
-          "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to…",
-          "published": "2026-12-29T13:57:14.000Z"
-        },
-        {
-          "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-          "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-          "published": "2026-12-29T13:00:18.000Z"
-        },
-        {
-          "title": "Claude’s office suite is a logical step toward workplace slopification",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something…",
-          "published": "2026-12-29T13:00:00.000Z"
-        },
-        {
-          "title": "A guide to Congress’ big plans for Big Tech",
-          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and…",
-          "published": "2026-12-29T13:00:00.000Z"
-        },
-        {
-          "title": "Film Technica: Our top picks for the best films of 2026",
-          "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-          "published": "2026-12-29T12:00:15.000Z"
-        },
-        {
-          "title": "The movies we couldn’t stop talking about in 2026",
-          "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but,…",
-          "published": "2026-12-29T12:00:00.000Z"
-        },
-        {
-          "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-          "link": "https://github.com/constantterm/gln",
+          "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+          "link": "https://foxmot.com/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
-          "published": "2026-12-29T11:58:22.000Z"
-        },
-        {
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T11:37:46.000Z"
-        },
-        {
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T11:12:53.000Z"
-        },
-        {
-          "title": "Times the US military tried to shoot down the planet Venus",
-          "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T10:54:19.000Z"
+          "published": "2026-12-29T14:11:20.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Ham On Wry And Other Inedible Morsels",
+          "link": "https://abovethelaw.com/2026/12/ham-on-wry-and-other-inedible-morsels-2/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Yes, it has been quite a year. The post Ham On Wry And Other Inedible Morsels appeared first on Above the Law .",
+          "published": "2026-12-29T22:05:00.000Z"
+        },
+        {
+          "title": "Why 2026 Was The Most Disruptive Year Ever In Legal Tech",
+          "link": "https://www.lawnext.com/2026/12/why-2026-was-the-most-disruptive-year-ever-in-legal-tech.html",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The bulk of that change came in just the last six months, raising the question: What will the next six months bring? The post Why 2026 Was The Most Disruptive Year Ever In Legal Tech appeared first on Above the Law .",
+          "published": "2026-12-29T21:04:00.000Z"
+        },
+        {
+          "title": "How Lawyers Can Protect And Grow Their Referral Network: The A-B-C Loyalty Plan",
+          "link": "https://abovethelaw.com/2026/12/how-lawyers-can-protect-and-grow-their-referral-network-the-a-b-c-loyalty-plan/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Discover a proven legal business development strategy to strengthen referral relationships, build loyalty, and grow your book of business. The post How Lawyers Can Protect And Grow Their Referral Network: The A-B-C Loyalty Plan appeared…",
+          "published": "2026-12-29T20:03:00.000Z"
+        },
+        {
+          "title": "AI Omissions: Something Just Doesn’t Look Right",
+          "link": "https://abovethelaw.com/2026/12/ai-omissions-something-just-doesnt-look-right/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "How do you verify something you don't know exists? The post AI Omissions: Something Just Doesn’t Look Right appeared first on Above the Law .",
+          "published": "2026-12-29T19:02:00.000Z"
+        },
+        {
+          "title": "Third Time’s The Charm? Trump’s Military Strikes Spark Calls For Yet Another Impeachment",
+          "link": "https://abovethelaw.com/2026/12/third-times-the-charm-trumps-military-strikes-spark-calls-for-yet-another-impeachment/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "The new year could bring a familiar legal and political battle for the president. The post Third Time’s The Charm? Trump’s Military Strikes Spark Calls For Yet Another Impeachment appeared first on Above the Law .",
+          "published": "2026-12-29T18:01:00.000Z"
+        },
+        {
+          "title": "Above The Law’s 2026 Lawyer Of The Year Contest: The Finalists!",
+          "link": "https://abovethelaw.com/2026/12/above-the-laws-2026-lawyer-of-the-year-contest-the-finalists/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "From distinguished to despicable, who should be Above the Law’s Lawyer of the Year for 2026? The post Above The Law’s 2026 Lawyer Of The Year Contest: The Finalists! appeared first on Above the Law .",
+          "published": "2026-12-29T17:02:00.000Z"
+        },
         {
           "title": "Last Chance: Vote For The ATL Holiday Card Contest Finalists! (2026)",
           "link": "https://abovethelaw.com/2026/12/atl-holiday-card-contest-the-finalists-2026/",
@@ -541,54 +589,6 @@
           "category": "legal",
           "snippet": "As another year comes to a close, not all the news has been bad. For one, reports that separation of powers has become a thing of the past, if not exaggerated, appear at least to be premature. Chastened by the midterms, Congress has at…",
           "published": "2026-12-28T15:00:00.000Z"
-        },
-        {
-          "title": "Trust in numbers (and in the Supreme Court)",
-          "link": "https://www.scotusblog.com/2026/12/trust-in-numbers-and-in-the-supreme-court/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "The Roberts court is without precedent in at least one way: it is the most unpopular Supreme Court on record. Only a third of Americans approve of its work, the lowest share Gallup has ever measured. Driving this discontent, in large…",
-          "published": "2026-12-28T14:30:00.000Z"
-        },
-        {
-          "title": "Morning Docket: 12.28.26",
-          "link": "https://abovethelaw.com/2026/12/morning-docket-12-28-26/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "* The United States bombed Cuba this morning, without Congressional authorization. [ New York Times ] * The Department of Justice would really love it if the latest lawsuit about Donald Trump's pet projects were *not* in front of Judge…",
-          "published": "2026-12-28T14:07:58.000Z"
-        },
-        {
-          "title": "Top Democrats talk Supreme Court reform",
-          "link": "https://www.scotusblog.com/2026/12/top-democrats-talk-supreme-court-reform/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Plus, how President Trump has reshaped the judiciary.",
-          "published": "2026-12-28T14:00:00.000Z"
-        },
-        {
-          "title": "Rewarding Bad Behavior See Generally",
-          "link": "https://abovethelaw.com/2026/12/rewarding-bad-behavior-see-generally/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Contempt Pay: Acting Deputy Attorney General Trent McCotter announces bonuses for DOJ lawyers whose actions get them chewed out by judges. Blanche-Balled: Attorney General Todd Blanche drops his bid to join Washington's Metropolitan Club…",
-          "published": "2026-12-27T23:00:43.000Z"
-        },
-        {
-          "title": "Deck The Halls With Stacks Of Money See Also",
-          "link": "https://abovethelaw.com/2026/12/deck-the-halls-with-stacks-of-money-see-also/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Counting Cash On Christmas : Check out which firms have been naughty or nice when it comes to salary and bonus news. Bonuses In April? Associates aren’t exactly thrilled by Holland Knight’s holiday compensation update. Wishing You A Happy…",
-          "published": "2026-12-24T21:44:00.000Z"
-        },
-        {
-          "title": "The One About Prompt Portability When Lawyers Depart A Firm",
-          "link": "https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure. The post The One About Prompt Portability When Lawyers Depart A Firm appeared first on Above the Law .",
-          "published": "2026-12-24T21:04:00.000Z"
         }
       ]
     }
