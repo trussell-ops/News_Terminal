@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-29T22:31:25.371Z",
+  "updated": "2026-12-30T03:09:37.832Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "published": "2026-12-30T03:05:57.000Z"
+        },
+        {
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+          "published": "2026-12-30T01:40:10.000Z"
+        },
         {
           "title": "Discount retailer Poundstretcher on brink of administration",
           "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
@@ -179,22 +195,6 @@
           "category": "markets",
           "snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
           "published": "2026-12-24T14:25:11.000Z"
-        },
-        {
-          "title": "Giant airship company goes into administration",
-          "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The company says it has been unable to secure the necessary funding to take it into production.",
-          "published": "2026-12-24T13:34:28.000Z"
-        },
-        {
-          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-          "published": "2026-12-24T03:20:17.000Z"
         }
       ]
     },
@@ -202,7 +202,71 @@
       "label": "Tech Developments",
       "items": [
         {
-          "title": "String operations are evil, pick a better data structure instead",
+          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T02:47:06.000Z"
+        },
+        {
+          "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+          "link": "https://github.com/Kaiyao-Ge/vg-api",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T02:00:08.000Z"
+        },
+        {
+          "title": "ChatGPT is not your friend",
+          "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T01:09:28.000Z"
+        },
+        {
+          "title": "Oooops they did it again",
+          "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T00:04:58.000Z"
+        },
+        {
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T23:33:38.000Z"
+        },
+        {
+          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+          "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for…",
+          "published": "2026-12-29T23:24:45.000Z"
+        },
+        {
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York…",
+          "published": "2026-12-29T22:44:41.000Z"
+        },
+        {
+          "title": "Why is everyone making the same game?",
+          "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-29T22:09:08.000Z"
+        },
+        {
+          "title": "String operations are evil",
           "link": "https://boppreh.com/strings",
           "source": "Hacker News",
           "category": "tech",
@@ -234,14 +298,6 @@
           "published": "2026-12-29T20:17:47.000Z"
         },
         {
-          "title": "How Postgres Gets Developed",
-          "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T20:16:18.000Z"
-        },
-        {
           "title": "5.4M Solar Panels",
           "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
           "source": "Hacker News",
@@ -266,7 +322,7 @@
           "published": "2026-12-29T19:14:09.000Z"
         },
         {
-          "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+          "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
           "link": "https://pentester.ca/blog/troomi",
           "source": "Hacker News",
           "category": "tech",
@@ -280,22 +336,6 @@
           "category": "tech",
           "snippet": "Five out of six times, the egg (including the yolk) was still intact after impact.",
           "published": "2026-12-29T18:10:01.000Z"
-        },
-        {
-          "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-          "link": "https://github.com/kpdyer/dualcoll",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T17:38:47.000Z"
-        },
-        {
-          "title": "Google pranksters trick tourists into visiting 'puddle' in Manchester",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T17:35:56.000Z"
         },
         {
           "title": "TexFont: A font that typesets LaTeX",
@@ -352,116 +392,12 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-29T15:45:09.000Z"
-        },
-        {
-          "title": "The next wave of software innovation will come from removing layers",
-          "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T15:33:56.000Z"
-        },
-        {
-          "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-          "link": "https://john-leitch.github.io/win31.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T15:16:26.000Z"
-        },
-        {
-          "title": "1700 rave tapes uploaded to the Internet Archive",
-          "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T14:34:50.000Z"
-        },
-        {
-          "title": "Unauthorized exfiltration from a testing environment",
-          "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T14:16:35.000Z"
-        },
-        {
-          "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-          "link": "https://foxmot.com/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T14:11:20.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
-        {
-          "title": "Ham On Wry And Other Inedible Morsels",
-          "link": "https://abovethelaw.com/2026/12/ham-on-wry-and-other-inedible-morsels-2/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Yes, it has been quite a year. The post Ham On Wry And Other Inedible Morsels appeared first on Above the Law .",
-          "published": "2026-12-29T22:05:00.000Z"
-        },
-        {
-          "title": "Why 2026 Was The Most Disruptive Year Ever In Legal Tech",
-          "link": "https://www.lawnext.com/2026/12/why-2026-was-the-most-disruptive-year-ever-in-legal-tech.html",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The bulk of that change came in just the last six months, raising the question: What will the next six months bring? The post Why 2026 Was The Most Disruptive Year Ever In Legal Tech appeared first on Above the Law .",
-          "published": "2026-12-29T21:04:00.000Z"
-        },
-        {
-          "title": "How Lawyers Can Protect And Grow Their Referral Network: The A-B-C Loyalty Plan",
-          "link": "https://abovethelaw.com/2026/12/how-lawyers-can-protect-and-grow-their-referral-network-the-a-b-c-loyalty-plan/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Discover a proven legal business development strategy to strengthen referral relationships, build loyalty, and grow your book of business. The post How Lawyers Can Protect And Grow Their Referral Network: The A-B-C Loyalty Plan appeared…",
-          "published": "2026-12-29T20:03:00.000Z"
-        },
-        {
-          "title": "AI Omissions: Something Just Doesn’t Look Right",
-          "link": "https://abovethelaw.com/2026/12/ai-omissions-something-just-doesnt-look-right/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "How do you verify something you don't know exists? The post AI Omissions: Something Just Doesn’t Look Right appeared first on Above the Law .",
-          "published": "2026-12-29T19:02:00.000Z"
-        },
-        {
-          "title": "Third Time’s The Charm? Trump’s Military Strikes Spark Calls For Yet Another Impeachment",
-          "link": "https://abovethelaw.com/2026/12/third-times-the-charm-trumps-military-strikes-spark-calls-for-yet-another-impeachment/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The new year could bring a familiar legal and political battle for the president. The post Third Time’s The Charm? Trump’s Military Strikes Spark Calls For Yet Another Impeachment appeared first on Above the Law .",
-          "published": "2026-12-29T18:01:00.000Z"
-        },
-        {
-          "title": "Above The Law’s 2026 Lawyer Of The Year Contest: The Finalists!",
-          "link": "https://abovethelaw.com/2026/12/above-the-laws-2026-lawyer-of-the-year-contest-the-finalists/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "From distinguished to despicable, who should be Above the Law’s Lawyer of the Year for 2026? The post Above The Law’s 2026 Lawyer Of The Year Contest: The Finalists! appeared first on Above the Law .",
-          "published": "2026-12-29T17:02:00.000Z"
-        },
-        {
-          "title": "Last Chance: Vote For The ATL Holiday Card Contest Finalists! (2026)",
-          "link": "https://abovethelaw.com/2026/12/atl-holiday-card-contest-the-finalists-2026/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Voting ends on December 30, 2026, at 11:30 p.m. ET. The post Last Chance: Vote For The ATL Holiday Card Contest Finalists! (2026) appeared first on Above the Law .",
-          "published": "2026-12-29T16:01:00.000Z"
-        },
-        {
-          "title": "F-35 Fighters And Small Diameter Bombs: Here’s How The US Says It Struck A Weapons Facility In Cuba",
-          "link": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Havana and lawmakers in both parties questioned the administration’s justification for the strike and congressional oversight. The post F-35 Fighters And Small Diameter Bombs: Here’s How The US Says It Struck A Weapons Facility In Cuba…",
-          "published": "2026-12-29T15:06:00.000Z"
-        },
         {
           "title": "The Supreme Court and Indian country criminal jurisdiction: Part 1 of 3",
           "link": "https://www.scotusblog.com/2026/12/the-supreme-court-and-indian-country-criminal-jurisdiction-part-1-of-3/",
@@ -487,68 +423,12 @@
           "published": "2026-12-29T14:00:00.000Z"
         },
         {
-          "title": "Morning Docket: 12.29.26",
-          "link": "https://abovethelaw.com/2026/12/morning-docket-12-29-26/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "* Congressional leaders say Trump kept them in the dark ahead of the attack on Cuba. Congress is apparently learning about its own war powers through the news. [ Courthouse News Service ] * The ABA has temporarily been restored as a…",
-          "published": "2026-12-29T13:59:00.000Z"
-        },
-        {
-          "title": "Did Biglaw Ruin Your Christmas? See Also",
-          "link": "https://abovethelaw.com/2026/12/did-biglaw-ruin-your-christmas-see-also/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "All I Got For Christmas Was This Lousy Doc Review: Did work wreck your three-day weekend? Take our survey. Judge VanDyke Suggests A Workaround For A Court Order: It comes with a full-page sermon. Trump Skips The 'Ask Congress' Part Of…",
-          "published": "2026-12-28T23:10:00.000Z"
-        },
-        {
-          "title": "Even Republicans Have Some Pointed Questions About Cuba Attack",
-          "link": "https://abovethelaw.com/2026/12/even-republicans-have-some-pointed-questions-about-cuba-attack/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Questions? They have a few. The post Even Republicans Have Some Pointed Questions About Cuba Attack appeared first on Above the Law .",
-          "published": "2026-12-28T21:58:00.000Z"
-        },
-        {
-          "title": "Hans Gruber Has No Respect For A T14 Law Degree",
-          "link": "https://abovethelaw.com/2026/12/hans-gruber-has-no-respect-for-a-t14-law-degree/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The Christmas classic has a shout out to a top law school. The post Hans Gruber Has No Respect For A T14 Law Degree appeared first on Above the Law .",
-          "published": "2026-12-28T21:13:00.000Z"
-        },
-        {
-          "title": "Give Associates A Place In The AI Development Budget",
-          "link": "https://abovethelaw.com/2026/12/give-associates-a-place-in-the-ai-development-budget/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Agreeing with a confident system provides weak evidence of independent competence. The post Give Associates A Place In The AI Development Budget appeared first on Above the Law .",
-          "published": "2026-12-28T20:01:00.000Z"
-        },
-        {
-          "title": "How Long Is Your Biglaw Workday, Really?",
-          "link": "https://abovethelaw.com/2026/12/your-billable-hours-are-the-tip-of-the-iceberg-tell-us-about-the-rest/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Take ATL's 2026 Law Firm Workday Survey. It only takes a few minutes, which we realize is most of a billing increment. The post How Long Is Your Biglaw Workday, Really? appeared first on Above the Law .",
-          "published": "2026-12-28T19:16:00.000Z"
-        },
-        {
           "title": "February argument session will include major immigration dispute, case on race and school admissions",
           "link": "https://www.scotusblog.com/2026/12/february-argument-session-will-include-major-immigration-dispute-case-on-race-and-school-admissi/",
           "source": "SCOTUSblog",
           "category": "legal",
           "snippet": "The Supreme Court will kick off its February argument session with a major dispute over the Trump administration’s policy of detaining noncitizens apprehended within the United States without a hearing. The justices will hear oral…",
           "published": "2026-12-28T19:14:02.000Z"
-        },
-        {
-          "title": "Calling Mulligans From The Clubhouse",
-          "link": "https://abovethelaw.com/2026/12/calling-mulligans-from-the-clubhouse/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "A stable genius, indeed. The post Calling Mulligans From The Clubhouse appeared first on Above the Law .",
-          "published": "2026-12-28T18:33:00.000Z"
         },
         {
           "title": "Trump administration asks Supreme Court to intervene in homelessness funding dispute",
@@ -559,36 +439,156 @@
           "published": "2026-12-28T17:58:52.000Z"
         },
         {
-          "title": "Cabinet Secretary Doesn t Let A Little Thing Like A Court Order Stop Her From Religious Holiday Message",
-          "link": "https://abovethelaw.com/2026/12/cabinet-secretary-doesnt-let-a-little-thing-like-a-court-order-stop-her-from-religious-holiday-message/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "A Ninth Circuit judge had already functionally given her his blessing. The post Cabinet Secretary Doesn t Let A Little Thing Like A Court Order Stop Her From Religious Holiday Message appeared first on Above the Law .",
-          "published": "2026-12-28T17:20:00.000Z"
-        },
-        {
-          "title": "Did You Work On Christmas?",
-          "link": "https://abovethelaw.com/2026/12/did-you-work-on-christmas/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Tell us whether you had to work over the holiday. The post Did You Work On Christmas? appeared first on Above the Law .",
-          "published": "2026-12-28T16:11:00.000Z"
-        },
-        {
-          "title": "New Legislation Aims To Get Breakthrough Medtech To Patients Faster",
-          "link": "https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The House and Senate approved legislation earlier this week which would allow for faster Medicare coverage approval for new medical technologies, meaning that patients could benefit sooner. The post New Legislation Aims To Get…",
-          "published": "2026-12-28T15:03:00.000Z"
-        },
-        {
           "title": "The Supreme Court’s year of deferring dangerously",
           "link": "https://www.scotusblog.com/2026/12/the-supreme-courts-year-of-deferring-dangerously/",
           "source": "SCOTUSblog",
           "category": "legal",
           "snippet": "As another year comes to a close, not all the news has been bad. For one, reports that separation of powers has become a thing of the past, if not exaggerated, appear at least to be premature. Chastened by the midterms, Congress has at…",
           "published": "2026-12-28T15:00:00.000Z"
+        },
+        {
+          "title": "Trust in numbers (and in the Supreme Court)",
+          "link": "https://www.scotusblog.com/2026/12/trust-in-numbers-and-in-the-supreme-court/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "The Roberts court is without precedent in at least one way: it is the most unpopular Supreme Court on record. Only a third of Americans approve of its work, the lowest share Gallup has ever measured. Driving this discontent, in large…",
+          "published": "2026-12-28T14:30:00.000Z"
+        },
+        {
+          "title": "Top Democrats talk Supreme Court reform",
+          "link": "https://www.scotusblog.com/2026/12/top-democrats-talk-supreme-court-reform/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Plus, how President Trump has reshaped the judiciary.",
+          "published": "2026-12-28T14:00:00.000Z"
+        },
+        {
+          "title": "A history of the Supreme Court’s surprisingly controversial Christmas party",
+          "link": "https://www.scotusblog.com/2026/12/a-history-of-the-supreme-courts-surprisingly-controversial-christmas-party/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "The two-episode PBS documentary special, This Honorable Court , which aired in 1988, gives viewers an exclusive look inside the Supreme Court, ranging from interviews with all nine justices at the time to a peek inside the court’s…",
+          "published": "2026-12-24T14:30:00.000Z"
+        },
+        {
+          "title": "Heading into Christmas break",
+          "link": "https://www.scotusblog.com/2026/12/heading-into-christmas-break/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Plus, what the Democrats poised to lead Congress have said about court reform.",
+          "published": "2026-12-24T14:00:00.000Z"
+        },
+        {
+          "title": "Machines versus humans in forecasting the Supreme Court",
+          "link": "https://www.scotusblog.com/2026/12/machines-versus-humans-in-forecasting-the-supreme-court/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "In collaboration with SCOTUSblog, we at Good Judgment have been giving readers a way to formally prognosticate how the Supreme Court will decide the most important cases of the term. As an additional twist, we will also compare how well…",
+          "published": "2026-12-23T15:30:00.000Z"
+        },
+        {
+          "title": "The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts",
+          "link": "https://www.scotusblog.com/2026/12/the-dojs-investigation-into-the-dobbs-leak-and-the-inherent-powers-of-federal-courts/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "A front-page New York Times story this weekend by Michael Schmidt and Jodi Kantor exposed an unexpected, even unprecedented, separation-of-powers drama. It concerns a collision between the federal executive and the Supreme Court wielding…",
+          "published": "2026-12-23T15:00:00.000Z"
+        },
+        {
+          "title": "What the Democrats poised to lead Congress have said about court reform",
+          "link": "https://www.scotusblog.com/2026/12/what-the-democrats-poised-to-lead-congress-have-said-about-court-reform/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "In less than two weeks, the new Democrat-led Congress will be seated, which means Supreme Court reform will be in the spotlight – and likely remain there. Already, several top Democrats have expressed support for making changes, whether…",
+          "published": "2026-12-23T14:30:00.000Z"
+        },
+        {
+          "title": "Senator proposes new limits on Supreme Court service",
+          "link": "https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Plus, what explains the decrease in interim docket activity?",
+          "published": "2026-12-23T14:00:00.000Z"
+        },
+        {
+          "title": "When the Democrats refused to pack the court",
+          "link": "https://www.scotusblog.com/2026/12/when-the-democrats-refused-to-pack-the-court/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Court packing, unsurprisingly, is back in the news – and calls for it are likely to only increase in intensity. But Democrats currently advocating for such legislation would do well to heed the lesson of their New Deal predecessors, who…",
+          "published": "2026-12-22T15:30:00.000Z"
+        },
+        {
+          "title": "Should the Supreme Court be expanded?",
+          "link": "https://www.scotusblog.com/2026/12/should-the-supreme-court-be-expanded/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "I am frequently asked about my views concerning expanding the size of the Supreme Court. I find it a very difficult issue. If I were a member of Congress in two years and I had to vote, I think I would vote to do so. But I would caution…",
+          "published": "2026-12-22T15:00:00.000Z"
+        },
+        {
+          "title": "Why is the interim docket so (relatively) quiet?",
+          "link": "https://www.scotusblog.com/2026/12/why-is-the-interim-docket-so-relatively-quiet/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "As the Supreme Court approaches the final week of 2026, it has just one emergency application from the Trump administration on its docket : a request to overturn or pause a ruling by a federal court in California that maintains…",
+          "published": "2026-12-22T14:30:00.000Z"
+        },
+        {
+          "title": "The intensely competitive Supreme Court bar",
+          "link": "https://www.scotusblog.com/2026/12/the-intensely-competitive-supreme-court-bar/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Plus, Justice Kagan’s disinvitation from West Point.",
+          "published": "2026-12-22T14:00:00.000Z"
+        },
+        {
+          "title": "Should the court find a friend to defend a conviction?",
+          "link": "https://www.scotusblog.com/2026/12/should-the-court-find-a-friend-to-defend-a-conviction/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Two terms ago, the Supreme Court decided Glossip v. Oklahoma , granting a new trial to a man who had spent close to 30 years on Oklahoma’s death row. While the court’s decision to vacate a death sentence and conviction was extraordinary,…",
+          "published": "2026-12-21T15:00:00.000Z"
+        },
+        {
+          "title": "SCOTUS and the pyrrhic Christmas creche",
+          "link": "https://www.scotusblog.com/2026/12/scotus-and-the-pyrrhic-christmas-creche/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "The original war on Christmas was waged by Christians. In 1659, the Massachusetts Bay Colony passed a law imposing a five-shilling fine on anyone caught observing Christmas, whether by “forbearing of labour, feasting, or any other way.”…",
+          "published": "2026-12-21T14:30:00.000Z"
+        },
+        {
+          "title": "SCOTUS seeks to limit DOJ’s investigation into Dobbs leak",
+          "link": "https://www.scotusblog.com/2026/12/scotus-seeks-to-limit-dojs-investigation-into-dobbs-leak/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Plus, the court’s proposed rule changes.",
+          "published": "2026-12-21T14:00:00.000Z"
+        },
+        {
+          "title": "Venezuelan nationals ask Supreme Court to deny Trump administration’s request to end their protected status",
+          "link": "https://www.scotusblog.com/2026/12/venezuelan-nationals-ask-supreme-court-to-deny-trump-administrations-request-to-end-their-protec/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Lawyers representing Venezuelan citizens who are in the United States under a program that allows them to remain here and work urged the Supreme Court on Friday to deny the Trump administration’s request to be able to end their…",
+          "published": "2026-12-18T19:46:32.000Z"
+        },
+        {
+          "title": "The Federal Constitutional Court of Pakistan",
+          "link": "https://www.scotusblog.com/2026/12/the-federal-constitutional-court-of-pakistan/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Welcome to SCOTUSblog’s recurring series in which we interview experts on different supreme courts around the world and how they compare with our own. Today’s column focuses on the Federal Constitutional Court of Pakistan. To help me…",
+          "published": "2026-12-18T15:00:00.000Z"
+        },
+        {
+          "title": "All the justices’ presidents",
+          "link": "https://www.scotusblog.com/2026/12/all-the-justices-presidents/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "On April 28, President Donald Trump held a state dinner in honor of King Charles III. The only justices who attended (and apparently had been invited) were those appointed by Republican presidents. Shortly after, Georgetown Law Professor…",
+          "published": "2026-12-18T14:30:00.000Z"
         }
       ]
     }
