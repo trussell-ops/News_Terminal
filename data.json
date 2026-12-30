@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-30T11:00:12.567Z",
+  "updated": "2026-12-30T18:19:25.719Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
+        {
+          "title": "Restaurant bankruptcies hit record high in 2026",
+          "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+          "source": "CNBC Business",
+          "category": "markets",
+          "snippet": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+          "published": "2026-12-30T17:39:28.000Z"
+        },
+        {
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+          "published": "2026-12-30T16:27:31.000Z"
+        },
+        {
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+          "published": "2026-12-30T15:32:19.000Z"
+        },
         {
           "title": "Google says cutting-edge AI code stolen in Christmas hack",
           "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -171,36 +195,188 @@
           "category": "markets",
           "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
           "published": "2026-12-25T14:01:20.000Z"
-        },
-        {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-          "published": "2026-12-24T19:16:27.000Z"
-        },
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-          "published": "2026-12-24T16:40:54.000Z"
-        },
-        {
-          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-          "published": "2026-12-24T15:28:06.000Z"
         }
       ]
     },
     "tech": {
       "label": "Tech Developments",
       "items": [
+        {
+          "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+          "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T17:52:33.000Z"
+        },
+        {
+          "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+          "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T17:47:11.000Z"
+        },
+        {
+          "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+          "link": "https://www.gq.com/story/artificial-movie-the-social-network",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T17:35:24.000Z"
+        },
+        {
+          "title": "Withings' reverses banning GrapheneOS after pressure",
+          "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T17:30:17.000Z"
+        },
+        {
+          "title": "Embracing USB-C",
+          "link": "https://chuck.is/usb-c/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T17:21:28.000Z"
+        },
+        {
+          "title": "Show HN: Much Faster Rust Compiles",
+          "link": "https://github.com/eisbaw/rustc-brr",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T17:09:31.000Z"
+        },
+        {
+          "title": "Ladybird is now available for Windows",
+          "link": "https://ladybird.org/posts/windows-alpha/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T16:50:14.000Z"
+        },
+        {
+          "title": "How LLMs work, an intuitive and visual guide",
+          "link": "https://www.jonathanlhuang.com/llms/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T16:38:29.000Z"
+        },
+        {
+          "title": "Shrooms.md – recreational drugs for your agent",
+          "link": "https://github.com/xraymemory/shrooms.md",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T16:34:35.000Z"
+        },
+        {
+          "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T15:42:51.000Z"
+        },
+        {
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on…",
+          "published": "2026-12-30T15:23:46.000Z"
+        },
+        {
+          "title": "Who Gets the Moon's Radio Spectrum?",
+          "link": "https://spectrum.ieee.org/moon-radio-spectrum",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T15:06:49.000Z"
+        },
+        {
+          "title": "Debunking the cats vs. snakes response time myth",
+          "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T14:28:52.000Z"
+        },
+        {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is…",
+          "published": "2026-12-30T14:28:47.000Z"
+        },
+        {
+          "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+          "link": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T14:15:09.000Z"
+        },
+        {
+          "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+          "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame,…",
+          "published": "2026-12-30T14:00:00.000Z"
+        },
+        {
+          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+          "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-30T13:37:33.000Z"
+        },
+        {
+          "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+          "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Op-ed: A fridge should keep food cold, even without the latest software.",
+          "published": "2026-12-30T13:00:27.000Z"
+        },
+        {
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has…",
+          "published": "2026-12-30T13:00:00.000Z"
+        },
+        {
+          "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "One court after another rejects claim that sports event contracts aren't gambling.",
+          "published": "2026-12-30T12:00:04.000Z"
+        },
+        {
+          "title": "The year AI hacked it all",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI…",
+          "published": "2026-12-30T12:00:00.000Z"
+        },
+        {
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed…",
+          "published": "2026-12-30T11:00:48.000Z"
+        },
         {
           "title": "Show HN: Websites that closed for the holidays for security reasons",
           "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
@@ -216,188 +392,76 @@
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-30T07:55:12.000Z"
-        },
-        {
-          "title": "Surging electricity investment is transforming life in the global south",
-          "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T07:44:12.000Z"
-        },
-        {
-          "title": "Beating Neural Nets with Code",
-          "link": "https://trinkle23897.github.io/beating-neural-nets/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T06:35:19.000Z"
-        },
-        {
-          "title": "Beating Super Mario Bros. In Under 1 Minute",
-          "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T05:06:33.000Z"
-        },
-        {
-          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T04:39:27.000Z"
-        },
-        {
-          "title": "Happy 17th Birthday to Krebsonsecurity.com",
-          "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T23:33:38.000Z"
-        },
-        {
-          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-          "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for…",
-          "published": "2026-12-29T23:24:45.000Z"
-        },
-        {
-          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York…",
-          "published": "2026-12-29T22:44:41.000Z"
-        },
-        {
-          "title": "Why is everyone making the same game?",
-          "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T22:09:08.000Z"
-        },
-        {
-          "title": "String operations are evil",
-          "link": "https://boppreh.com/strings",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T21:29:12.000Z"
-        },
-        {
-          "title": "Ask HN: Best short but information dense books?",
-          "link": "https://news.ycombinator.com/item?id=51109767",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T20:50:58.000Z"
-        },
-        {
-          "title": "Politics overrules personal experience: partisanship and antidepressants",
-          "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-          "published": "2026-12-29T20:41:40.000Z"
-        },
-        {
-          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-          "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T20:17:47.000Z"
-        },
-        {
-          "title": "A 26-year-old glibc bug that gives you root without a password",
-          "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T20:01:30.000Z"
-        },
-        {
-          "title": "We have forgotten that privacy is a means, not a goal [video]",
-          "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T19:14:09.000Z"
-        },
-        {
-          "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-          "link": "https://pentester.ca/blog/troomi",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T19:11:52.000Z"
-        },
-        {
-          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-          "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-          "source": "Ars Technica",
-          "category": "tech",
-          "snippet": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-          "published": "2026-12-29T18:10:01.000Z"
-        },
-        {
-          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-          "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T17:06:32.000Z"
-        },
-        {
-          "title": "Europe's Electricity, Live",
-          "link": "https://380kv.eu/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T16:56:17.000Z"
-        },
-        {
-          "title": "Small, quirky, needy: building language models from scratch [video]",
-          "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T16:30:26.000Z"
-        },
-        {
-          "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-          "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for…",
-          "published": "2026-12-29T16:30:00.000Z"
-        },
-        {
-          "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-          "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser…",
-          "published": "2026-12-29T16:04:50.000Z"
-        },
-        {
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T&#x2F;s",
-          "link": "https://github.com/simeronAI/marlin",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-29T15:45:09.000Z"
         }
       ]
     },
     "legal": {
       "label": "Legal Developments",
       "items": [
+        {
+          "title": "Florida’s Agentic AI Ethics Opinion: Mostly Right. If Only It Knew When to Stop",
+          "link": "https://abovethelaw.com/2026/12/floridas-agentic-ai-ethics-opinion-mostly-right-if-only-it-knew-when-to-stop/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Why can’t we just say the lawyer is responsible for what the AI does and leave it at that rather than impose requirements that defeat the time-saving purpose of agent use? The post Florida’s Agentic AI Ethics Opinion: Mostly Right. If…",
+          "published": "2026-12-30T17:49:00.000Z"
+        },
+        {
+          "title": "Elon Musk Will Arbitrarily Switch Off Your Cybercab Just Like He Arbitrarily Switched Off Ukraine’s Starlink Access",
+          "link": "https://abovethelaw.com/2026/12/elon-musk-will-arbitrarily-switch-off-your-cybercab-just-like-he-arbitrarily-switched-off-ukraines-starlink-access/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "It is terrifying that we have allowed one man to amass so much power. The post Elon Musk Will Arbitrarily Switch Off Your Cybercab Just Like He Arbitrarily Switched Off Ukraine’s Starlink Access appeared first on Above the Law .",
+          "published": "2026-12-30T17:02:00.000Z"
+        },
+        {
+          "title": "Supreme Court Moves To Shield Itself From Leak Investigation",
+          "link": "https://abovethelaw.com/2026/12/supreme-court-moves-to-shield-itself-from-leak-investigation/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Nothing to see here. The post Supreme Court Moves To Shield Itself From Leak Investigation appeared first on Above the Law .",
+          "published": "2026-12-30T15:51:00.000Z"
+        },
+        {
+          "title": "One VC Firm’s 5 Healthcare Predictions For 2027",
+          "link": "https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "Executives at LRVHealth shared their top expectations for 2027. The post One VC Firm’s 5 Healthcare Predictions For 2027 appeared first on Above the Law .",
+          "published": "2026-12-30T15:02:00.000Z"
+        },
+        {
+          "title": "The Supreme Court, Christa Pike, and the death penalty in 2026",
+          "link": "https://www.scotusblog.com/2026/12/the-supreme-court-christa-pike-and-the-death-penalty-in-2026/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "In 2026, there were 42 executions in the United States, including the first military execution in 65 years . Although that’s fewer than the 47 executions in 2025, this year’s total – which, like last year’s, was boosted by a surge in…",
+          "published": "2026-12-30T15:00:00.000Z"
+        },
+        {
+          "title": "The chief justice’s New Year’s Eve tradition",
+          "link": "https://www.scotusblog.com/2026/12/the-chief-justices-new-years-eve-tradition/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "New Year’s Eve is known for many things, including college football bowl games, crowds gathered in Times Square, and fireworks celebrations. But for Supreme Court followers, it is associated with another tradition: the release of the…",
+          "published": "2026-12-30T14:30:00.000Z"
+        },
+        {
+          "title": "Will the threat of court reform make SCOTUS more cautious?",
+          "link": "https://www.scotusblog.com/2026/12/will-the-threat-of-court-reform-make-scotus-more-cautious/",
+          "source": "SCOTUSblog",
+          "category": "legal",
+          "snippet": "Plus, we may soon learn the fate of petitions on prediction markets.",
+          "published": "2026-12-30T14:00:00.000Z"
+        },
+        {
+          "title": "Morning Docket: 12.30.26",
+          "link": "https://abovethelaw.com/2026/12/morning-docket-12-30-26/",
+          "source": "Above the Law",
+          "category": "legal",
+          "snippet": "* Charging access to the president's dementia-addled market-moving thoughts is almost certainly unconstitutional. [ Bloomberg Law News ] * Brad Pitt in lawsuit over penis cream. [ TMZ ] * J J talc settlement moves forward. [ WSJ ] * Trump…",
+          "published": "2026-12-30T13:55:00.000Z"
+        },
         {
           "title": "The Legal World s Naughty And Nice List See Also",
           "link": "https://abovethelaw.com/2026/12/the-legal-worlds-naughty-and-nice-list-see-also/",
@@ -525,70 +589,6 @@
           "category": "legal",
           "snippet": "The Christmas classic has a shout out to a top law school. The post Hans Gruber Has No Respect For A T14 Law Degree appeared first on Above the Law .",
           "published": "2026-12-28T21:13:00.000Z"
-        },
-        {
-          "title": "Give Associates A Place In The AI Development Budget",
-          "link": "https://abovethelaw.com/2026/12/give-associates-a-place-in-the-ai-development-budget/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Agreeing with a confident system provides weak evidence of independent competence. The post Give Associates A Place In The AI Development Budget appeared first on Above the Law .",
-          "published": "2026-12-28T20:01:00.000Z"
-        },
-        {
-          "title": "How Long Is Your Biglaw Workday, Really?",
-          "link": "https://abovethelaw.com/2026/12/your-billable-hours-are-the-tip-of-the-iceberg-tell-us-about-the-rest/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Take ATL's 2026 Law Firm Workday Survey. It only takes a few minutes, which we realize is most of a billing increment. The post How Long Is Your Biglaw Workday, Really? appeared first on Above the Law .",
-          "published": "2026-12-28T19:16:00.000Z"
-        },
-        {
-          "title": "February argument session will include major immigration dispute, case on race and school admissions",
-          "link": "https://www.scotusblog.com/2026/12/february-argument-session-will-include-major-immigration-dispute-case-on-race-and-school-admissi/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "The Supreme Court will kick off its February argument session with a major dispute over the Trump administration’s policy of detaining noncitizens apprehended within the United States without a hearing. The justices will hear oral…",
-          "published": "2026-12-28T19:14:02.000Z"
-        },
-        {
-          "title": "Calling Mulligans From The Clubhouse",
-          "link": "https://abovethelaw.com/2026/12/calling-mulligans-from-the-clubhouse/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "A stable genius, indeed. The post Calling Mulligans From The Clubhouse appeared first on Above the Law .",
-          "published": "2026-12-28T18:33:00.000Z"
-        },
-        {
-          "title": "Trump administration asks Supreme Court to intervene in homelessness funding dispute",
-          "link": "https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/",
-          "source": "SCOTUSblog",
-          "category": "legal",
-          "snippet": "Updated on December 28 at 4:55 p.m. EST The Trump administration returned to the Supreme Court’s interim docket on Monday, asking the justices to pause an order by a federal judge in Rhode Island in a dispute over more than $4 billion in…",
-          "published": "2026-12-28T17:58:52.000Z"
-        },
-        {
-          "title": "Cabinet Secretary Doesn t Let A Little Thing Like A Court Order Stop Her From Religious Holiday Message",
-          "link": "https://abovethelaw.com/2026/12/cabinet-secretary-doesnt-let-a-little-thing-like-a-court-order-stop-her-from-religious-holiday-message/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "A Ninth Circuit judge had already functionally given her his blessing. The post Cabinet Secretary Doesn t Let A Little Thing Like A Court Order Stop Her From Religious Holiday Message appeared first on Above the Law .",
-          "published": "2026-12-28T17:20:00.000Z"
-        },
-        {
-          "title": "Did You Work On Christmas?",
-          "link": "https://abovethelaw.com/2026/12/did-you-work-on-christmas/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "Tell us whether you had to work over the holiday. The post Did You Work On Christmas? appeared first on Above the Law .",
-          "published": "2026-12-28T16:11:00.000Z"
-        },
-        {
-          "title": "New Legislation Aims To Get Breakthrough Medtech To Patients Faster",
-          "link": "https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/",
-          "source": "Above the Law",
-          "category": "legal",
-          "snippet": "The House and Senate approved legislation earlier this week which would allow for faster Medicare coverage approval for new medical technologies, meaning that patients could benefit sooner. The post New Legislation Aims To Get…",
-          "published": "2026-12-28T15:03:00.000Z"
         }
       ]
     }
