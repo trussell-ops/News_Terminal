@@ -1,11 +1,43 @@
 {
-  "updated": "2026-12-31T04:22:30.862Z",
+  "updated": "2026-12-31T12:34:29.485Z",
   "categories": {
     "markets": {
       "label": "Markets & Business",
       "items": [
         {
-          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+          "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+          "published": "2026-12-31T12:06:55.000Z"
+        },
+        {
+          "title": "Household energy bills forecast to fall in spring - but by just 1%",
+          "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+          "published": "2026-12-31T09:21:59.000Z"
+        },
+        {
+          "title": "Bet365 boss gets £276m payout but profits fall",
+          "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+          "published": "2026-12-31T08:11:04.000Z"
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "category": "markets",
+          "snippet": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "published": "2026-12-31T07:20:23.000Z"
+        },
+        {
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
           "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
           "category": "markets",
@@ -163,38 +195,6 @@
           "category": "markets",
           "snippet": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
           "published": "2026-12-27T16:09:39.000Z"
-        },
-        {
-          "title": "Record rush to court before no-fault evictions ended",
-          "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-          "published": "2026-12-27T08:03:38.000Z"
-        },
-        {
-          "title": "The woman who went from bankruptcy to helping others with money woes",
-          "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-          "published": "2026-12-27T07:22:19.000Z"
-        },
-        {
-          "title": "Boxing Day sales footfall down 11% year on year",
-          "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-          "published": "2026-12-26T18:08:04.000Z"
-        },
-        {
-          "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-          "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "category": "markets",
-          "snippet": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-          "published": "2026-12-26T16:45:35.000Z"
         }
       ]
     },
@@ -202,28 +202,108 @@
       "label": "Tech Developments",
       "items": [
         {
+          "title": "The best cars Ars Technica drove in 2026",
+          "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+          "source": "Ars Technica",
+          "category": "tech",
+          "snippet": "Here are the vehicles that pushed our buttons this year—in a good way.",
+          "published": "2026-12-31T12:00:03.000Z"
+        },
+        {
+          "title": "2026’s biggest power play",
+          "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to…",
+          "published": "2026-12-31T12:00:00.000Z"
+        },
+        {
+          "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+          "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+          "source": "The Verge",
+          "category": "tech",
+          "snippet": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches…",
+          "published": "2026-12-31T12:00:00.000Z"
+        },
+        {
+          "title": "I just stole $960 from the lemmy.1095. me spambots",
+          "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-31T11:11:00.000Z"
+        },
+        {
+          "title": "Tell HN: Happy New Year",
+          "link": "https://news.ycombinator.com/item?id=51130763",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-31T10:11:24.000Z"
+        },
+        {
+          "title": "ARTEX attacks and how to stop them",
+          "link": "https://stopartex.com/ttps",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-31T09:42:04.000Z"
+        },
+        {
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-31T09:16:33.000Z"
+        },
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-31T08:50:46.000Z"
+        },
+        {
+          "title": "California outlaws free AI tools that won't tag your pictures",
+          "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-31T08:00:01.000Z"
+        },
+        {
+          "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+          "link": "https://github.com/sunmodza/picgrep",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-31T07:55:34.000Z"
+        },
+        {
+          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-31T07:49:12.000Z"
+        },
+        {
+          "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+          "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+          "source": "Hacker News",
+          "category": "tech",
+          "snippet": "Comments",
+          "published": "2026-12-31T06:05:35.000Z"
+        },
+        {
           "title": "Computer, Please",
           "link": "https://computerplease.dev/",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-31T01:19:32.000Z"
-        },
-        {
-          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-          "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-31T01:14:32.000Z"
-        },
-        {
-          "title": "How to install Anubis on SteamOS",
-          "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T23:00:52.000Z"
         },
         {
           "title": "The EPA won’t pull the plug on its online archive just yet",
@@ -234,28 +314,12 @@
           "published": "2026-12-30T22:59:07.000Z"
         },
         {
-          "title": "NIST – Cryptographic Algorithm Transitions",
+          "title": "Cryptographic Algorithm Transitions",
           "link": "https://csrc.nist.gov/projects/crypto-transitions",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-30T22:47:32.000Z"
-        },
-        {
-          "title": "Running Windows NT on a PlayStation 2",
-          "link": "https://rgsilva.com/blog/ps2-nt/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T22:37:27.000Z"
-        },
-        {
-          "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-          "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T22:10:02.000Z"
         },
         {
           "title": "BBB(3, 3) > 10 ↑↑↑ 3",
@@ -290,14 +354,6 @@
           "published": "2026-12-30T20:12:23.000Z"
         },
         {
-          "title": "Terminal Graphics Kit",
-          "link": "https://www.tgk.dev/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T19:51:05.000Z"
-        },
-        {
           "title": "Card skimmer hiding inside an icon as an invisible 1px image",
           "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
           "source": "Hacker News",
@@ -312,22 +368,6 @@
           "category": "tech",
           "snippet": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.…",
           "published": "2026-12-30T18:25:25.000Z"
-        },
-        {
-          "title": "SpaceX used Anthropic AI to train Grok",
-          "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T18:09:34.000Z"
-        },
-        {
-          "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-          "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T17:52:33.000Z"
         },
         {
           "title": "Down the USB-C rabbit hole",
@@ -346,52 +386,12 @@
           "published": "2026-12-30T16:50:14.000Z"
         },
         {
-          "title": "Vegetables are now half as nutritious than 60 years ago",
+          "title": "Vegetables are now half as nutritious than 60 years ago?",
           "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
           "source": "Hacker News",
           "category": "tech",
           "snippet": "Comments",
           "published": "2026-12-30T16:38:42.000Z"
-        },
-        {
-          "title": "How LLMs work, an intuitive and visual guide",
-          "link": "https://www.jonathanlhuang.com/llms/",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T16:38:29.000Z"
-        },
-        {
-          "title": "Shrooms.md – recreational drugs for your agent",
-          "link": "https://github.com/xraymemory/shrooms.md",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T16:34:35.000Z"
-        },
-        {
-          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-          "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on…",
-          "published": "2026-12-30T15:23:46.000Z"
-        },
-        {
-          "title": "Who gets the moon's radio spectrum?",
-          "link": "https://spectrum.ieee.org/moon-radio-spectrum",
-          "source": "Hacker News",
-          "category": "tech",
-          "snippet": "Comments",
-          "published": "2026-12-30T15:06:49.000Z"
-        },
-        {
-          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-          "source": "The Verge",
-          "category": "tech",
-          "snippet": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is…",
-          "published": "2026-12-30T14:28:47.000Z"
         }
       ]
     },
